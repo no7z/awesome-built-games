@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">Discover new games by genre, with previews and links to play or build them.</p>
+<p align="center">New games from solo developers and small teams, most of them playable right in your browser.</p>
 
 <p align="center"><b>282</b> games · <b>11</b> genres</p>
 
@@ -2299,7 +2299,7 @@ No new games yet today.
 
 ## About this list
 
-New original games and playable prototypes, including commercial and closed-source releases. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has said which AI model they used, the game’s page names it.
+New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 244 of the 282 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 
