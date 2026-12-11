@@ -4,9 +4,9 @@
 
 <p align="center">个人和小团队做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>282</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>290</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 27 · <a href="#genre-simulation">模拟游戏</a> 36 · <a href="#genre-adventure">冒险与解谜</a> 69 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 70 · <a href="#genre-strategy">策略游戏</a> 26 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 4 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 38 · <a href="#genre-adventure">冒险与解谜</a> 70 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 73 · <a href="#genre-strategy">策略游戏</a> 26 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 4 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -14,13 +14,77 @@
 
 ## 今日更新（2026-12-11）
 
-今天暂无新游戏。
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ralf1108/SandboxWar">@Ralf1108</a></sup><br>
+<sup>街机载具战斗沙盒</sup><br>
+<sup><a href="https://github.com/Ralf1108/SandboxWar">源码</a> · <a href="games/sandbox-war.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://janole.github.io/starwake/"><img src="assets/thumbs/starwake.jpg" alt="Starwake" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://janole.github.io/starwake/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starwake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/janole/starwake">@janole</a></sup><br>
+<sup>等距视角像素射击</sup><br>
+<sup><a href="https://github.com/janole/starwake">源码</a> · <a href="games/starwake.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/DJJJNabba/lantern-and-loam">@DJJJNabba</a></sup><br>
+<sup>田园生活模拟</sup><br>
+<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">源码</a> · <a href="games/lantern-and-loam.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/CraigsonTech/status/2131097556113400284">@CraigsonTech</a></sup><br>
+<sup>钓鱼模拟</sup><br>
+<sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
+<sup>点击式密室逃脱</sup><br>
+<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">源码</a> · <a href="games/power-trip.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://abhishekraok.github.io/bhasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bhasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abhishekraok/bhasma">@abhishekraok</a></sup><br>
+<sup>魂类动作</sup><br>
+<sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
+<sup>吸取成长动作</sup><br>
+<sup><a href="games/ufo-harvest.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
+<sup>矿车冲刺</sup><br>
+<sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
 
 <a id="genre-shooting"></a>
 
 ## 射击游戏
 
-27 款游戏
+29 款游戏
 
 <table>
 <tr>
@@ -230,13 +294,30 @@
 <sup><a href="games/tovarish.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ralf1108/SandboxWar">@Ralf1108</a></sup><br>
+<sup>街机载具战斗沙盒</sup><br>
+<sup><a href="https://github.com/Ralf1108/SandboxWar">源码</a> · <a href="games/sandbox-war.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://janole.github.io/starwake/"><img src="assets/thumbs/starwake.jpg" alt="Starwake" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://janole.github.io/starwake/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starwake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/janole/starwake">@janole</a></sup><br>
+<sup>等距视角像素射击</sup><br>
+<sup><a href="https://github.com/janole/starwake">源码</a> · <a href="games/starwake.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## 模拟游戏
 
-36 款游戏
+38 款游戏
 
 <table>
 <tr>
@@ -515,13 +596,30 @@
 <sup><a href="https://github.com/kevintngo/pocketling2">源码</a> · <a href="games/pocketling-2.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/DJJJNabba/lantern-and-loam">@DJJJNabba</a></sup><br>
+<sup>田园生活模拟</sup><br>
+<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">源码</a> · <a href="games/lantern-and-loam.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/CraigsonTech/status/2131097556113400284">@CraigsonTech</a></sup><br>
+<sup>钓鱼模拟</sup><br>
+<sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## 冒险与解谜
 
-69 款游戏
+70 款游戏
 
 <table>
 <tr>
@@ -1053,6 +1151,17 @@
 <sup><a href="https://github.com/0xAell/Tria-Lumina">源码</a> · <a href="games/tria-lumina.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
+<sup>点击式密室逃脱</sup><br>
+<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">源码</a> · <a href="games/power-trip.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1154,7 +1263,7 @@
 
 ## 动作游戏
 
-70 款游戏
+73 款游戏
 
 <table>
 <tr>
@@ -1693,6 +1802,29 @@
 <sup>by <a href="https://x.com/LyalinDotCom/status/2130384421673123843">@LyalinDotCom</a></sup><br>
 <sup>像素横版射击</sup><br>
 <sup><a href="games/cyber-steel.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://abhishekraok.github.io/bhasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bhasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abhishekraok/bhasma">@abhishekraok</a></sup><br>
+<sup>魂类动作</sup><br>
+<sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
+<sup>吸取成长动作</sup><br>
+<sup><a href="games/ufo-harvest.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
+<sup>矿车冲刺</sup><br>
+<sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -2299,7 +2431,7 @@
 
 ## 收录说明
 
-收录新近发布的原创游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。282 款里有 244 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。收录不看开发工具，用没用 AI 都收；作者公开说明了所用 AI 模型的，详情页会写出。
+收录新近发布的原创游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。290 款里有 252 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。收录不看开发工具，用没用 AI 都收；作者公开说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 
