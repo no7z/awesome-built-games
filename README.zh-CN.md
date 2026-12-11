@@ -4,9 +4,9 @@
 
 <p align="center">个人和小团队做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>290</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>298</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 38 · <a href="#genre-adventure">冒险与解谜</a> 70 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 73 · <a href="#genre-strategy">策略游戏</a> 26 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 4 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 39 · <a href="#genre-adventure">冒险与解谜</a> 71 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 76 · <a href="#genre-strategy">策略游戏</a> 26 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 3 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -47,11 +47,27 @@
 <sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA · 燕园自由行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA · 燕园自由行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
+<sup>校园自由漫游沙盒</sup><br>
+<sup><a href="https://github.com/sldyns/PKU-GTA">源码</a> · <a href="games/pku-gta.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
 <sup>点击式密室逃脱</sup><br>
 <sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">源码</a> · <a href="games/power-trip.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
+<sup>手绘 2.5D 剧情平台跳跃</sup><br>
+<sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="浏览器直接玩" width="100%"></a><br>
@@ -60,8 +76,6 @@
 <sup>魂类动作</sup><br>
 <sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,6 +83,8 @@
 <sup>吸取成长动作</sup><br>
 <sup><a href="games/ufo-harvest.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -76,6 +92,53 @@
 <sup>矿车冲刺</sup><br>
 <sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/darangonaut/miasma">@darangonaut</a></sup><br>
+<sup>木刻版画风黑暗平台跳跃</sup><br>
+<sup><a href="https://github.com/darangonaut/miasma">源码</a> · <a href="games/miasma.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://chaos-kiosk.vercel.app"><img src="assets/thumbs/chaos-kiosk.jpg" alt="Chaos Kiosk" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://chaos-kiosk.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chaos Kiosk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/itzebe/chaos-kiosk">@itzebe</a></sup><br>
+<sup>重力翻转售货街机</sup><br>
+<sup><a href="https://github.com/itzebe/chaos-kiosk">源码</a> · <a href="games/chaos-kiosk.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kenyondigital/status/2131204881717305526">@kenyondigital</a></sup><br>
+<sup>哥特横版动作</sup><br>
+<sup><a href="games/emberwick.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/antodippo/g-race">@antodippo</a></sup><br>
+<sup>俯视角方程式赛车</sup><br>
+<sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
+<sup>重力保龄球与冰壶</sup><br>
+<sup><a href="games/well-shot.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/thumbs/shadow-qi.jpg" alt="Shadow ✕ Qi" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shadow ✕ Qi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cn-eveer/shadow-qi">@cn-eveer</a></sup><br>
+<sup>2D 格斗</sup><br>
+<sup><a href="https://github.com/cn-eveer/shadow-qi">源码</a> · <a href="games/shadow-qi.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -317,7 +380,7 @@
 
 ## 模拟游戏
 
-38 款游戏
+39 款游戏
 
 <table>
 <tr>
@@ -611,7 +674,13 @@
 <sup>钓鱼模拟</sup><br>
 <sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA · 燕园自由行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA · 燕园自由行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
+<sup>校园自由漫游沙盒</sup><br>
+<sup><a href="https://github.com/sldyns/PKU-GTA">源码</a> · <a href="games/pku-gta.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -619,7 +688,7 @@
 
 ## 冒险与解谜
 
-70 款游戏
+71 款游戏
 
 <table>
 <tr>
@@ -1159,7 +1228,13 @@
 <sup>点击式密室逃脱</sup><br>
 <sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">源码</a> · <a href="games/power-trip.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
+<sup>手绘 2.5D 剧情平台跳跃</sup><br>
+<sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1263,7 +1338,7 @@
 
 ## 动作游戏
 
-73 款游戏
+76 款游戏
 
 <table>
 <tr>
@@ -1826,6 +1901,29 @@
 <sup>矿车冲刺</sup><br>
 <sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/darangonaut/miasma">@darangonaut</a></sup><br>
+<sup>木刻版画风黑暗平台跳跃</sup><br>
+<sup><a href="https://github.com/darangonaut/miasma">源码</a> · <a href="games/miasma.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://chaos-kiosk.vercel.app"><img src="assets/thumbs/chaos-kiosk.jpg" alt="Chaos Kiosk" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://chaos-kiosk.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chaos Kiosk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/itzebe/chaos-kiosk">@itzebe</a></sup><br>
+<sup>重力翻转售货街机</sup><br>
+<sup><a href="https://github.com/itzebe/chaos-kiosk">源码</a> · <a href="games/chaos-kiosk.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kenyondigital/status/2131204881717305526">@kenyondigital</a></sup><br>
+<sup>哥特横版动作</sup><br>
+<sup><a href="games/emberwick.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2045,7 +2143,7 @@
 
 ## 竞速游戏
 
-19 款游戏
+20 款游戏
 
 <table>
 <tr>
@@ -2194,7 +2292,13 @@
 <sup>公路旅行计时驾驶</sup><br>
 <sup><a href="games/three-borders.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/antodippo/g-race">@antodippo</a></sup><br>
+<sup>俯视角方程式赛车</sup><br>
+<sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2344,7 +2448,7 @@
 
 ## 体育游戏
 
-2 款游戏
+3 款游戏
 
 <table>
 <tr>
@@ -2362,7 +2466,13 @@
 <sup>山地车速降</sup><br>
 <sup><a href="games/fall-line-mtb.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
+<sup>重力保龄球与冰壶</sup><br>
+<sup><a href="games/well-shot.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2370,7 +2480,7 @@
 
 ## 格斗游戏
 
-4 款游戏
+5 款游戏
 
 <table>
 <tr>
@@ -2404,7 +2514,13 @@
 <sup>空手道小游戏</sup><br>
 <sup><a href="games/jesolo-hajime.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/thumbs/shadow-qi.jpg" alt="Shadow ✕ Qi" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shadow ✕ Qi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cn-eveer/shadow-qi">@cn-eveer</a></sup><br>
+<sup>2D 格斗</sup><br>
+<sup><a href="https://github.com/cn-eveer/shadow-qi">源码</a> · <a href="games/shadow-qi.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2431,7 +2547,7 @@
 
 ## 收录说明
 
-收录新近发布的原创游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。290 款里有 252 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。收录不看开发工具，用没用 AI 都收；作者公开说明了所用 AI 模型的，详情页会写出。
+收录新近发布的原创游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。298 款里有 260 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。收录不看开发工具，用没用 AI 都收；作者公开说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 

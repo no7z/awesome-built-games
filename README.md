@@ -4,9 +4,9 @@
 
 <p align="center">New games from solo developers and small teams, most of them playable right in your browser.</p>
 
-<p align="center"><b>290</b> games · <b>11</b> genres</p>
+<p align="center"><b>298</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 38 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 70 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 73 · <a href="#genre-strategy">Strategy</a> 26 · <a href="#genre-racing">Racing</a> 19 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 4 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 39 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 71 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 76 · <a href="#genre-strategy">Strategy</a> 26 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -47,11 +47,27 @@
 <sup><a href="games/misty-lake.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA: Yanyuan Free Roam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA: Yanyuan Free Roam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
+<sup>Campus free-roam sandbox</sup><br>
+<sup><a href="https://github.com/sldyns/PKU-GTA">Source</a> · <a href="games/pku-gta.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="Play in browser" width="100%"></a><br>
 <b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
 <sup>Point-and-click escape room</sup><br>
 <sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">Source</a> · <a href="games/power-trip.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
+<sup>Painted 2.5D story platformer</sup><br>
+<sup><a href="https://github.com/xIBBAx/ochrebound">Source</a> · <a href="games/ochrebound.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="Play in browser" width="100%"></a><br>
@@ -60,8 +76,6 @@
 <sup>Souls-like action</sup><br>
 <sup><a href="https://github.com/abhishekraok/bhasma">Source</a> · <a href="games/bhasma.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="Play in browser" width="100%"></a><br>
 <b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,6 +83,8 @@
 <sup>Growing-abduction action</sup><br>
 <sup><a href="games/ufo-harvest.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="Play in browser" width="100%"></a><br>
 <b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -76,6 +92,53 @@
 <sup>Mine-cart ride</sup><br>
 <sup><a href="games/bandits-gold-rush.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="Play in browser" width="100%"></a><br>
+<b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/darangonaut/miasma">@darangonaut</a></sup><br>
+<sup>Dark woodcut-style platformer</sup><br>
+<sup><a href="https://github.com/darangonaut/miasma">Source</a> · <a href="games/miasma.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://chaos-kiosk.vercel.app"><img src="assets/thumbs/chaos-kiosk.jpg" alt="Chaos Kiosk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://chaos-kiosk.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chaos Kiosk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/itzebe/chaos-kiosk">@itzebe</a></sup><br>
+<sup>Gravity-flipping shop arcade</sup><br>
+<sup><a href="https://github.com/itzebe/chaos-kiosk">Source</a> · <a href="games/chaos-kiosk.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="Play in browser" width="100%"></a><br>
+<b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kenyondigital/status/2131204881717305526">@kenyondigital</a></sup><br>
+<sup>Gothic side-scrolling action</sup><br>
+<sup><a href="games/emberwick.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="Play in browser" width="100%"></a><br>
+<b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/antodippo/g-race">@antodippo</a></sup><br>
+<sup>Top-down formula racing</sup><br>
+<sup><a href="https://github.com/antodippo/g-race">Source</a> · <a href="games/g-race.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
+<sup>Gravity bowling and curling</sup><br>
+<sup><a href="games/well-shot.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/thumbs/shadow-qi.jpg" alt="Shadow ✕ Qi" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shadow ✕ Qi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cn-eveer/shadow-qi">@cn-eveer</a></sup><br>
+<sup>2D fighting game</sup><br>
+<sup><a href="https://github.com/cn-eveer/shadow-qi">Source</a> · <a href="games/shadow-qi.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -317,7 +380,7 @@
 
 ## Simulation
 
-38 games
+39 games
 
 <table>
 <tr>
@@ -611,7 +674,13 @@
 <sup>Fishing simulator</sup><br>
 <sup><a href="games/misty-lake.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA: Yanyuan Free Roam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA: Yanyuan Free Roam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
+<sup>Campus free-roam sandbox</sup><br>
+<sup><a href="https://github.com/sldyns/PKU-GTA">Source</a> · <a href="games/pku-gta.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -619,7 +688,7 @@
 
 ## Adventure & puzzles
 
-70 games
+71 games
 
 <table>
 <tr>
@@ -1159,7 +1228,13 @@
 <sup>Point-and-click escape room</sup><br>
 <sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">Source</a> · <a href="games/power-trip.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
+<sup>Painted 2.5D story platformer</sup><br>
+<sup><a href="https://github.com/xIBBAx/ochrebound">Source</a> · <a href="games/ochrebound.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1263,7 +1338,7 @@
 
 ## Action
 
-73 games
+76 games
 
 <table>
 <tr>
@@ -1826,6 +1901,29 @@
 <sup>Mine-cart ride</sup><br>
 <sup><a href="games/bandits-gold-rush.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="Play in browser" width="100%"></a><br>
+<b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/darangonaut/miasma">@darangonaut</a></sup><br>
+<sup>Dark woodcut-style platformer</sup><br>
+<sup><a href="https://github.com/darangonaut/miasma">Source</a> · <a href="games/miasma.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://chaos-kiosk.vercel.app"><img src="assets/thumbs/chaos-kiosk.jpg" alt="Chaos Kiosk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://chaos-kiosk.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chaos Kiosk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/itzebe/chaos-kiosk">@itzebe</a></sup><br>
+<sup>Gravity-flipping shop arcade</sup><br>
+<sup><a href="https://github.com/itzebe/chaos-kiosk">Source</a> · <a href="games/chaos-kiosk.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="Play in browser" width="100%"></a><br>
+<b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kenyondigital/status/2131204881717305526">@kenyondigital</a></sup><br>
+<sup>Gothic side-scrolling action</sup><br>
+<sup><a href="games/emberwick.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2045,7 +2143,7 @@
 
 ## Racing
 
-19 games
+20 games
 
 <table>
 <tr>
@@ -2194,7 +2292,13 @@
 <sup>Road-trip time-attack driving</sup><br>
 <sup><a href="games/three-borders.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="Play in browser" width="100%"></a><br>
+<b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/antodippo/g-race">@antodippo</a></sup><br>
+<sup>Top-down formula racing</sup><br>
+<sup><a href="https://github.com/antodippo/g-race">Source</a> · <a href="games/g-race.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2344,7 +2448,7 @@
 
 ## Sports
 
-2 games
+3 games
 
 <table>
 <tr>
@@ -2362,7 +2466,13 @@
 <sup>Downhill mountain biking</sup><br>
 <sup><a href="games/fall-line-mtb.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
+<sup>Gravity bowling and curling</sup><br>
+<sup><a href="games/well-shot.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2370,7 +2480,7 @@
 
 ## Fighting
 
-4 games
+5 games
 
 <table>
 <tr>
@@ -2404,7 +2514,13 @@
 <sup>Karate mini-game</sup><br>
 <sup><a href="games/jesolo-hajime.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/thumbs/shadow-qi.jpg" alt="Shadow ✕ Qi" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shadow ✕ Qi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cn-eveer/shadow-qi">@cn-eveer</a></sup><br>
+<sup>2D fighting game</sup><br>
+<sup><a href="https://github.com/cn-eveer/shadow-qi">Source</a> · <a href="games/shadow-qi.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2431,7 +2547,7 @@
 
 ## About this list
 
-New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 252 of the 290 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
+New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 260 of the 298 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 
