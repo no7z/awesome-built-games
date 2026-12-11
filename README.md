@@ -4,9 +4,9 @@
 
 <p align="center">New games from solo developers and small teams, most of them playable right in your browser.</p>
 
-<p align="center"><b>282</b> games · <b>11</b> genres</p>
+<p align="center"><b>290</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 27 · <a href="#genre-simulation">Simulation</a> 36 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 69 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 70 · <a href="#genre-strategy">Strategy</a> 26 · <a href="#genre-racing">Racing</a> 19 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 4 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 38 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 70 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 73 · <a href="#genre-strategy">Strategy</a> 26 · <a href="#genre-racing">Racing</a> 19 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 4 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -14,13 +14,77 @@
 
 ## Today’s additions (2026-12-11)
 
-No new games yet today.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ralf1108/SandboxWar">@Ralf1108</a></sup><br>
+<sup>Arcade vehicle combat sandbox</sup><br>
+<sup><a href="https://github.com/Ralf1108/SandboxWar">Source</a> · <a href="games/sandbox-war.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://janole.github.io/starwake/"><img src="assets/thumbs/starwake.jpg" alt="Starwake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://janole.github.io/starwake/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starwake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/janole/starwake">@janole</a></sup><br>
+<sup>Isometric pixel-art shooter</sup><br>
+<sup><a href="https://github.com/janole/starwake">Source</a> · <a href="games/starwake.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/DJJJNabba/lantern-and-loam">@DJJJNabba</a></sup><br>
+<sup>Farming-life sim</sup><br>
+<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">Source</a> · <a href="games/lantern-and-loam.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/CraigsonTech/status/2131097556113400284">@CraigsonTech</a></sup><br>
+<sup>Fishing simulator</sup><br>
+<sup><a href="games/misty-lake.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="Play in browser" width="100%"></a><br>
+<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
+<sup>Point-and-click escape room</sup><br>
+<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">Source</a> · <a href="games/power-trip.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="Play in browser" width="100%"></a><br>
+<b><a href="https://abhishekraok.github.io/bhasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bhasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abhishekraok/bhasma">@abhishekraok</a></sup><br>
+<sup>Souls-like action</sup><br>
+<sup><a href="https://github.com/abhishekraok/bhasma">Source</a> · <a href="games/bhasma.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="Play in browser" width="100%"></a><br>
+<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
+<sup>Growing-abduction action</sup><br>
+<sup><a href="games/ufo-harvest.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
+<sup>Mine-cart ride</sup><br>
+<sup><a href="games/bandits-gold-rush.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
 
 <a id="genre-shooting"></a>
 
 ## Shooters
 
-27 games
+29 games
 
 <table>
 <tr>
@@ -230,13 +294,30 @@ No new games yet today.
 <sup><a href="games/tovarish.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ralf1108/SandboxWar">@Ralf1108</a></sup><br>
+<sup>Arcade vehicle combat sandbox</sup><br>
+<sup><a href="https://github.com/Ralf1108/SandboxWar">Source</a> · <a href="games/sandbox-war.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://janole.github.io/starwake/"><img src="assets/thumbs/starwake.jpg" alt="Starwake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://janole.github.io/starwake/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starwake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/janole/starwake">@janole</a></sup><br>
+<sup>Isometric pixel-art shooter</sup><br>
+<sup><a href="https://github.com/janole/starwake">Source</a> · <a href="games/starwake.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## Simulation
 
-36 games
+38 games
 
 <table>
 <tr>
@@ -515,13 +596,30 @@ No new games yet today.
 <sup><a href="https://github.com/kevintngo/pocketling2">Source</a> · <a href="games/pocketling-2.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/DJJJNabba/lantern-and-loam">@DJJJNabba</a></sup><br>
+<sup>Farming-life sim</sup><br>
+<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">Source</a> · <a href="games/lantern-and-loam.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/CraigsonTech/status/2131097556113400284">@CraigsonTech</a></sup><br>
+<sup>Fishing simulator</sup><br>
+<sup><a href="games/misty-lake.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## Adventure & puzzles
 
-69 games
+70 games
 
 <table>
 <tr>
@@ -1053,6 +1151,17 @@ No new games yet today.
 <sup><a href="https://github.com/0xAell/Tria-Lumina">Source</a> · <a href="games/tria-lumina.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="Play in browser" width="100%"></a><br>
+<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
+<sup>Point-and-click escape room</sup><br>
+<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">Source</a> · <a href="games/power-trip.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1154,7 +1263,7 @@ No new games yet today.
 
 ## Action
 
-70 games
+73 games
 
 <table>
 <tr>
@@ -1693,6 +1802,29 @@ No new games yet today.
 <sup>by <a href="https://x.com/LyalinDotCom/status/2130384421673123843">@LyalinDotCom</a></sup><br>
 <sup>Pixel-art run-and-gun</sup><br>
 <sup><a href="games/cyber-steel.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="Play in browser" width="100%"></a><br>
+<b><a href="https://abhishekraok.github.io/bhasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bhasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abhishekraok/bhasma">@abhishekraok</a></sup><br>
+<sup>Souls-like action</sup><br>
+<sup><a href="https://github.com/abhishekraok/bhasma">Source</a> · <a href="games/bhasma.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="Play in browser" width="100%"></a><br>
+<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
+<sup>Growing-abduction action</sup><br>
+<sup><a href="games/ufo-harvest.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
+<sup>Mine-cart ride</sup><br>
+<sup><a href="games/bandits-gold-rush.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -2299,7 +2431,7 @@ No new games yet today.
 
 ## About this list
 
-New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 244 of the 282 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
+New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 252 of the 290 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 
