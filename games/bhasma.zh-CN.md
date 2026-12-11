@@ -22,6 +22,8 @@
 
 **引擎与技术**: Three.js、WebGL 2
 
+**开发模型**: Fable 5.2、Opus 5.5
+
 **收录**: 2026-12-11
 
 [开玩](https://abhishekraok.github.io/bhasma/) · [源码](https://github.com/abhishekraok/bhasma)

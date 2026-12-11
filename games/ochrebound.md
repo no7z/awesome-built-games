@@ -24,6 +24,8 @@ Play as the siblings Ishia and Kai across four painted street panels, their home
 
 **Engine and tech**: Unity, WebGL
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://ochrebound.ibrahimsultan.com/) · [Source](https://github.com/xIBBAx/ochrebound)

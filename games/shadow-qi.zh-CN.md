@@ -22,6 +22,8 @@
 
 **玩家**: 单人、在线多人
 
+**开发模型**: Fable 5.2、Sonnet 5.5
+
 **收录**: 2026-12-11
 
 [开玩](https://cn-eveer.github.io/shadow-qi/) · [源码](https://github.com/cn-eveer/shadow-qi)

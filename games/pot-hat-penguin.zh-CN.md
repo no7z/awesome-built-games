@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 OpenGame 页面开始游玩。作品页标明无需账号。
 
+**开发模型**: Gemini Neon、Claude
+
 **收录**: 2026-12-07
 
 [开玩](https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg)

@@ -22,6 +22,8 @@ Walk a single painted reactor level and fight its enemies in turn-based battles 
 
 **Players**: Single-player
 
+**Development models**: Fable 5.2
+
 **Added**: 2026-12-10
 
 [Play](https://kevintngo.github.io/ashgate/) · [Source](https://github.com/kevintngo/ashgate)

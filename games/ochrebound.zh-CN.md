@@ -24,6 +24,8 @@
 
 **引擎与技术**: Unity、WebGL
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-11
 
 [开玩](https://ochrebound.ibrahimsultan.com/) · [源码](https://github.com/xIBBAx/ochrebound)

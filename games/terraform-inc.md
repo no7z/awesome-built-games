@@ -12,6 +12,8 @@ Schedule crew shifts and start a planet’s life-support systems in the right or
 
 **Run**: Open the itch.io page and select Run game.
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-04
 
 [Play](https://ikkarteam.itch.io/terraforminc)

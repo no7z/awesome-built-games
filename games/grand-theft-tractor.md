@@ -24,6 +24,8 @@ You need $25,000 to buy back your grandfather's farm, so you take jobs from your
 
 **Engine and tech**: three.js
 
+**Development models**: FLUX.2 [klein] 4B, Lyria 3, ACE-Step 1.5
+
 **Added**: 2026-12-10
 
 [Play](https://redneck.hertzmc.com/)

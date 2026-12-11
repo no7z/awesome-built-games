@@ -24,6 +24,8 @@
 
 **引擎与技术**: three.js
 
+**开发模型**: FLUX.2 [klein] 4B、Lyria 3、ACE-Step 1.5
+
 **收录**: 2026-12-10
 
 [开玩](https://redneck.hertzmc.com/)

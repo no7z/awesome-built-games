@@ -20,6 +20,8 @@
 
 **玩家**: 单人、在线多人
 
+**开发模型**: Fable 5.2
+
 **收录**: 2026-12-11
 
 [开玩](https://djjjnabba.github.io/lantern-and-loam/) · [源码](https://github.com/DJJJNabba/lantern-and-loam)

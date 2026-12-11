@@ -12,6 +12,8 @@
 
 **启动方式**: 用支持 WebGL 2 的浏览器打开游戏官网。
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-02
 
 [开玩](https://nervouna.github.io/glimmerbrook/) · [源码](https://github.com/nervouna/glimmerbrook) · [2.0.0 版本](https://github.com/nervouna/glimmerbrook/releases/tag/v2.0.0)

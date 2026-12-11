@@ -22,6 +22,8 @@
 
 **玩家**: 单人
 
+**开发模型**: Fable 5.2
+
 **收录**: 2026-12-10
 
 [开玩](https://kevintngo.github.io/ashgate/) · [源码](https://github.com/kevintngo/ashgate)

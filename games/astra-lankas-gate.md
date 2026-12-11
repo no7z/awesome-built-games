@@ -20,6 +20,8 @@ Five hundred rakshasas march on your ridge. Hold to draw and release to fire you
 
 **Engine and tech**: WebGL
 
+**Development models**: Claude
+
 **Added**: 2026-12-10
 
 [Play](https://astra-7.pages.dev/)

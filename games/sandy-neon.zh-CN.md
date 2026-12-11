@@ -12,6 +12,8 @@
 
 **启动方式**: 用桌面浏览器打开免费游戏，需要键盘和鼠标。
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-05
 
 [开玩](https://jstncg.github.io/sandy/) · [源码](https://github.com/jstncg/sandy)

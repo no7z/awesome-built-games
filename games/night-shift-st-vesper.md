@@ -24,6 +24,8 @@ During the day, stand beside patients to treat them and prepare at supply statio
 
 **Engine and tech**: Three.js
 
+**Development models**: Tripo 3.5
+
 **Added**: 2026-12-10
 
 [Play](https://nightshift.chirostudio.xyz)

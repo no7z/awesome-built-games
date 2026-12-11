@@ -20,6 +20,8 @@ Choose one of eight species and move fleets along star lanes between systems. Bu
 
 **Engine and tech**: Three.js, React, TypeScript
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-10
 
 [Play](https://santiago-pan.github.io/lanefall/) · [Source](https://github.com/santiago-pan/lanefall)

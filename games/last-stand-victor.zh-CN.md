@@ -12,6 +12,8 @@
 
 **启动方式**: 在浏览器打开作者游戏页。
 
+**开发模型**: Fable 5.2、Opus 5.5、Sonnet 5.5
+
 **收录**: 2026-12-05
 
 [开玩](https://last-stand.cc/) · [源码](https://github.com/VictorZakharov/last-stand)

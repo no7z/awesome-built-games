@@ -12,6 +12,8 @@
 
 **启动方式**: 打开作者发布的网页版。
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-03
 
 [开玩](https://oknatalia.github.io/christmas-tree-simulator/) · [源码](https://github.com/oknatalia/christmas-tree-simulator)

@@ -24,6 +24,8 @@
 
 **引擎与技术**: HTML5 Canvas
 
+**开发模型**: Sonnet 5.5
+
 **收录**: 2026-12-10
 
 [开玩](https://sandeep-aipm.github.io/vitra/) · [源码](https://github.com/Sandeep-AIPM/vitra)

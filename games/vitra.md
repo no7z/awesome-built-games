@@ -24,6 +24,8 @@ Read the black lead outline, then drag shards from the tray into their gaps; a p
 
 **Engine and tech**: HTML5 Canvas
 
+**Development models**: Sonnet 5.5
+
 **Added**: 2026-12-10
 
 [Play](https://sandeep-aipm.github.io/vitra/) · [Source](https://github.com/Sandeep-AIPM/vitra)

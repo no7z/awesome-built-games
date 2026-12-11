@@ -22,6 +22,8 @@ Take off from an airfield or carrier, follow the target arrow and destroy depots
 
 **Engine and tech**: Three.js
 
+**Development models**: Fable 5.2, Opus 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://ralf1108.github.io/SandboxWar/) · [Source](https://github.com/Ralf1108/SandboxWar)

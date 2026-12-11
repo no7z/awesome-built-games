@@ -12,6 +12,8 @@ Build a floating settlement above the water and dive for resources beneath it. P
 
 **Run**: Open the author’s browser build.
 
+**Development models**: Fable 5.2, Opus 5.5
+
 **Added**: 2026-12-03
 
 [Play](https://socialacolyte.github.io/free-at-sea/) · [Source](https://github.com/SocialAcolyte/free-at-sea-game) · [Game site](https://socialacolyte.github.io/free-at-sea-game/)
