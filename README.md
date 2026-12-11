@@ -2,11 +2,11 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">New games from solo developers and small teams, most of them playable right in your browser.</p>
+<p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>298</b> games · <b>11</b> genres</p>
+<p align="center"><b>244</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 39 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 71 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 76 · <a href="#genre-strategy">Strategy</a> 26 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 24 · <a href="#genre-simulation">Simulation</a> 31 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 57 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 66 · <a href="#genre-strategy">Strategy</a> 17 · <a href="#genre-racing">Racing</a> 19 · <a href="#genre-role-playing">Role-playing</a> 14 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -20,7 +20,7 @@ No new games yet today.
 
 ## Shooters
 
-29 games
+24 games
 
 <table>
 <tr>
@@ -140,34 +140,11 @@ No new games yet today.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hamurapa.itch.io/space-survival-dread-mother"><img src="assets/thumbs/space-survival-dread-mother.jpg" alt="Space Survival: Dread Mother" title="Play in browser" width="100%"></a><br>
-<b><a href="https://hamurapa.itch.io/space-survival-dread-mother"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Space Survival: Dread Mother&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://hamurapa.itch.io/space-survival-dread-mother">@hamurapa</a></sup><br>
-<sup>Top-down sci-fi survival demo</sup><br>
-<sup><a href="games/space-survival-dread-mother.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5519060/"><img src="assets/thumbs/zero-sievert-2-demo.jpg" alt="ZERO Sievert 2 Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5519060/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ZERO Sievert 2 Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/weareunderdog.bsky.social">@weareunderdog</a></sup><br>
-<sup>Co-op extraction shooter</sup><br>
-<sup><a href="games/zero-sievert-2-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/thumbs/hollowcore.jpg" alt="HOLLOWCORE" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HOLLOWCORE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/hollowcore/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>Top-down bullet-hell dungeon shooter</sup><br>
 <sup><a href="https://github.com/kevintngo/hollowcore">Source</a> · <a href="games/hollowcore.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://0xaell.github.io/Ante-Motum/"><img src="assets/thumbs/ante-motum.jpg" alt="Ante Motum: The First Machine" title="Play in browser" width="100%"></a><br>
-<b><a href="https://0xaell.github.io/Ante-Motum/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ante Motum: The First Machine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0xAell/Ante-Motum/blob/main/README.md">@0xAell</a></sup><br>
-<sup>Time-bending rhythm FPS</sup><br>
-<sup><a href="https://github.com/0xAell/Ante-Motum">Source</a> · <a href="games/ante-motum.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://takingtimeback.itch.io/santas-last-delivery"><img src="assets/thumbs/santas-last-delivery.jpg" alt="Santa’s Last Delivery" title="Play in browser" width="100%"></a><br>
@@ -186,13 +163,6 @@ No new games yet today.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://blueribs1.itch.io/infinigun"><img src="assets/thumbs/infinigun.jpg" alt="InfiniGun" title="Play in browser" width="100%"></a><br>
-<b><a href="https://blueribs1.itch.io/infinigun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;InfiniGun&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://blueribs1.itch.io/infinigun">@blueribs1</a></sup><br>
-<sup>Top-down survival shooter</sup><br>
-<sup><a href="games/infinigun.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://cha-mika.itch.io/loot-girl-survivor"><img src="assets/thumbs/loot-girl-survivor.jpg" alt="Loot Girl Survivor" title="Play in browser" width="100%"></a><br>
 <b><a href="https://cha-mika.itch.io/loot-girl-survivor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Loot Girl Survivor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kotamika0315/status/2130583034886004746">@kotamika0315</a></sup><br>
@@ -206,8 +176,6 @@ No new games yet today.
 <sup>Transforming mech shooter</sup><br>
 <sup><a href="games/rising-gale.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nightshift.chirostudio.xyz"><img src="assets/thumbs/night-shift-st-vesper.jpg" alt="NIGHT SHIFT — St. Vesper General" title="Play in browser" width="100%"></a><br>
 <b><a href="https://nightshift.chirostudio.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;NIGHT SHIFT — St. Vesper General&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -215,13 +183,8 @@ No new games yet today.
 <sup>Hospital survival shooter</sup><br>
 <sup><a href="games/night-shift-st-vesper.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://wavedash.com/games/0day"><img src="assets/thumbs/0-day.jpg" alt="0-Day" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wavedash.com/games/0day"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;0-Day&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/zerodhin/status/2130667089648361954">@zerodhin</a></sup><br>
-<sup>Co-op twin-stick shooter</sup><br>
-<sup><a href="games/0-day.md">Details</a></sup>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@tiger/tovarish"><img src="assets/thumbs/tovarish.jpg" alt="TOVARISH" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@tiger/tovarish"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TOVARISH&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -229,8 +192,6 @@ No new games yet today.
 <sup>Bodycam shooter</sup><br>
 <sup><a href="games/tovarish.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -245,7 +206,6 @@ No new games yet today.
 <sup>Isometric pixel-art shooter</sup><br>
 <sup><a href="https://github.com/janole/starwake">Source</a> · <a href="games/starwake.md">Details</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -253,7 +213,7 @@ No new games yet today.
 
 ## Simulation
 
-39 games
+31 games
 
 <table>
 <tr>
@@ -403,21 +363,12 @@ No new games yet today.
 <sup><a href="games/paperwing.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://novixteams.itch.io/survival-angler"><img src="assets/thumbs/survival-angler.jpg" alt="Survival Angler" title="Play in browser" width="100%"></a><br>
-<b><a href="https://novixteams.itch.io/survival-angler"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Survival Angler&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://novixteams.itch.io/survival-angler">@novixteams</a></sup><br>
-<sup>Open-world fishing and survival</sup><br>
-<sup><a href="games/survival-angler.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/thumbs/christmas-tree-simulator.jpg" alt="Christmas Tree Simulator" title="Play in browser" width="100%"></a><br>
 <b><a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Christmas Tree Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/oknatalia/christmas-tree-simulator">@oknatalia</a></sup><br>
 <sup>Pixel-art decorating sandbox</sup><br>
 <sup><a href="https://github.com/oknatalia/christmas-tree-simulator">Source</a> · <a href="games/christmas-tree-simulator.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/thumbs/free-at-sea.jpg" alt="Free at Sea" title="Play in browser" width="100%"></a><br>
 <b><a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Free at Sea&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -425,6 +376,8 @@ No new games yet today.
 <sup>Floating-town builder</sup><br>
 <sup><a href="https://github.com/SocialAcolyte/free-at-sea-game">Source</a> · <a href="games/free-at-sea.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cat-over-the-valley.vercel.app/"><img src="assets/thumbs/number-five-over-the-valley.jpg" alt="Number Five Over the Valley" title="Play in browser" width="100%"></a><br>
 <b><a href="https://cat-over-the-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Number Five Over the Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -439,8 +392,6 @@ No new games yet today.
 <sup>Flower-shop roguelike</sup><br>
 <sup><a href="games/florarium.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sintai-studio.itch.io/the-ground-level"><img src="assets/thumbs/the-ground-level.jpg" alt="The Ground Level" title="Play in browser" width="100%"></a><br>
 <b><a href="https://sintai-studio.itch.io/the-ground-level"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Ground Level&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -448,6 +399,8 @@ No new games yet today.
 <sup>Emergent village simulation</sup><br>
 <sup><a href="games/the-ground-level.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200"><img src="assets/thumbs/darkchart.jpg" alt="DARKCHART" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DARKCHART&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -462,22 +415,6 @@ No new games yet today.
 <sup>Junkyard digging and automation</sup><br>
 <sup><a href="games/steam-lost-bitcoin.md">Details</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5054180/"><img src="assets/thumbs/we-will-mine-baby-mine-demo.jpg" alt="We Will Mine Baby Mine Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5054180/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;We Will Mine Baby Mine Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MZSGameOfficial">@MZSGameOfficial</a></sup><br>
-<sup>Mining and tool upgrades</sup><br>
-<sup><a href="games/we-will-mine-baby-mine-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5614940/"><img src="assets/thumbs/ruff-day-demo.jpg" alt="Ruff Day Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5614940/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ruff Day Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/badronlabs.bsky.social">@badronlabs</a></sup><br>
-<sup>Co-op dog daycare management</sup><br>
-<sup><a href="games/ruff-day-demo.md">Details</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://lonelysail.app/"><img src="assets/thumbs/lonelysail.jpg" alt="LonelySail" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lonelysail.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LonelySail&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -487,36 +424,6 @@ No new games yet today.
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://whoismuzzy.itch.io/tinylogic#demo"><img src="assets/thumbs/tiny-logic.jpg" alt="Tiny Logic" title="Download" width="100%"></a><br>
-<b><a href="https://whoismuzzy.itch.io/tinylogic#demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tiny Logic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://whoismuzzy.itch.io/tinylogic">@whoismuzzy</a></sup><br>
-<sup>Digital electronics sandbox</sup><br>
-<sup><a href="games/tiny-logic.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com/"><img src="assets/thumbs/snow-realm.jpg" alt="Snow Realm" title="Play in browser" width="100%"></a><br>
-<b><a href="https://snowrealm.yivano.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snow Realm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://snowrealm.yivano.com/">@yanchuanlab</a></sup><br>
-<sup>Winter-town exploration</sup><br>
-<sup><a href="games/snow-realm.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5716100/"><img src="assets/thumbs/will-it-break-demo.jpg" alt="Will It Break? Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5716100/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Will It Break? Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.linkedin.com/company/ispyrgames/">Ispyr Games (Tito Belgrave)</a></sup><br>
-<sup>Physics stunt streaming sim</sup><br>
-<sup><a href="games/will-it-break-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://cometlink.rip"><img src="assets/thumbs/cometlink.jpg" alt="COMETLINK" title="Play in browser" width="100%"></a><br>
-<b><a href="https://cometlink.rip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;COMETLINK&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/HobbyBuilder/status/2130067816674201861">@HobbyBuilder</a></sup><br>
-<sup>Dial-up ISP tycoon</sup><br>
-<sup><a href="games/cometlink.md">Details</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="assets/thumbs/pocketling.jpg" alt="Pocketling" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pocketling&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -531,8 +438,6 @@ No new games yet today.
 <sup>Virtual pet toy</sup><br>
 <sup><a href="https://github.com/kevintngo/pocketling2">Source</a> · <a href="games/pocketling-2.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="Play in browser" width="100%"></a><br>
 <b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -540,6 +445,8 @@ No new games yet today.
 <sup>Farming-life sim</sup><br>
 <sup><a href="https://github.com/DJJJNabba/lantern-and-loam">Source</a> · <a href="games/lantern-and-loam.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="Play in browser" width="100%"></a><br>
 <b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -547,13 +454,8 @@ No new games yet today.
 <sup>Fishing simulator</sup><br>
 <sup><a href="games/misty-lake.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA: Yanyuan Free Roam" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA: Yanyuan Free Roam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
-<sup>Campus free-roam sandbox</sup><br>
-<sup><a href="https://github.com/sldyns/PKU-GTA">Source</a> · <a href="games/pku-gta.md">Details</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -561,7 +463,7 @@ No new games yet today.
 
 ## Adventure & puzzles
 
-71 games
+57 games
 
 <table>
 <tr>
@@ -787,28 +689,14 @@ No new games yet today.
 <sup><a href="https://github.com/77nnks/unknown-floor">Source</a> · <a href="games/unknown-floor.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tekatech.github.io/MorseCommander/"><img src="assets/thumbs/morse-commander.jpg" alt="Morse Commander" title="Play in browser" width="100%"></a><br>
-<b><a href="https://tekatech.github.io/MorseCommander/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Morse Commander&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/TekaTech/MorseCommander">@TekaTech</a></sup><br>
-<sup>Radio-room signal puzzle</sup><br>
-<sup><a href="https://github.com/TekaTech/MorseCommander">Source</a> · <a href="games/morse-commander.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://nitzanm23.github.io/laser-lab/"><img src="assets/thumbs/laser-lab.jpg" alt="Laser Lab" title="Play in browser" width="100%"></a><br>
-<b><a href="https://nitzanm23.github.io/laser-lab/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Laser Lab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/nitzanm23/laser-lab">@nitzanm23</a></sup><br>
-<sup>Laser and mirror puzzles</sup><br>
-<sup><a href="https://github.com/nitzanm23/laser-lab">Source</a> · <a href="games/laser-lab.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://yeoulgame.com/play/memories-stay"><img src="assets/thumbs/memories-stay.jpg" alt="Memories Stay" title="Play in browser" width="100%"></a><br>
 <b><a href="https://yeoulgame.com/play/memories-stay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Memories Stay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://yeoulgame.itch.io/memories-stay">@yeoulgame</a></sup><br>
 <sup>Pixel-art village exploration</sup><br>
 <sup><a href="games/memories-stay.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="assets/thumbs/last-light-shinygen.jpg" alt="Last Light" title="Play in browser" width="100%"></a><br>
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Light&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -816,8 +704,6 @@ No new games yet today.
 <sup>Night sailing adventure</sup><br>
 <sup><a href="games/last-light-shinygen.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/thumbs/synth-patch-hero.jpg" alt="Synth Patch Hero" title="Play in browser" width="100%"></a><br>
 <b><a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Synth Patch Hero&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -832,6 +718,8 @@ No new games yet today.
 <sup>Terraforming systems puzzle</sup><br>
 <sup><a href="games/terraform-inc.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://creouts.itch.io/gateglow"><img src="assets/thumbs/gateglow.jpg" alt="Gateglow" title="Play in browser" width="100%"></a><br>
 <b><a href="https://creouts.itch.io/gateglow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gateglow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -839,8 +727,6 @@ No new games yet today.
 <sup>Logic-gate puzzles</sup><br>
 <sup><a href="games/gateglow.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mandyandlucia.itch.io/mandy-the-last-tram"><img src="assets/thumbs/mandy-the-last-tram.jpg" alt="Mandy: The Last Tram" title="Play in browser" width="100%"></a><br>
 <b><a href="https://mandyandlucia.itch.io/mandy-the-last-tram"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mandy: The Last Tram&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -855,21 +741,14 @@ No new games yet today.
 <sup>Historical point-and-click mystery</sup><br>
 <sup><a href="https://github.com/djm81/ancient-secrets">Source</a> · <a href="games/ancient-secrets.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cryptowluha.github.io/summer-rewritten/"><img src="assets/thumbs/summer-rewritten.jpg" alt="SUMMER, REWRITTEN" title="Play in browser" width="100%"></a><br>
 <b><a href="https://cryptowluha.github.io/summer-rewritten/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SUMMER, REWRITTEN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cryptowluha/summer-rewritten/blob/main/README.md">@cryptowluha</a></sup><br>
 <sup>Time-loop visual novel</sup><br>
 <sup><a href="https://github.com/cryptowluha/summer-rewritten">Source</a> · <a href="games/summer-rewritten.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5552140/"><img src="assets/thumbs/birdwatcher-demo.jpg" alt="Birdwatcher Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5552140/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Birdwatcher Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/noblesteedau.bsky.social">@noblesteedau</a></sup><br>
-<sup>Birding exploration mystery</sup><br>
-<sup><a href="games/birdwatcher-demo.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5174520/"><img src="assets/thumbs/already-recorded-the-statement.jpg" alt="Already Recorded The Statement Demo" title="On Steam" width="100%"></a><br>
@@ -879,21 +758,14 @@ No new games yet today.
 <sup><a href="games/already-recorded-the-statement.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4733080/"><img src="assets/thumbs/simulacre-demo.jpg" alt="Simulacre Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4733080/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Simulacre Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@WestCorridorStudio">@WestCorridorStudio</a></sup><br>
-<sup>Co-op psychological horror</sup><br>
-<sup><a href="games/simulacre-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go"><img src="assets/thumbs/cozy-meadow-hens.jpg" alt="Cozy Meadow: Where Did the Hens Go?" title="Play in browser" width="100%"></a><br>
 <b><a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cozy Meadow: Where Did the Hens Go?&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go">@claudeovernight</a></sup><br>
 <sup>Cozy village adventure</sup><br>
 <sup><a href="games/cozy-meadow-hens.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claudeovernight.itch.io/the-late-post"><img src="assets/thumbs/the-late-post.jpg" alt="The Late Post" title="Play in browser" width="100%"></a><br>
 <b><a href="https://claudeovernight.itch.io/the-late-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Late Post&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -908,28 +780,12 @@ No new games yet today.
 <sup>Grid path puzzle</sup><br>
 <sup><a href="games/squiggle-beeblebuzz.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000"><img src="assets/thumbs/marlos-clockwork-tea-shop.jpg" alt="Marlo’s Clockwork Tea Shop" title="Run or build yourself" width="100%"></a><br>
 <b><a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Marlo’s Clockwork Tea Shop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000">@Jaka1603</a></sup><br>
 <sup>Point-and-click tea shop adventure</sup><br>
 <sup><a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000">Source</a> · <a href="games/marlos-clockwork-tea-shop.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5650800/"><img src="assets/thumbs/unholy-pepperoni-demo.jpg" alt="UNHOLY PEPPERONI Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5650800/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNHOLY PEPPERONI Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/BrothersJudas">@BrothersJudas</a></sup><br>
-<sup>Pizzeria horror prologue</sup><br>
-<sup><a href="games/unholy-pepperoni-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://indie-tk.itch.io/circuit-debugger"><img src="assets/thumbs/circuit-debugger.jpg" alt="Circuit Debugger" title="Play in browser" width="100%"></a><br>
-<b><a href="https://indie-tk.itch.io/circuit-debugger"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Circuit Debugger&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://indie-tk.itch.io/circuit-debugger">@indie-tk</a></sup><br>
-<sup>Circuit logic puzzle</sup><br>
-<sup><a href="games/circuit-debugger.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -964,21 +820,12 @@ No new games yet today.
 <sup><a href="games/karat-drop.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tuyoki.itch.io/of-the-world"><img src="assets/thumbs/of-the-world.jpg" alt="Of The World" title="Play in browser" width="100%"></a><br>
-<b><a href="https://tuyoki.itch.io/of-the-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Of The World&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://tuyoki.itch.io/of-the-world">@tuyoki</a></sup><br>
-<sup>Game Boy story adventure</sup><br>
-<sup><a href="games/of-the-world.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://needlestack.github.io/lest-c64/"><img src="assets/thumbs/lest-c64.jpg" alt="LEST" title="Play in browser" width="100%"></a><br>
 <b><a href="https://needlestack.github.io/lest-c64/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://needlestack.itch.io/lest-c64">@needlestack</a></sup><br>
 <sup>First-person action puzzles</sup><br>
 <sup><a href="https://github.com/needlestack/lest-c64">Source</a> · <a href="games/lest-c64.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/thumbs/orrow.jpg" alt="Orrow" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Orrow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -986,6 +833,8 @@ No new games yet today.
 <sup>Open-world exploration</sup><br>
 <sup><a href="games/orrow.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://svprod.itch.io/thimblegrid"><img src="assets/thumbs/thimblegrid.jpg" alt="Thimblegrid" title="Play in browser" width="100%"></a><br>
 <b><a href="https://svprod.itch.io/thimblegrid"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thimblegrid&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1000,15 +849,6 @@ No new games yet today.
 <sup>Holiday delivery adventure</sup><br>
 <sup><a href="games/better-late.md">Details</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Jeshuah71/FrostBricks#play-locally"><img src="assets/thumbs/frostbricks.jpg" alt="FrostBricks" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Jeshuah71/FrostBricks#play-locally"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FrostBricks&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Jeshuah71/FrostBricks/blob/main/README.md">@Jeshuah71</a></sup><br>
-<sup>Advent calendar puzzles</sup><br>
-<sup><a href="https://github.com/Jeshuah71/FrostBricks">Source</a> · <a href="games/frostbricks.md">Details</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5651630/"><img src="assets/thumbs/ever-demo.jpg" alt="EVER Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5651630/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EVER Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1016,6 +856,8 @@ No new games yet today.
 <sup>Narrative text adventure</sup><br>
 <sup><a href="games/ever-demo.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davit00.itch.io/office-escape-11-pm-dec-31"><img src="assets/thumbs/office-escape-dec-31.jpg" alt="Office Escape: 11 PM, Dec 31" title="Play in browser" width="100%"></a><br>
 <b><a href="https://davit00.itch.io/office-escape-11-pm-dec-31"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Office Escape: 11 PM, Dec 31&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1023,31 +865,6 @@ No new games yet today.
 <sup>Five-room browser escape game</sup><br>
 <sup><a href="games/office-escape-dec-31.md">Details</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://0-draft.github.io/hypebreak/"><img src="assets/thumbs/hypebreak.jpg" alt="HYPEBREAK" title="Play in browser" width="100%"></a><br>
-<b><a href="https://0-draft.github.io/hypebreak/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HYPEBREAK&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0-draft/hypebreak/blob/main/README.md">@kanywst</a></sup><br>
-<sup>Terminal hacking puzzle</sup><br>
-<sup><a href="https://github.com/0-draft/hypebreak">Source</a> · <a href="games/hypebreak.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://alborada.limaresearch.com/"><img src="assets/thumbs/alborada.jpg" alt="Alborada" title="Play in browser" width="100%"></a><br>
-<b><a href="https://alborada.limaresearch.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Alborada&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/batd3v/status/2128916359518069076">@batd3v</a></sup><br>
-<sup>Storybook adventure</sup><br>
-<sup><a href="games/alborada.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://paulmaaswinkel.itch.io/dinosorry"><img src="assets/thumbs/dinosorry.jpg" alt="Dinosorry" title="Play in browser" width="100%"></a><br>
-<b><a href="https://paulmaaswinkel.itch.io/dinosorry"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dinosorry&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/PaulMaaswinkel/status/2129325349183906227">@PaulMaaswinkel</a></sup><br>
-<sup>Isometric puzzle</sup><br>
-<sup><a href="games/dinosorry.md">Details</a></sup>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sandeep-aipm.github.io/vitra/"><img src="assets/thumbs/vitra.jpg" alt="Vitra" title="Play in browser" width="100%"></a><br>
 <b><a href="https://sandeep-aipm.github.io/vitra/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vitra&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1061,13 +878,6 @@ No new games yet today.
 <sup>by <a href="https://github.com/JGreene510/Cozy-Island-Match">@JGreene510</a></sup><br>
 <sup>Match-three puzzle</sup><br>
 <sup><a href="https://github.com/JGreene510/Cozy-Island-Match">Source</a> · <a href="games/cozy-island-match.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://marina-sunny-girl.itch.io/island-watching"><img src="assets/thumbs/island-watching.jpg" alt="Island Watching" title="Play in browser" width="100%"></a><br>
-<b><a href="https://marina-sunny-girl.itch.io/island-watching"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Island Watching&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MarinaSunnyGirl/status/2130768826736246812">@MarinaSunnyGirl</a></sup><br>
-<sup>Hidden object</sup><br>
-<sup><a href="games/island-watching.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -1086,29 +896,12 @@ No new games yet today.
 <sup><a href="https://github.com/ahmedfahim21/Under-One-Pane">Source</a> · <a href="games/under-one-pane.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://0xaell.github.io/Tria-Lumina/"><img src="assets/thumbs/tria-lumina.jpg" alt="Tria Lumina" title="Play in browser" width="100%"></a><br>
-<b><a href="https://0xaell.github.io/Tria-Lumina/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tria Lumina&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0xAell/Tria-Lumina">@0xAell</a></sup><br>
-<sup>Elemental match-3 puzzle</sup><br>
-<sup><a href="https://github.com/0xAell/Tria-Lumina">Source</a> · <a href="games/tria-lumina.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="Play in browser" width="100%"></a><br>
-<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
-<sup>Point-and-click escape room</sup><br>
-<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">Source</a> · <a href="games/power-trip.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
 <sup>Painted 2.5D story platformer</sup><br>
 <sup><a href="https://github.com/xIBBAx/ochrebound">Source</a> · <a href="games/ochrebound.md">Details</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1116,7 +909,7 @@ No new games yet today.
 
 ## Idle & incremental
 
-11 games
+8 games
 
 <table>
 <tr>
@@ -1151,21 +944,12 @@ No new games yet today.
 <sup><a href="games/kilowatt-valley.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5320510/"><img src="assets/thumbs/tiny-desk-pot-demo.jpg" alt="Tiny Desk Pot Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5320510/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tiny Desk Pot Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/aonorte.com">@aonorte.com</a></sup><br>
-<sup>Desktop vegetable growing</sup><br>
-<sup><a href="games/tiny-desk-pot-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://nullblackgames.itch.io/cyberdeck-runtime"><img src="assets/thumbs/cyberdeck-runtime.jpg" alt="Cyberdeck: Runtime" title="Play in browser" width="100%"></a><br>
 <b><a href="https://nullblackgames.itch.io/cyberdeck-runtime"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cyberdeck: Runtime&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nullblackgames.itch.io/cyberdeck-runtime">@nullblackgames</a></sup><br>
 <sup>Cyberpunk incremental strategy</sup><br>
 <sup><a href="games/cyberdeck-runtime.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5645120/"><img src="assets/thumbs/small-town-racing-idle-demo.jpg" alt="Small Town Racing: Idle Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5645120/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Small Town Racing: Idle Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1173,6 +957,8 @@ No new games yet today.
 <sup>Idle car workshop and drag racing</sup><br>
 <sup><a href="games/small-town-racing-idle-demo.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rapidswap.itch.io/abyss-miner-demo"><img src="assets/thumbs/abyss-miner-demo.jpg" alt="ABYSS MINER Demo" title="Play in browser" width="100%"></a><br>
 <b><a href="https://rapidswap.itch.io/abyss-miner-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ABYSS MINER Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1181,27 +967,11 @@ No new games yet today.
 <sup><a href="games/abyss-miner-demo.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5544900/"><img src="assets/thumbs/frog-forage-demo.jpg" alt="Frog Forage Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5544900/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frog Forage Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@Pixre">@Pixre</a></sup><br>
-<sup>Incremental foraging and farming</sup><br>
-<sup><a href="games/frog-forage-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5641140/"><img src="assets/thumbs/default-cube-demo.jpg" alt="Default Cube Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5641140/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Default Cube Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PIXELDEPTHDEV">@PIXELDEPTHDEV</a></sup><br>
 <sup>Incremental cube modifier sandbox</sup><br>
 <sup><a href="games/default-cube-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://chroda.itch.io/rainy-hours"><img src="assets/thumbs/rainy-hours.jpg" alt="Rainy Hours" title="Play in browser" width="100%"></a><br>
-<b><a href="https://chroda.itch.io/rainy-hours"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rainy Hours&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/chroda/status/2128829041490772230">@chroda</a></sup><br>
-<sup>Café idle game</sup><br>
-<sup><a href="games/rainy-hours.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1211,7 +981,7 @@ No new games yet today.
 
 ## Action
 
-76 games
+66 games
 
 <table>
 <tr>
@@ -1453,27 +1223,11 @@ No new games yet today.
 <sup><a href="https://github.com/Sandeep-AIPM/pinpaws">Source</a> · <a href="games/pinpaws.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://kojdad-alt.github.io/RuGee/"><img src="assets/thumbs/rugee.jpg" alt="RuGee" title="Play in browser" width="100%"></a><br>
-<b><a href="https://kojdad-alt.github.io/RuGee/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RuGee&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/kojdad-alt/RuGee/blob/main/README.md">@kojdad-alt</a></sup><br>
-<sup>Survivors-like roguelite</sup><br>
-<sup><a href="https://github.com/kojdad-alt/RuGee">Source</a> · <a href="games/rugee.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5671900/UNFIT_Demo/"><img src="assets/thumbs/unfit-demo.jpg" alt="UNFIT Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5671900/UNFIT_Demo/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNFIT Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by wyrz and am.</sup><br>
 <sup>Multiplayer party elimination</sup><br>
 <sup><a href="games/unfit-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://alexstuf.itch.io/alex"><img src="assets/thumbs/alex-demo.jpg" alt="Alex! DEMO" title="Download" width="100%"></a><br>
-<b><a href="https://alexstuf.itch.io/alex"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Alex! DEMO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/alexstuf_/status/2128611086534594674">@alexstuf_</a></sup><br>
-<sup>Fast 2D platformer</sup><br>
-<sup><a href="games/alex-demo.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://nigec.itch.io/swim-the-7-seas"><img src="assets/thumbs/swim-the-7-seas.jpg" alt="Swim The 7 Seas" title="Play in browser" width="100%"></a><br>
@@ -1481,13 +1235,6 @@ No new games yet today.
 <sup>by <a href="https://nigec.itch.io/swim-the-7-seas">@nigec</a></sup><br>
 <sup>Endless swimming arcade</sup><br>
 <sup><a href="games/swim-the-7-seas.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://plasma72.itch.io/try-0"><img src="assets/thumbs/try-0.jpg" alt="Try 0" title="Play in browser" width="100%"></a><br>
-<b><a href="https://plasma72.itch.io/try-0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Try 0&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://plasma72.itch.io/try-0">@plasma72</a></sup><br>
-<sup>Precision platformer</sup><br>
-<sup><a href="games/try-0.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -1552,21 +1299,14 @@ No new games yet today.
 <sup><a href="games/if-it-aint-baroque.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5022880/"><img src="assets/thumbs/increlemental-demo.jpg" alt="Increlemental Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5022880/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Increlemental Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/gatatrukostudio.bsky.social">@gatatrukostudio</a></sup><br>
-<sup>Elemental bullet heaven</sup><br>
-<sup><a href="games/increlemental-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://nupanic.itch.io/mothlit-run"><img src="assets/thumbs/mothlit-run.jpg" alt="Mothlit Run" title="Play in browser" width="100%"></a><br>
 <b><a href="https://nupanic.itch.io/mothlit-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mothlit Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nupanic.itch.io/mothlit-run">@nupanic</a></sup><br>
 <sup>Timed lantern arcade</sup><br>
 <sup><a href="games/mothlit-run.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="assets/thumbs/pot-hat-penguin.jpg" alt="Pot-Hat Penguin: The Runaway Egg" title="Play in browser" width="100%"></a><br>
 <b><a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pot-Hat Penguin: The Runaway Egg&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1581,8 +1321,6 @@ No new games yet today.
 <sup>Top-down boss rush</sup><br>
 <sup><a href="games/crystal-knight.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5546250/"><img src="assets/thumbs/what-a-wish-demo.jpg" alt="What a Wish Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5546250/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;What a Wish Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1590,6 +1328,8 @@ No new games yet today.
 <sup>Bubble-popping upgrade adventure</sup><br>
 <sup><a href="games/what-a-wish-demo.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5580910/"><img src="assets/thumbs/spellthief-borrowed-galaxy-demo.jpg" alt="Spellthief: The Borrowed Galaxy Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5580910/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Spellthief: The Borrowed Galaxy Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1604,8 +1344,6 @@ No new games yet today.
 <sup>Multiplayer action adventure</sup><br>
 <sup><a href="games/skein.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://attiladev.itch.io/storm-racer"><img src="assets/thumbs/storm-racer.jpg" alt="Storm Racer" title="Play in browser" width="100%"></a><br>
 <b><a href="https://attiladev.itch.io/storm-racer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Storm Racer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1613,6 +1351,8 @@ No new games yet today.
 <sup>Egg-collecting arcade game</sup><br>
 <sup><a href="games/storm-racer.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ootssu.itch.io/relic-run"><img src="assets/thumbs/relic-run-ootssu.jpg" alt="Relic Run" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ootssu.itch.io/relic-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Relic Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1627,8 +1367,6 @@ No new games yet today.
 <sup>Automatic-attack survival</sup><br>
 <sup><a href="https://github.com/dudusotero/blocky-survivors">Source</a> · <a href="games/blocky-survivors.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://goodjunghee.itch.io/cursed-arsenal"><img src="assets/thumbs/cursed-arsenal.jpg" alt="CURSED ARSENAL Demo" title="Play in browser" width="100%"></a><br>
 <b><a href="https://goodjunghee.itch.io/cursed-arsenal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CURSED ARSENAL Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1636,6 +1374,8 @@ No new games yet today.
 <sup>Automatic-attack action roguelite</sup><br>
 <sup><a href="games/cursed-arsenal.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5647020/"><img src="assets/thumbs/gallows-tide-demo.jpg" alt="Gallows Tide Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5647020/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gallows Tide Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1650,8 +1390,6 @@ No new games yet today.
 <sup>One-button arcade</sup><br>
 <sup><a href="https://github.com/cenetex/moth">Source</a> · <a href="games/moth.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://redneck.hertzmc.com/"><img src="assets/thumbs/grand-theft-tractor.jpg" alt="Grand Theft Tractor" title="Play in browser" width="100%"></a><br>
 <b><a href="https://redneck.hertzmc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Tractor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1659,6 +1397,8 @@ No new games yet today.
 <sup>Open-world redneck parody</sup><br>
 <sup><a href="games/grand-theft-tractor.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/2659460/"><img src="assets/thumbs/blood-of-rome.jpg" alt="Blood of Rome" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/2659460/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Blood of Rome&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1673,28 +1413,12 @@ No new games yet today.
 <sup>Mythic archery defense</sup><br>
 <sup><a href="games/astra-lankas-gate.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://captain-princess.itch.io/toro-plaza-de-toros"><img src="assets/thumbs/toro-plaza-de-toros.jpg" alt="TORO — Plaza de Toros" title="Play in browser" width="100%"></a><br>
 <b><a href="https://captain-princess.itch.io/toro-plaza-de-toros"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TORO — Plaza de Toros&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/madameperdante/status/2130441477515788312">@madameperdante</a></sup><br>
 <sup>Arena dodging arcade</sup><br>
 <sup><a href="games/toro-plaza-de-toros.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://engincanklmci.github.io/cafe-rush/"><img src="assets/thumbs/cafe-rush.jpg" alt="Cafe Rush" title="Play in browser" width="100%"></a><br>
-<b><a href="https://engincanklmci.github.io/cafe-rush/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cafe Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/engincanklmci/cafe-rush">@engincanklmci</a></sup><br>
-<sup>Café order arcade</sup><br>
-<sup><a href="https://github.com/engincanklmci/cafe-rush">Source</a> · <a href="games/cafe-rush.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/g9i9u4gyhk"><img src="assets/thumbs/harbor-heat.jpg" alt="Harbor Heat" title="Play in browser" width="100%"></a><br>
-<b><a href="https://opengame.io/g/g9i9u4gyhk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Harbor Heat&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/kitsutoma1345/status/2130420377939747212">@kitsutoma1345</a></sup><br>
-<sup>Low-poly crime delivery</sup><br>
-<sup><a href="games/harbor-heat.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -1706,41 +1430,18 @@ No new games yet today.
 <sup><a href="games/skate-runner.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://remix.gg/g/beer-crate-tower"><img src="assets/thumbs/beer-crate-tower.jpg" alt="Beer Crate Tower" title="Play in browser" width="100%"></a><br>
-<b><a href="https://remix.gg/g/beer-crate-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Beer Crate Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/thanhtin090995/status/2130816131527278710">@thanhtin090995</a></sup><br>
-<sup>Balance driving arcade</sup><br>
-<sup><a href="games/beer-crate-tower.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@chucky/offpulse"><img src="assets/thumbs/offpulse.jpg" alt="OFFPULSE" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@chucky/offpulse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OFFPULSE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/chukinice/status/2130801737040572613">@chukinice</a></sup><br>
 <sup>First-person rooftop runner</sup><br>
 <sup><a href="games/offpulse.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://schwxitz.itch.io/not-that-one-censor-chan"><img src="assets/thumbs/not-that-one-censor-chan.jpg" alt="Not That One, Censor-chan!" title="Play in browser" width="100%"></a><br>
 <b><a href="https://schwxitz.itch.io/not-that-one-censor-chan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Not That One, Censor-chan!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/schwxitz/status/2130827818041053597">@schwxitz</a></sup><br>
 <sup>One-button reaction game</sup><br>
 <sup><a href="games/not-that-one-censor-chan.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://bottomfeeder.vercel.app"><img src="assets/thumbs/scum-and-glitter.jpg" alt="SCUM &amp; GLITTER" title="Play in browser" width="100%"></a><br>
-<b><a href="https://bottomfeeder.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SCUM &amp; GLITTER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/daronthedragon/scum-and-glitter">@daronthedragon</a></sup><br>
-<sup>Isometric souls-like</sup><br>
-<sup><a href="https://github.com/daronthedragon/scum-and-glitter">Source</a> · <a href="games/scum-and-glitter.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://gamedev-portfolio-eight.vercel.app/play/godot-platformer-feel/"><img src="assets/thumbs/coyote-time.jpg" alt="Coyote Time" title="Play in browser" width="100%"></a><br>
-<b><a href="https://gamedev-portfolio-eight.vercel.app/play/godot-platformer-feel/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coyote Time&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/arifism1/godot-platformer-feel">@arifism1</a></sup><br>
-<sup>Precision platformer</sup><br>
-<sup><a href="https://github.com/arifism1/godot-platformer-feel">Source</a> · <a href="games/coyote-time.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -1759,21 +1460,14 @@ No new games yet today.
 <sup><a href="https://github.com/abhishekraok/bhasma">Source</a> · <a href="games/bhasma.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="Play in browser" width="100%"></a><br>
-<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
-<sup>Growing-abduction action</sup><br>
-<sup><a href="games/ufo-harvest.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="Play in browser" width="100%"></a><br>
 <b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
 <sup>Mine-cart ride</sup><br>
 <sup><a href="games/bandits-gold-rush.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="Play in browser" width="100%"></a><br>
 <b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1788,8 +1482,6 @@ No new games yet today.
 <sup>Gravity-flipping shop arcade</sup><br>
 <sup><a href="https://github.com/itzebe/chaos-kiosk">Source</a> · <a href="games/chaos-kiosk.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="Play in browser" width="100%"></a><br>
 <b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1797,8 +1489,6 @@ No new games yet today.
 <sup>Gothic side-scrolling action</sup><br>
 <sup><a href="games/emberwick.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1806,7 +1496,7 @@ No new games yet today.
 
 ## Strategy
 
-26 games
+17 games
 
 <table>
 <tr>
@@ -1880,28 +1570,12 @@ No new games yet today.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://memir.itch.io/dungeon-escort"><img src="assets/thumbs/dungeon-escort.jpg" alt="Dungeon Escort" title="Play in browser" width="100%"></a><br>
-<b><a href="https://memir.itch.io/dungeon-escort"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dungeon Escort&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://memir.itch.io/dungeon-escort">@memir</a></sup><br>
-<sup>Knight escort management</sup><br>
-<sup><a href="games/dungeon-escort.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://bigmaexle.itch.io/workaround"><img src="assets/thumbs/workaround.jpg" alt="WorkAround" title="Play in browser" width="100%"></a><br>
-<b><a href="https://bigmaexle.itch.io/workaround"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WorkAround&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bigmaexle.itch.io/workaround">@bigmaexle</a></sup><br>
-<sup>Deckbuilding staff scheduling</sup><br>
-<sup><a href="games/workaround.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://vargburz.itch.io/the-abyss-has-teeth"><img src="assets/thumbs/the-abyss-has-teeth.jpg" alt="The Abyss Has Teeth" title="Play in browser" width="100%"></a><br>
 <b><a href="https://vargburz.itch.io/the-abyss-has-teeth"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Abyss Has Teeth&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://vargburz.itch.io/the-abyss-has-teeth">@vargburz</a></sup><br>
 <sup>Roguelike deckbuilder</sup><br>
 <sup><a href="games/the-abyss-has-teeth.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5458590/"><img src="assets/thumbs/copper-champions-demo.jpg" alt="Copper Champions Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5458590/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Copper Champions Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1910,28 +1584,14 @@ No new games yet today.
 <sup><a href="games/copper-champions-demo.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://aleon0530.itch.io/horns-helms"><img src="assets/thumbs/horns-and-helms.jpg" alt="Horns &amp; Helms" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aleon0530.itch.io/horns-helms"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Horns &amp; Helms&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Aleon0530/status/2129378968629563405">@Aleon0530</a></sup><br>
-<sup>Hand-drawn lane strategy</sup><br>
-<sup><a href="games/horns-and-helms.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://aimon.gg/play/"><img src="assets/thumbs/aimon-battle-tower.jpg" alt="AIMON: Battle Tower" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aimon.gg/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AIMON: Battle Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aimon.gg/">Lucid Twins</a></sup><br>
-<sup>Turn-based creature battles</sup><br>
-<sup><a href="games/aimon-battle-tower.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://enr-beck.github.io/quadrant-reign/"><img src="assets/thumbs/quadrant-reign.jpg" alt="Quadrant Reign" title="Play in browser" width="100%"></a><br>
 <b><a href="https://enr-beck.github.io/quadrant-reign/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quadrant Reign&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/enr-beck/quadrant-reign">@enr-beck</a></sup><br>
 <sup>Tick-based space empire strategy</sup><br>
 <sup><a href="https://github.com/enr-beck/quadrant-reign">Source</a> · <a href="games/quadrant-reign.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lukerdev.itch.io/emberduel"><img src="assets/thumbs/emberduel.jpg" alt="Emberduel" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lukerdev.itch.io/emberduel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberduel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1946,8 +1606,6 @@ No new games yet today.
 <sup>Bunker survival strategy</sup><br>
 <sup><a href="games/night-haul.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://reefworks.itch.io/atoll-rising"><img src="assets/thumbs/atoll-rising.jpg" alt="Atoll Rising" title="Play in browser" width="100%"></a><br>
 <b><a href="https://reefworks.itch.io/atoll-rising"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Atoll Rising&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1955,13 +1613,8 @@ No new games yet today.
 <sup>Planet-scale real-time strategy</sup><br>
 <sup><a href="games/atoll-rising.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4207000/"><img src="assets/thumbs/curse-of-cards-demo.jpg" alt="Curse of Cards Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4207000/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Curse of Cards Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/moonrunegames.bsky.social">@moonrunegames</a></sup><br>
-<sup>First-person deckbuilding roguelike</sup><br>
-<sup><a href="games/curse-of-cards-demo.md">Details</a></sup>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gallmerci.itch.io/dragon-crawl"><img src="assets/thumbs/dragon-crawl.jpg" alt="Dragon Crawl" title="Download" width="100%"></a><br>
 <b><a href="https://gallmerci.itch.io/dragon-crawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dragon Crawl&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1969,44 +1622,12 @@ No new games yet today.
 <sup>Turn-based squad tactics</sup><br>
 <sup><a href="games/dragon-crawl.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://santiago-pan.github.io/lanefall/"><img src="assets/thumbs/lanefall.jpg" alt="Lanefall" title="Play in browser" width="100%"></a><br>
 <b><a href="https://santiago-pan.github.io/lanefall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lanefall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/santiago-pan/lanefall/blob/main/README.md">@santiago-pan</a></sup><br>
 <sup>Turn-based space 4X</sup><br>
 <sup><a href="https://github.com/santiago-pan/lanefall">Source</a> · <a href="games/lanefall.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://maxt3r1.github.io/iron-atlas/"><img src="assets/thumbs/iron-atlas.jpg" alt="IRON ATLAS" title="Play in browser" width="100%"></a><br>
-<b><a href="https://maxt3r1.github.io/iron-atlas/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;IRON ATLAS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/MaxT3r1/iron-atlas/blob/main/README.md">@MaxT3r1</a></sup><br>
-<sup>Real-time world map strategy</sup><br>
-<sup><a href="https://github.com/MaxT3r1/iron-atlas">Source</a> · <a href="games/iron-atlas.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://micoli.github.io/masquerader/"><img src="assets/thumbs/masquerader.jpg" alt="Masquerader" title="Play in browser" width="100%"></a><br>
-<b><a href="https://micoli.github.io/masquerader/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Masquerader&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/micoli/masquerader">@micoli</a></sup><br>
-<sup>Social deduction</sup><br>
-<sup><a href="https://github.com/micoli/masquerader">Source</a> · <a href="games/masquerader.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://frontier-islands-multiplayer.jacobnathan1718.workers.dev/"><img src="assets/thumbs/frontier-islands.jpg" alt="Frontier Islands" title="Play in browser" width="100%"></a><br>
-<b><a href="https://frontier-islands-multiplayer.jacobnathan1718.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frontier Islands&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/JNathan34/Frontier-Islands">@JNathan34</a></sup><br>
-<sup>Isometric island builder</sup><br>
-<sup><a href="https://github.com/JNathan34/Frontier-Islands">Source</a> · <a href="games/frontier-islands.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://gamedev-portfolio-eight.vercel.app/play/crowd-nav-doors/"><img src="assets/thumbs/shutter-siege.jpg" alt="Shutter Siege" title="Play in browser" width="100%"></a><br>
-<b><a href="https://gamedev-portfolio-eight.vercel.app/play/crowd-nav-doors/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shutter Siege&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/arifism1/crowd-nav-doors">@arifism1</a></sup><br>
-<sup>Gate-defence tower game</sup><br>
-<sup><a href="https://github.com/arifism1/crowd-nav-doors">Source</a> · <a href="games/shutter-siege.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2016,7 +1637,7 @@ No new games yet today.
 
 ## Racing
 
-20 games
+19 games
 
 <table>
 <tr>
@@ -2150,21 +1771,14 @@ No new games yet today.
 <sup><a href="games/bangkok-motorbike-simulator.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://race.pixiforge.com/"><img src="assets/thumbs/tape-race.jpg" alt="Tape Race" title="Play in browser" width="100%"></a><br>
-<b><a href="https://race.pixiforge.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tape Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/AndersMad/status/2128557695783342352">@AndersMad</a></sup><br>
-<sup>1980s arcade racer</sup><br>
-<sup><a href="games/tape-race.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://lahmho.itch.io/three-borders"><img src="assets/thumbs/three-borders.jpg" alt="Three Borders" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lahmho.itch.io/three-borders"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Three Borders&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lahm_ho/status/2130971410931831154">@lahm_ho</a></sup><br>
 <sup>Road-trip time-attack driving</sup><br>
 <sup><a href="games/three-borders.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="Play in browser" width="100%"></a><br>
 <b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -2173,6 +1787,7 @@ No new games yet today.
 <sup><a href="https://github.com/antodippo/g-race">Source</a> · <a href="games/g-race.md">Details</a></sup>
 </td>
 <td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -2180,7 +1795,7 @@ No new games yet today.
 
 ## Role-playing
 
-17 games
+14 games
 
 <table>
 <tr>
@@ -2261,22 +1876,6 @@ No new games yet today.
 <sup><a href="games/morlume.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4758110/"><img src="assets/thumbs/a-short-quest-demo.jpg" alt="A Short Quest Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4758110/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Short Quest Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/SilentMoon_Dev">@SilentMoon_Dev</a></sup><br>
-<sup>First-person fantasy RPG</sup><br>
-<sup><a href="games/a-short-quest-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5602390/"><img src="assets/thumbs/mochi-conquest-demo.jpg" alt="Mochi Conquest Demo" title="On Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5602390/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Conquest Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MochiMoshiGames">@MochiMoshiGames</a></sup><br>
-<sup>Party-based dungeon JRPG</sup><br>
-<sup><a href="games/mochi-conquest-demo.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/thumbs/aetherbound-demo.jpg" alt="Aetherbound Demo" title="Play in browser" width="100%"></a><br>
 <b><a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aetherbound Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://aether-bound.itch.io/aetherbound-demo">@aether-bound</a></sup><br>
@@ -2290,6 +1889,8 @@ No new games yet today.
 <sup>Idle extraction RPG</sup><br>
 <sup><a href="games/psychobyl.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://acerisdigitalfoundry.itch.io/gloamdown"><img src="assets/thumbs/gloamdown.jpg" alt="Gloamdown" title="Play in browser" width="100%"></a><br>
 <b><a href="https://acerisdigitalfoundry.itch.io/gloamdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gloamdown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -2297,21 +1898,12 @@ No new games yet today.
 <sup>First-person dungeon crawler</sup><br>
 <sup><a href="games/gloamdown.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="assets/thumbs/ashgate.jpg" alt="Ashgate" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ashgate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/ashgate/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>Sci-fi turn-based RPG</sup><br>
 <sup><a href="https://github.com/kevintngo/ashgate">Source</a> · <a href="games/ashgate.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://wildpage-playtest.wildpage.workers.dev/"><img src="assets/thumbs/wildpage.jpg" alt="Wildpage" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wildpage-playtest.wildpage.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wildpage&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/yasukke00/status/2130630220604690663">@yasukke00</a></sup><br>
-<sup>Deckbuilding roguelite RPG</sup><br>
-<sup><a href="games/wildpage.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2321,7 +1913,7 @@ No new games yet today.
 
 ## Sports
 
-3 games
+2 games
 
 <table>
 <tr>
@@ -2339,13 +1931,7 @@ No new games yet today.
 <sup>Downhill mountain biking</sup><br>
 <sup><a href="games/fall-line-mtb.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
-<sup>Gravity bowling and curling</sup><br>
-<sup><a href="games/well-shot.md">Details</a></sup>
-</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -2420,7 +2006,7 @@ No new games yet today.
 
 ## About this list
 
-New original games and playable prototypes, mostly from solo developers and small teams, including commercial and closed-source releases. 260 of the 298 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. The list doesn’t filter by development tools: games made with or without AI are both welcome. When a creator has said which AI model they used, the game’s page names it.
+New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 222 of the 244 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the game’s page lists them.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 

@@ -2,11 +2,11 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">个人和小团队做的新游戏，大多点开就能在浏览器里玩。</p>
+<p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>298</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>244</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 39 · <a href="#genre-adventure">冒险与解谜</a> 71 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 76 · <a href="#genre-strategy">策略游戏</a> 26 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 3 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 24 · <a href="#genre-simulation">模拟游戏</a> 31 · <a href="#genre-adventure">冒险与解谜</a> 57 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 66 · <a href="#genre-strategy">策略游戏</a> 17 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 14 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -20,7 +20,7 @@
 
 ## 射击游戏
 
-29 款游戏
+24 款游戏
 
 <table>
 <tr>
@@ -140,34 +140,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hamurapa.itch.io/space-survival-dread-mother"><img src="assets/thumbs/space-survival-dread-mother.jpg" alt="Space Survival: Dread Mother" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://hamurapa.itch.io/space-survival-dread-mother"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Space Survival: Dread Mother&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://hamurapa.itch.io/space-survival-dread-mother">@hamurapa</a></sup><br>
-<sup>俯视角科幻生存试玩</sup><br>
-<sup><a href="games/space-survival-dread-mother.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5519060/"><img src="assets/thumbs/zero-sievert-2-demo.jpg" alt="ZERO Sievert 2 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5519060/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ZERO Sievert 2 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/weareunderdog.bsky.social">@weareunderdog</a></sup><br>
-<sup>合作撤离射击</sup><br>
-<sup><a href="games/zero-sievert-2-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/hollowcore/"><img src="assets/thumbs/hollowcore.jpg" alt="HOLLOWCORE" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/hollowcore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HOLLOWCORE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/hollowcore/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>俯视角弹幕地牢射击</sup><br>
 <sup><a href="https://github.com/kevintngo/hollowcore">源码</a> · <a href="games/hollowcore.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://0xaell.github.io/Ante-Motum/"><img src="assets/thumbs/ante-motum.jpg" alt="Ante Motum: The First Machine" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://0xaell.github.io/Ante-Motum/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ante Motum: The First Machine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0xAell/Ante-Motum/blob/main/README.md">@0xAell</a></sup><br>
-<sup>操纵时间的节奏射击</sup><br>
-<sup><a href="https://github.com/0xAell/Ante-Motum">源码</a> · <a href="games/ante-motum.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://takingtimeback.itch.io/santas-last-delivery"><img src="assets/thumbs/santas-last-delivery.jpg" alt="圣诞老人的最后一趟送货" title="浏览器直接玩" width="100%"></a><br>
@@ -186,13 +163,6 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://blueribs1.itch.io/infinigun"><img src="assets/thumbs/infinigun.jpg" alt="InfiniGun" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://blueribs1.itch.io/infinigun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;InfiniGun&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://blueribs1.itch.io/infinigun">@blueribs1</a></sup><br>
-<sup>俯视角生存射击</sup><br>
-<sup><a href="games/infinigun.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://cha-mika.itch.io/loot-girl-survivor"><img src="assets/thumbs/loot-girl-survivor.jpg" alt="Loot Girl Survivor" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cha-mika.itch.io/loot-girl-survivor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Loot Girl Survivor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kotamika0315/status/2130583034886004746">@kotamika0315</a></sup><br>
@@ -206,8 +176,6 @@
 <sup>变形机甲射击</sup><br>
 <sup><a href="games/rising-gale.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nightshift.chirostudio.xyz"><img src="assets/thumbs/night-shift-st-vesper.jpg" alt="NIGHT SHIFT — St. Vesper General" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://nightshift.chirostudio.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;NIGHT SHIFT — St. Vesper General&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -215,13 +183,8 @@
 <sup>医院生存射击</sup><br>
 <sup><a href="games/night-shift-st-vesper.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://wavedash.com/games/0day"><img src="assets/thumbs/0-day.jpg" alt="0-Day" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://wavedash.com/games/0day"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;0-Day&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/zerodhin/status/2130667089648361954">@zerodhin</a></sup><br>
-<sup>合作双摇杆射击</sup><br>
-<sup><a href="games/0-day.zh-CN.md">详情</a></sup>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@tiger/tovarish"><img src="assets/thumbs/tovarish.jpg" alt="TOVARISH" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@tiger/tovarish"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TOVARISH&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -229,8 +192,6 @@
 <sup>随身摄像头视角射击</sup><br>
 <sup><a href="games/tovarish.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -245,7 +206,6 @@
 <sup>等距视角像素射击</sup><br>
 <sup><a href="https://github.com/janole/starwake">源码</a> · <a href="games/starwake.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -253,7 +213,7 @@
 
 ## 模拟游戏
 
-39 款游戏
+31 款游戏
 
 <table>
 <tr>
@@ -403,21 +363,12 @@
 <sup><a href="games/paperwing.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://novixteams.itch.io/survival-angler"><img src="assets/thumbs/survival-angler.jpg" alt="Survival Angler" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://novixteams.itch.io/survival-angler"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Survival Angler&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://novixteams.itch.io/survival-angler">@novixteams</a></sup><br>
-<sup>开放世界钓鱼与生存</sup><br>
-<sup><a href="games/survival-angler.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/thumbs/christmas-tree-simulator.jpg" alt="圣诞树模拟器" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞树模拟器&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/oknatalia/christmas-tree-simulator">@oknatalia</a></sup><br>
 <sup>像素装饰沙盒</sup><br>
 <sup><a href="https://github.com/oknatalia/christmas-tree-simulator">源码</a> · <a href="games/christmas-tree-simulator.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/thumbs/free-at-sea.jpg" alt="Free at Sea" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Free at Sea&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -425,6 +376,8 @@
 <sup>海上浮城建造</sup><br>
 <sup><a href="https://github.com/SocialAcolyte/free-at-sea-game">源码</a> · <a href="games/free-at-sea.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cat-over-the-valley.vercel.app/"><img src="assets/thumbs/number-five-over-the-valley.jpg" alt="Number Five Over the Valley" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cat-over-the-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Number Five Over the Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -439,8 +392,6 @@
 <sup>花店模拟 Roguelike</sup><br>
 <sup><a href="games/florarium.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sintai-studio.itch.io/the-ground-level"><img src="assets/thumbs/the-ground-level.jpg" alt="The Ground Level" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://sintai-studio.itch.io/the-ground-level"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Ground Level&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -448,6 +399,8 @@
 <sup>自主运转的村庄模拟</sup><br>
 <sup><a href="games/the-ground-level.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200"><img src="assets/thumbs/darkchart.jpg" alt="DARKCHART" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DARKCHART&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -462,22 +415,6 @@
 <sup>废品场挖掘与自动化</sup><br>
 <sup><a href="games/steam-lost-bitcoin.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5054180/"><img src="assets/thumbs/we-will-mine-baby-mine-demo.jpg" alt="We Will Mine Baby Mine 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5054180/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;We Will Mine Baby Mine 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MZSGameOfficial">@MZSGameOfficial</a></sup><br>
-<sup>挖掘与工具升级</sup><br>
-<sup><a href="games/we-will-mine-baby-mine-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5614940/"><img src="assets/thumbs/ruff-day-demo.jpg" alt="Ruff Day 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5614940/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ruff Day 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/badronlabs.bsky.social">@badronlabs</a></sup><br>
-<sup>合作经营狗狗日托中心</sup><br>
-<sup><a href="games/ruff-day-demo.zh-CN.md">详情</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://lonelysail.app/"><img src="assets/thumbs/lonelysail.jpg" alt="孤帆" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lonelysail.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;孤帆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -487,36 +424,6 @@
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://whoismuzzy.itch.io/tinylogic#demo"><img src="assets/thumbs/tiny-logic.jpg" alt="Tiny Logic" title="需下载" width="100%"></a><br>
-<b><a href="https://whoismuzzy.itch.io/tinylogic#demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tiny Logic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://whoismuzzy.itch.io/tinylogic">@whoismuzzy</a></sup><br>
-<sup>数字电路沙盒</sup><br>
-<sup><a href="games/tiny-logic.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://snowrealm.yivano.com/"><img src="assets/thumbs/snow-realm.jpg" alt="雪境" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://snowrealm.yivano.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪境&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://snowrealm.yivano.com/">@yanchuanlab</a></sup><br>
-<sup>冬日小镇探索</sup><br>
-<sup><a href="games/snow-realm.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5716100/"><img src="assets/thumbs/will-it-break-demo.jpg" alt="Will It Break? 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5716100/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Will It Break? 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.linkedin.com/company/ispyrgames/">Ispyr Games (Tito Belgrave)</a></sup><br>
-<sup>物理特技直播模拟</sup><br>
-<sup><a href="games/will-it-break-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://cometlink.rip"><img src="assets/thumbs/cometlink.jpg" alt="COMETLINK" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://cometlink.rip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;COMETLINK&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/HobbyBuilder/status/2130067816674201861">@HobbyBuilder</a></sup><br>
-<sup>拨号网络公司经营</sup><br>
-<sup><a href="games/cometlink.zh-CN.md">详情</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling/"><img src="assets/thumbs/pocketling.jpg" alt="Pocketling" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pocketling&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -531,8 +438,6 @@
 <sup>电子宠物玩具</sup><br>
 <sup><a href="https://github.com/kevintngo/pocketling2">源码</a> · <a href="games/pocketling-2.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -540,6 +445,8 @@
 <sup>田园生活模拟</sup><br>
 <sup><a href="https://github.com/DJJJNabba/lantern-and-loam">源码</a> · <a href="games/lantern-and-loam.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gonefishing.fun"><img src="assets/thumbs/misty-lake.jpg" alt="Misty Lake" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -547,13 +454,8 @@
 <sup>钓鱼模拟</sup><br>
 <sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/thumbs/pku-gta.jpg" alt="PKU-GTA · 燕园自由行" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://sldyns.github.io/PKU-GTA/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PKU-GTA · 燕园自由行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/sldyns/PKU-GTA">@sldyns</a></sup><br>
-<sup>校园自由漫游沙盒</sup><br>
-<sup><a href="https://github.com/sldyns/PKU-GTA">源码</a> · <a href="games/pku-gta.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -561,7 +463,7 @@
 
 ## 冒险与解谜
 
-71 款游戏
+57 款游戏
 
 <table>
 <tr>
@@ -787,28 +689,14 @@
 <sup><a href="https://github.com/77nnks/unknown-floor">源码</a> · <a href="games/unknown-floor.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tekatech.github.io/MorseCommander/"><img src="assets/thumbs/morse-commander.jpg" alt="Morse Commander" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://tekatech.github.io/MorseCommander/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Morse Commander&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/TekaTech/MorseCommander">@TekaTech</a></sup><br>
-<sup>电台信号解谜</sup><br>
-<sup><a href="https://github.com/TekaTech/MorseCommander">源码</a> · <a href="games/morse-commander.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://nitzanm23.github.io/laser-lab/"><img src="assets/thumbs/laser-lab.jpg" alt="Laser Lab" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://nitzanm23.github.io/laser-lab/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Laser Lab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/nitzanm23/laser-lab">@nitzanm23</a></sup><br>
-<sup>激光与镜面解谜</sup><br>
-<sup><a href="https://github.com/nitzanm23/laser-lab">源码</a> · <a href="games/laser-lab.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://yeoulgame.com/play/memories-stay"><img src="assets/thumbs/memories-stay.jpg" alt="Memories Stay" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://yeoulgame.com/play/memories-stay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Memories Stay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://yeoulgame.itch.io/memories-stay">@yeoulgame</a></sup><br>
 <sup>像素村庄探索</sup><br>
 <sup><a href="games/memories-stay.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="assets/thumbs/last-light-shinygen.jpg" alt="Last Light" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Light&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -816,8 +704,6 @@
 <sup>夜航冒险</sup><br>
 <sup><a href="games/last-light-shinygen.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/thumbs/synth-patch-hero.jpg" alt="Synth Patch Hero" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Synth Patch Hero&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -832,6 +718,8 @@
 <sup>星球改造解谜</sup><br>
 <sup><a href="games/terraform-inc.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://creouts.itch.io/gateglow"><img src="assets/thumbs/gateglow.jpg" alt="Gateglow" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://creouts.itch.io/gateglow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gateglow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -839,8 +727,6 @@
 <sup>逻辑门解谜</sup><br>
 <sup><a href="games/gateglow.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mandyandlucia.itch.io/mandy-the-last-tram"><img src="assets/thumbs/mandy-the-last-tram.jpg" alt="Mandy：末班电车" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://mandyandlucia.itch.io/mandy-the-last-tram"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mandy：末班电车&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -855,21 +741,14 @@
 <sup>历史背景点击解谜</sup><br>
 <sup><a href="https://github.com/djm81/ancient-secrets">源码</a> · <a href="games/ancient-secrets.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cryptowluha.github.io/summer-rewritten/"><img src="assets/thumbs/summer-rewritten.jpg" alt="SUMMER, REWRITTEN" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cryptowluha.github.io/summer-rewritten/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SUMMER, REWRITTEN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cryptowluha/summer-rewritten/blob/main/README.md">@cryptowluha</a></sup><br>
 <sup>时间循环视觉小说</sup><br>
 <sup><a href="https://github.com/cryptowluha/summer-rewritten">源码</a> · <a href="games/summer-rewritten.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5552140/"><img src="assets/thumbs/birdwatcher-demo.jpg" alt="Birdwatcher Demo" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5552140/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Birdwatcher Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/noblesteedau.bsky.social">@noblesteedau</a></sup><br>
-<sup>观鸟探索悬疑</sup><br>
-<sup><a href="games/birdwatcher-demo.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5174520/"><img src="assets/thumbs/already-recorded-the-statement.jpg" alt="Already Recorded The Statement 试玩版" title="Steam" width="100%"></a><br>
@@ -879,21 +758,14 @@
 <sup><a href="games/already-recorded-the-statement.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4733080/"><img src="assets/thumbs/simulacre-demo.jpg" alt="Simulacre 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4733080/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Simulacre 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@WestCorridorStudio">@WestCorridorStudio</a></sup><br>
-<sup>合作心理恐怖</sup><br>
-<sup><a href="games/simulacre-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go"><img src="assets/thumbs/cozy-meadow-hens.jpg" alt="Cozy Meadow：母鸡去哪儿了？" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cozy Meadow：母鸡去哪儿了？&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go">@claudeovernight</a></sup><br>
 <sup>治愈系村庄冒险</sup><br>
 <sup><a href="games/cozy-meadow-hens.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://claudeovernight.itch.io/the-late-post"><img src="assets/thumbs/the-late-post.jpg" alt="The Late Post" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claudeovernight.itch.io/the-late-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Late Post&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -908,28 +780,12 @@
 <sup>网格路径解谜</sup><br>
 <sup><a href="games/squiggle-beeblebuzz.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000"><img src="assets/thumbs/marlos-clockwork-tea-shop.jpg" alt="Marlo’s Clockwork Tea Shop" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Marlo’s Clockwork Tea Shop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000">@Jaka1603</a></sup><br>
 <sup>点击式茶馆冒险</sup><br>
 <sup><a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000">源码</a> · <a href="games/marlos-clockwork-tea-shop.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5650800/"><img src="assets/thumbs/unholy-pepperoni-demo.jpg" alt="UNHOLY PEPPERONI 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5650800/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNHOLY PEPPERONI 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/BrothersJudas">@BrothersJudas</a></sup><br>
-<sup>披萨店恐怖序章</sup><br>
-<sup><a href="games/unholy-pepperoni-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://indie-tk.itch.io/circuit-debugger"><img src="assets/thumbs/circuit-debugger.jpg" alt="Circuit Debugger" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://indie-tk.itch.io/circuit-debugger"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Circuit Debugger&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://indie-tk.itch.io/circuit-debugger">@indie-tk</a></sup><br>
-<sup>电路逻辑解谜</sup><br>
-<sup><a href="games/circuit-debugger.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -964,21 +820,12 @@
 <sup><a href="games/karat-drop.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tuyoki.itch.io/of-the-world"><img src="assets/thumbs/of-the-world.jpg" alt="Of The World" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://tuyoki.itch.io/of-the-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Of The World&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://tuyoki.itch.io/of-the-world">@tuyoki</a></sup><br>
-<sup>Game Boy 风叙事冒险</sup><br>
-<sup><a href="games/of-the-world.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://needlestack.github.io/lest-c64/"><img src="assets/thumbs/lest-c64.jpg" alt="LEST" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://needlestack.github.io/lest-c64/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://needlestack.itch.io/lest-c64">@needlestack</a></sup><br>
 <sup>第一人称动作解谜</sup><br>
 <sup><a href="https://github.com/needlestack/lest-c64">源码</a> · <a href="games/lest-c64.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@j/orrow"><img src="assets/thumbs/orrow.jpg" alt="Orrow" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@j/orrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Orrow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -986,6 +833,8 @@
 <sup>开放世界探索</sup><br>
 <sup><a href="games/orrow.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://svprod.itch.io/thimblegrid"><img src="assets/thumbs/thimblegrid.jpg" alt="Thimblegrid" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://svprod.itch.io/thimblegrid"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thimblegrid&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1000,15 +849,6 @@
 <sup>节日送信叙事冒险</sup><br>
 <sup><a href="games/better-late.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/Jeshuah71/FrostBricks#play-locally"><img src="assets/thumbs/frostbricks.jpg" alt="FrostBricks" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/Jeshuah71/FrostBricks#play-locally"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FrostBricks&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Jeshuah71/FrostBricks/blob/main/README.md">@Jeshuah71</a></sup><br>
-<sup>圣诞倒数日历解谜</sup><br>
-<sup><a href="https://github.com/Jeshuah71/FrostBricks">源码</a> · <a href="games/frostbricks.zh-CN.md">详情</a></sup>
-</td>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5651630/"><img src="assets/thumbs/ever-demo.jpg" alt="EVER 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5651630/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EVER 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1016,6 +856,8 @@
 <sup>文字叙事冒险</sup><br>
 <sup><a href="games/ever-demo.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://davit00.itch.io/office-escape-11-pm-dec-31"><img src="assets/thumbs/office-escape-dec-31.jpg" alt="Office Escape: 12 月 31 日晚 11 点" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://davit00.itch.io/office-escape-11-pm-dec-31"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Office Escape: 12 月 31 日晚 11 点&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1023,31 +865,6 @@
 <sup>五个房间的网页逃脱解谜</sup><br>
 <sup><a href="games/office-escape-dec-31.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://0-draft.github.io/hypebreak/"><img src="assets/thumbs/hypebreak.jpg" alt="HYPEBREAK" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://0-draft.github.io/hypebreak/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HYPEBREAK&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0-draft/hypebreak/blob/main/README.md">@kanywst</a></sup><br>
-<sup>终端黑客解谜</sup><br>
-<sup><a href="https://github.com/0-draft/hypebreak">源码</a> · <a href="games/hypebreak.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://alborada.limaresearch.com/"><img src="assets/thumbs/alborada.jpg" alt="Alborada" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://alborada.limaresearch.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Alborada&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/batd3v/status/2128916359518069076">@batd3v</a></sup><br>
-<sup>绘本冒险</sup><br>
-<sup><a href="games/alborada.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://paulmaaswinkel.itch.io/dinosorry"><img src="assets/thumbs/dinosorry.jpg" alt="Dinosorry" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://paulmaaswinkel.itch.io/dinosorry"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dinosorry&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/PaulMaaswinkel/status/2129325349183906227">@PaulMaaswinkel</a></sup><br>
-<sup>等距视角解谜</sup><br>
-<sup><a href="games/dinosorry.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://sandeep-aipm.github.io/vitra/"><img src="assets/thumbs/vitra.jpg" alt="Vitra" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://sandeep-aipm.github.io/vitra/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vitra&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1061,13 +878,6 @@
 <sup>by <a href="https://github.com/JGreene510/Cozy-Island-Match">@JGreene510</a></sup><br>
 <sup>三消益智</sup><br>
 <sup><a href="https://github.com/JGreene510/Cozy-Island-Match">源码</a> · <a href="games/cozy-island-match.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://marina-sunny-girl.itch.io/island-watching"><img src="assets/thumbs/island-watching.jpg" alt="Island Watching" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://marina-sunny-girl.itch.io/island-watching"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Island Watching&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MarinaSunnyGirl/status/2130768826736246812">@MarinaSunnyGirl</a></sup><br>
-<sup>找物解谜</sup><br>
-<sup><a href="games/island-watching.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -1086,29 +896,12 @@
 <sup><a href="https://github.com/ahmedfahim21/Under-One-Pane">源码</a> · <a href="games/under-one-pane.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://0xaell.github.io/Tria-Lumina/"><img src="assets/thumbs/tria-lumina.jpg" alt="Tria Lumina" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://0xaell.github.io/Tria-Lumina/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tria Lumina&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/0xAell/Tria-Lumina">@0xAell</a></sup><br>
-<sup>元素三消解谜</sup><br>
-<sup><a href="https://github.com/0xAell/Tria-Lumina">源码</a> · <a href="games/tria-lumina.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/thumbs/power-trip.jpg" alt="Power Trip" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://andrewmacheret.com/projects/power-trip"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Power Trip&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/andrewmacheret/power-trip-escape-game">@andrewmacheret</a></sup><br>
-<sup>点击式密室逃脱</sup><br>
-<sup><a href="https://github.com/andrewmacheret/power-trip-escape-game">源码</a> · <a href="games/power-trip.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
 <sup>手绘 2.5D 剧情平台跳跃</sup><br>
 <sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1116,7 +909,7 @@
 
 ## 放置与增量
 
-11 款游戏
+8 款游戏
 
 <table>
 <tr>
@@ -1151,21 +944,12 @@
 <sup><a href="games/kilowatt-valley.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5320510/"><img src="assets/thumbs/tiny-desk-pot-demo.jpg" alt="Tiny Desk Pot 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5320510/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tiny Desk Pot 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/aonorte.com">@aonorte.com</a></sup><br>
-<sup>桌面盆栽种植</sup><br>
-<sup><a href="games/tiny-desk-pot-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://nullblackgames.itch.io/cyberdeck-runtime"><img src="assets/thumbs/cyberdeck-runtime.jpg" alt="Cyberdeck: Runtime" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://nullblackgames.itch.io/cyberdeck-runtime"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cyberdeck: Runtime&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nullblackgames.itch.io/cyberdeck-runtime">@nullblackgames</a></sup><br>
 <sup>赛博朋克增量策略</sup><br>
 <sup><a href="games/cyberdeck-runtime.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5645120/"><img src="assets/thumbs/small-town-racing-idle-demo.jpg" alt="Small Town Racing: Idle 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5645120/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Small Town Racing: Idle 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1173,6 +957,8 @@
 <sup>放置修车与直线竞速</sup><br>
 <sup><a href="games/small-town-racing-idle-demo.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rapidswap.itch.io/abyss-miner-demo"><img src="assets/thumbs/abyss-miner-demo.jpg" alt="ABYSS MINER 试玩版" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://rapidswap.itch.io/abyss-miner-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ABYSS MINER 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1181,27 +967,11 @@
 <sup><a href="games/abyss-miner-demo.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5544900/"><img src="assets/thumbs/frog-forage-demo.jpg" alt="Frog Forage 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5544900/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frog Forage 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@Pixre">@Pixre</a></sup><br>
-<sup>放置采集与农场经营</sup><br>
-<sup><a href="games/frog-forage-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5641140/"><img src="assets/thumbs/default-cube-demo.jpg" alt="Default Cube 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5641140/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Default Cube 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PIXELDEPTHDEV">@PIXELDEPTHDEV</a></sup><br>
 <sup>立方体改造放置游戏</sup><br>
 <sup><a href="games/default-cube-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://chroda.itch.io/rainy-hours"><img src="assets/thumbs/rainy-hours.jpg" alt="Rainy Hours" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://chroda.itch.io/rainy-hours"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rainy Hours&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/chroda/status/2128829041490772230">@chroda</a></sup><br>
-<sup>咖啡馆放置</sup><br>
-<sup><a href="games/rainy-hours.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1211,7 +981,7 @@
 
 ## 动作游戏
 
-76 款游戏
+66 款游戏
 
 <table>
 <tr>
@@ -1453,27 +1223,11 @@
 <sup><a href="https://github.com/Sandeep-AIPM/pinpaws">源码</a> · <a href="games/pinpaws.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://kojdad-alt.github.io/RuGee/"><img src="assets/thumbs/rugee.jpg" alt="RuGee" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://kojdad-alt.github.io/RuGee/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RuGee&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/kojdad-alt/RuGee/blob/main/README.md">@kojdad-alt</a></sup><br>
-<sup>幸存者式肉鸽</sup><br>
-<sup><a href="https://github.com/kojdad-alt/RuGee">源码</a> · <a href="games/rugee.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5671900/UNFIT_Demo/"><img src="assets/thumbs/unfit-demo.jpg" alt="UNFIT Demo" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5671900/UNFIT_Demo/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNFIT Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by wyrz and am.</sup><br>
 <sup>多人派对淘汰赛</sup><br>
 <sup><a href="games/unfit-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://alexstuf.itch.io/alex"><img src="assets/thumbs/alex-demo.jpg" alt="Alex! DEMO" title="需下载" width="100%"></a><br>
-<b><a href="https://alexstuf.itch.io/alex"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Alex! DEMO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/alexstuf_/status/2128611086534594674">@alexstuf_</a></sup><br>
-<sup>高速 2D 平台动作</sup><br>
-<sup><a href="games/alex-demo.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://nigec.itch.io/swim-the-7-seas"><img src="assets/thumbs/swim-the-7-seas.jpg" alt="Swim The 7 Seas" title="浏览器直接玩" width="100%"></a><br>
@@ -1481,13 +1235,6 @@
 <sup>by <a href="https://nigec.itch.io/swim-the-7-seas">@nigec</a></sup><br>
 <sup>游泳无尽街机</sup><br>
 <sup><a href="games/swim-the-7-seas.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://plasma72.itch.io/try-0"><img src="assets/thumbs/try-0.jpg" alt="Try 0" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://plasma72.itch.io/try-0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Try 0&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://plasma72.itch.io/try-0">@plasma72</a></sup><br>
-<sup>精密平台跳跃</sup><br>
-<sup><a href="games/try-0.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -1552,21 +1299,14 @@
 <sup><a href="games/if-it-aint-baroque.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5022880/"><img src="assets/thumbs/increlemental-demo.jpg" alt="Increlemental 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5022880/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Increlemental 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/gatatrukostudio.bsky.social">@gatatrukostudio</a></sup><br>
-<sup>元素弹幕生存</sup><br>
-<sup><a href="games/increlemental-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://nupanic.itch.io/mothlit-run"><img src="assets/thumbs/mothlit-run.jpg" alt="Mothlit Run" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://nupanic.itch.io/mothlit-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mothlit Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nupanic.itch.io/mothlit-run">@nupanic</a></sup><br>
 <sup>限时提灯街机</sup><br>
 <sup><a href="games/mothlit-run.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="assets/thumbs/pot-hat-penguin.jpg" alt="Pot-Hat Penguin: The Runaway Egg" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pot-Hat Penguin: The Runaway Egg&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1581,8 +1321,6 @@
 <sup>俯视角首领连战</sup><br>
 <sup><a href="games/crystal-knight.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5546250/"><img src="assets/thumbs/what-a-wish-demo.jpg" alt="What a Wish 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5546250/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;What a Wish 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1590,6 +1328,8 @@
 <sup>泡泡消除与升级冒险</sup><br>
 <sup><a href="games/what-a-wish-demo.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5580910/"><img src="assets/thumbs/spellthief-borrowed-galaxy-demo.jpg" alt="Spellthief: The Borrowed Galaxy 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5580910/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Spellthief: The Borrowed Galaxy 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1604,8 +1344,6 @@
 <sup>多人动作冒险</sup><br>
 <sup><a href="games/skein.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://attiladev.itch.io/storm-racer"><img src="assets/thumbs/storm-racer.jpg" alt="Storm Racer" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://attiladev.itch.io/storm-racer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Storm Racer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1613,6 +1351,8 @@
 <sup>收集鸡蛋的街机小游戏</sup><br>
 <sup><a href="games/storm-racer.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ootssu.itch.io/relic-run"><img src="assets/thumbs/relic-run-ootssu.jpg" alt="Relic Run" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ootssu.itch.io/relic-run"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Relic Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1627,8 +1367,6 @@
 <sup>自动攻击生存</sup><br>
 <sup><a href="https://github.com/dudusotero/blocky-survivors">源码</a> · <a href="games/blocky-survivors.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://goodjunghee.itch.io/cursed-arsenal"><img src="assets/thumbs/cursed-arsenal.jpg" alt="CURSED ARSENAL 试玩版" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://goodjunghee.itch.io/cursed-arsenal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CURSED ARSENAL 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1636,6 +1374,8 @@
 <sup>自动攻击动作肉鸽</sup><br>
 <sup><a href="games/cursed-arsenal.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5647020/"><img src="assets/thumbs/gallows-tide-demo.jpg" alt="Gallows Tide 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5647020/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gallows Tide 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1650,8 +1390,6 @@
 <sup>单键街机</sup><br>
 <sup><a href="https://github.com/cenetex/moth">源码</a> · <a href="games/moth.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://redneck.hertzmc.com/"><img src="assets/thumbs/grand-theft-tractor.jpg" alt="Grand Theft Tractor" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://redneck.hertzmc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Tractor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1659,6 +1397,8 @@
 <sup>开放世界乡村恶搞</sup><br>
 <sup><a href="games/grand-theft-tractor.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/2659460/"><img src="assets/thumbs/blood-of-rome.jpg" alt="Blood of Rome" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/2659460/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Blood of Rome&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1673,28 +1413,12 @@
 <sup>神话弓箭守关</sup><br>
 <sup><a href="games/astra-lankas-gate.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://captain-princess.itch.io/toro-plaza-de-toros"><img src="assets/thumbs/toro-plaza-de-toros.jpg" alt="TORO — Plaza de Toros" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://captain-princess.itch.io/toro-plaza-de-toros"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TORO — Plaza de Toros&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/madameperdante/status/2130441477515788312">@madameperdante</a></sup><br>
 <sup>斗牛场闪避街机</sup><br>
 <sup><a href="games/toro-plaza-de-toros.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://engincanklmci.github.io/cafe-rush/"><img src="assets/thumbs/cafe-rush.jpg" alt="Cafe Rush" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://engincanklmci.github.io/cafe-rush/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cafe Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/engincanklmci/cafe-rush">@engincanklmci</a></sup><br>
-<sup>咖啡馆点单街机</sup><br>
-<sup><a href="https://github.com/engincanklmci/cafe-rush">源码</a> · <a href="games/cafe-rush.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/g9i9u4gyhk"><img src="assets/thumbs/harbor-heat.jpg" alt="Harbor Heat" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://opengame.io/g/g9i9u4gyhk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Harbor Heat&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/kitsutoma1345/status/2130420377939747212">@kitsutoma1345</a></sup><br>
-<sup>低多边形犯罪送货</sup><br>
-<sup><a href="games/harbor-heat.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -1706,41 +1430,18 @@
 <sup><a href="games/skate-runner.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://remix.gg/g/beer-crate-tower"><img src="assets/thumbs/beer-crate-tower.jpg" alt="Beer Crate Tower" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://remix.gg/g/beer-crate-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Beer Crate Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/thanhtin090995/status/2130816131527278710">@thanhtin090995</a></sup><br>
-<sup>平衡驾驶街机</sup><br>
-<sup><a href="games/beer-crate-tower.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@chucky/offpulse"><img src="assets/thumbs/offpulse.jpg" alt="OFFPULSE" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@chucky/offpulse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OFFPULSE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/chukinice/status/2130801737040572613">@chukinice</a></sup><br>
 <sup>第一人称屋顶跑酷</sup><br>
 <sup><a href="games/offpulse.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://schwxitz.itch.io/not-that-one-censor-chan"><img src="assets/thumbs/not-that-one-censor-chan.jpg" alt="Not That One, Censor-chan!" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://schwxitz.itch.io/not-that-one-censor-chan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Not That One, Censor-chan!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/schwxitz/status/2130827818041053597">@schwxitz</a></sup><br>
 <sup>单键反应游戏</sup><br>
 <sup><a href="games/not-that-one-censor-chan.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://bottomfeeder.vercel.app"><img src="assets/thumbs/scum-and-glitter.jpg" alt="SCUM &amp; GLITTER" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://bottomfeeder.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SCUM &amp; GLITTER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/daronthedragon/scum-and-glitter">@daronthedragon</a></sup><br>
-<sup>等距视角魂类动作</sup><br>
-<sup><a href="https://github.com/daronthedragon/scum-and-glitter">源码</a> · <a href="games/scum-and-glitter.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://gamedev-portfolio-eight.vercel.app/play/godot-platformer-feel/"><img src="assets/thumbs/coyote-time.jpg" alt="Coyote Time" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://gamedev-portfolio-eight.vercel.app/play/godot-platformer-feel/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coyote Time&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/arifism1/godot-platformer-feel">@arifism1</a></sup><br>
-<sup>精准平台跳跃</sup><br>
-<sup><a href="https://github.com/arifism1/godot-platformer-feel">源码</a> · <a href="games/coyote-time.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -1759,21 +1460,14 @@
 <sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://picogame.app/games/ufo-harvest/"><img src="assets/thumbs/ufo-harvest.jpg" alt="UFO HARVEST" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://picogame.app/games/ufo-harvest/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UFO HARVEST&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/haru_yanagi/status/2131058032025202814">@haru_yanagi</a></sup><br>
-<sup>吸取成长动作</sup><br>
-<sup><a href="games/ufo-harvest.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
 <sup>矿车冲刺</sup><br>
 <sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://darangonaut.github.io/miasma/"><img src="assets/thumbs/miasma.jpg" alt="Miasma" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1788,8 +1482,6 @@
 <sup>重力翻转售货街机</sup><br>
 <sup><a href="https://github.com/itzebe/chaos-kiosk">源码</a> · <a href="games/chaos-kiosk.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-emberwick.vercel.app/"><img src="assets/thumbs/emberwick.jpg" alt="Emberwick" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1797,8 +1489,6 @@
 <sup>哥特横版动作</sup><br>
 <sup><a href="games/emberwick.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -1806,7 +1496,7 @@
 
 ## 策略游戏
 
-26 款游戏
+17 款游戏
 
 <table>
 <tr>
@@ -1880,28 +1570,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://memir.itch.io/dungeon-escort"><img src="assets/thumbs/dungeon-escort.jpg" alt="Dungeon Escort" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://memir.itch.io/dungeon-escort"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dungeon Escort&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://memir.itch.io/dungeon-escort">@memir</a></sup><br>
-<sup>骑士护送管理</sup><br>
-<sup><a href="games/dungeon-escort.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://bigmaexle.itch.io/workaround"><img src="assets/thumbs/workaround.jpg" alt="WorkAround" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://bigmaexle.itch.io/workaround"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WorkAround&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bigmaexle.itch.io/workaround">@bigmaexle</a></sup><br>
-<sup>排班牌组构筑</sup><br>
-<sup><a href="games/workaround.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
 <a href="https://vargburz.itch.io/the-abyss-has-teeth"><img src="assets/thumbs/the-abyss-has-teeth.jpg" alt="The Abyss Has Teeth" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://vargburz.itch.io/the-abyss-has-teeth"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Abyss Has Teeth&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://vargburz.itch.io/the-abyss-has-teeth">@vargburz</a></sup><br>
 <sup>牌组构筑肉鸽</sup><br>
 <sup><a href="games/the-abyss-has-teeth.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5458590/"><img src="assets/thumbs/copper-champions-demo.jpg" alt="Copper Champions Demo" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5458590/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Copper Champions Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1910,28 +1584,14 @@
 <sup><a href="games/copper-champions-demo.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://aleon0530.itch.io/horns-helms"><img src="assets/thumbs/horns-and-helms.jpg" alt="Horns &amp; Helms" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://aleon0530.itch.io/horns-helms"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Horns &amp; Helms&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Aleon0530/status/2129378968629563405">@Aleon0530</a></sup><br>
-<sup>手绘战线策略</sup><br>
-<sup><a href="games/horns-and-helms.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://aimon.gg/play/"><img src="assets/thumbs/aimon-battle-tower.jpg" alt="AIMON: Battle Tower" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://aimon.gg/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AIMON: Battle Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aimon.gg/">Lucid Twins</a></sup><br>
-<sup>回合制怪物对战</sup><br>
-<sup><a href="games/aimon-battle-tower.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://enr-beck.github.io/quadrant-reign/"><img src="assets/thumbs/quadrant-reign.jpg" alt="Quadrant Reign" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://enr-beck.github.io/quadrant-reign/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quadrant Reign&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/enr-beck/quadrant-reign">@enr-beck</a></sup><br>
 <sup>按回合时钟推进的太空帝国策略</sup><br>
 <sup><a href="https://github.com/enr-beck/quadrant-reign">源码</a> · <a href="games/quadrant-reign.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lukerdev.itch.io/emberduel"><img src="assets/thumbs/emberduel.jpg" alt="Emberduel" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lukerdev.itch.io/emberduel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberduel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1946,8 +1606,6 @@
 <sup>地堡生存策略</sup><br>
 <sup><a href="games/night-haul.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://reefworks.itch.io/atoll-rising"><img src="assets/thumbs/atoll-rising.jpg" alt="Atoll Rising" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://reefworks.itch.io/atoll-rising"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Atoll Rising&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1955,13 +1613,8 @@
 <sup>球形地图即时战略</sup><br>
 <sup><a href="games/atoll-rising.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4207000/"><img src="assets/thumbs/curse-of-cards-demo.jpg" alt="Curse of Cards 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4207000/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Curse of Cards 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bsky.app/profile/moonrunegames.bsky.social">@moonrunegames</a></sup><br>
-<sup>第一人称构筑牌组肉鸽</sup><br>
-<sup><a href="games/curse-of-cards-demo.zh-CN.md">详情</a></sup>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gallmerci.itch.io/dragon-crawl"><img src="assets/thumbs/dragon-crawl.jpg" alt="Dragon Crawl" title="需下载" width="100%"></a><br>
 <b><a href="https://gallmerci.itch.io/dragon-crawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dragon Crawl&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -1969,44 +1622,12 @@
 <sup>回合制小队战术</sup><br>
 <sup><a href="games/dragon-crawl.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://santiago-pan.github.io/lanefall/"><img src="assets/thumbs/lanefall.jpg" alt="Lanefall" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://santiago-pan.github.io/lanefall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lanefall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/santiago-pan/lanefall/blob/main/README.md">@santiago-pan</a></sup><br>
 <sup>回合制太空 4X</sup><br>
 <sup><a href="https://github.com/santiago-pan/lanefall">源码</a> · <a href="games/lanefall.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://maxt3r1.github.io/iron-atlas/"><img src="assets/thumbs/iron-atlas.jpg" alt="IRON ATLAS" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://maxt3r1.github.io/iron-atlas/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;IRON ATLAS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/MaxT3r1/iron-atlas/blob/main/README.md">@MaxT3r1</a></sup><br>
-<sup>实时世界地图战略</sup><br>
-<sup><a href="https://github.com/MaxT3r1/iron-atlas">源码</a> · <a href="games/iron-atlas.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://micoli.github.io/masquerader/"><img src="assets/thumbs/masquerader.jpg" alt="Masquerader" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://micoli.github.io/masquerader/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Masquerader&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/micoli/masquerader">@micoli</a></sup><br>
-<sup>社交推理</sup><br>
-<sup><a href="https://github.com/micoli/masquerader">源码</a> · <a href="games/masquerader.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://frontier-islands-multiplayer.jacobnathan1718.workers.dev/"><img src="assets/thumbs/frontier-islands.jpg" alt="Frontier Islands" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://frontier-islands-multiplayer.jacobnathan1718.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frontier Islands&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/JNathan34/Frontier-Islands">@JNathan34</a></sup><br>
-<sup>等距视角海岛建设</sup><br>
-<sup><a href="https://github.com/JNathan34/Frontier-Islands">源码</a> · <a href="games/frontier-islands.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://gamedev-portfolio-eight.vercel.app/play/crowd-nav-doors/"><img src="assets/thumbs/shutter-siege.jpg" alt="Shutter Siege" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://gamedev-portfolio-eight.vercel.app/play/crowd-nav-doors/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shutter Siege&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/arifism1/crowd-nav-doors">@arifism1</a></sup><br>
-<sup>闸门防守塔防</sup><br>
-<sup><a href="https://github.com/arifism1/crowd-nav-doors">源码</a> · <a href="games/shutter-siege.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2016,7 +1637,7 @@
 
 ## 竞速游戏
 
-20 款游戏
+19 款游戏
 
 <table>
 <tr>
@@ -2150,21 +1771,14 @@
 <sup><a href="games/bangkok-motorbike-simulator.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://race.pixiforge.com/"><img src="assets/thumbs/tape-race.jpg" alt="Tape Race" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://race.pixiforge.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tape Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/AndersMad/status/2128557695783342352">@AndersMad</a></sup><br>
-<sup>80 年代街机赛车</sup><br>
-<sup><a href="games/tape-race.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://lahmho.itch.io/three-borders"><img src="assets/thumbs/three-borders.jpg" alt="Three Borders" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lahmho.itch.io/three-borders"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Three Borders&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lahm_ho/status/2130971410931831154">@lahm_ho</a></sup><br>
 <sup>公路旅行计时驾驶</sup><br>
 <sup><a href="games/three-borders.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://antodippo.com/g-race/"><img src="assets/thumbs/g-race.jpg" alt="G-Race" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -2173,6 +1787,7 @@
 <sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -2180,7 +1795,7 @@
 
 ## 角色扮演游戏
 
-17 款游戏
+14 款游戏
 
 <table>
 <tr>
@@ -2261,22 +1876,6 @@
 <sup><a href="games/morlume.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/4758110/"><img src="assets/thumbs/a-short-quest-demo.jpg" alt="A Short Quest 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/4758110/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Short Quest 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/SilentMoon_Dev">@SilentMoon_Dev</a></sup><br>
-<sup>第一人称奇幻角色扮演</sup><br>
-<sup><a href="games/a-short-quest-demo.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://store.steampowered.com/app/5602390/"><img src="assets/thumbs/mochi-conquest-demo.jpg" alt="Mochi Conquest 试玩版" title="Steam" width="100%"></a><br>
-<b><a href="https://store.steampowered.com/app/5602390/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Conquest 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/MochiMoshiGames">@MochiMoshiGames</a></sup><br>
-<sup>小队地牢日式角色扮演</sup><br>
-<sup><a href="games/mochi-conquest-demo.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/thumbs/aetherbound-demo.jpg" alt="Aetherbound 试玩版" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aetherbound 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://aether-bound.itch.io/aetherbound-demo">@aether-bound</a></sup><br>
@@ -2290,6 +1889,8 @@
 <sup>放置撤离角色扮演</sup><br>
 <sup><a href="games/psychobyl.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://acerisdigitalfoundry.itch.io/gloamdown"><img src="assets/thumbs/gloamdown.jpg" alt="Gloamdown" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://acerisdigitalfoundry.itch.io/gloamdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gloamdown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -2297,21 +1898,12 @@
 <sup>第一人称地牢探索</sup><br>
 <sup><a href="games/gloamdown.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="assets/thumbs/ashgate.jpg" alt="Ashgate" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ashgate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/ashgate/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>科幻回合制 RPG</sup><br>
 <sup><a href="https://github.com/kevintngo/ashgate">源码</a> · <a href="games/ashgate.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://wildpage-playtest.wildpage.workers.dev/"><img src="assets/thumbs/wildpage.jpg" alt="Wildpage" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://wildpage-playtest.wildpage.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wildpage&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/yasukke00/status/2130630220604690663">@yasukke00</a></sup><br>
-<sup>卡组构筑肉鸽 RPG</sup><br>
-<sup><a href="games/wildpage.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2321,7 +1913,7 @@
 
 ## 体育游戏
 
-3 款游戏
+2 款游戏
 
 <table>
 <tr>
@@ -2339,13 +1931,7 @@
 <sup>山地车速降</sup><br>
 <sup><a href="games/fall-line-mtb.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://wellshot.si/play"><img src="assets/thumbs/well-shot.jpg" alt="Well Shot" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://wellshot.si/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Well Shot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Brianhill/status/2131054744336744719">@Brianhill</a></sup><br>
-<sup>重力保龄球与冰壶</sup><br>
-<sup><a href="games/well-shot.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -2420,7 +2006,7 @@
 
 ## 收录说明
 
-收录新近发布的原创游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。298 款里有 260 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。收录不看开发工具，用没用 AI 都收；作者公开说明了所用 AI 模型的，详情页会写出。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。244 款里有 222 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 
