@@ -20,6 +20,8 @@
 
 **引擎与技术**: WebGL
 
+**开发模型**: Claude
+
 **收录**: 2026-12-10
 
 [开玩](https://astra-7.pages.dev/)

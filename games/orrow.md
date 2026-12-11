@@ -12,6 +12,8 @@ Ride out under a black sun and learn the routes through a strange world.
 
 **Run**: Select Play Orrow. The creator lists a free browser build with no sign-in.
 
+**Development models**: Fable 5.2
+
 **Added**: 2026-12-08
 
 [Play](https://www.spawn.co/@j/orrow)

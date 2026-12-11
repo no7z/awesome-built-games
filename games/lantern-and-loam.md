@@ -20,6 +20,8 @@ You inherit an overgrown farm at the foot of nine terraces: clear fields, run wa
 
 **Players**: Single-player, online multiplayer
 
+**Development models**: Fable 5.2
+
 **Added**: 2026-12-11
 
 [Play](https://djjjnabba.github.io/lantern-and-loam/) · [Source](https://github.com/DJJJNabba/lantern-and-loam)

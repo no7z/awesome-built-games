@@ -24,6 +24,8 @@
 
 **引擎与技术**: Three.js
 
+**开发模型**: Tripo 3.5
+
 **收录**: 2026-12-10
 
 [开玩](https://nightshift.chirostudio.xyz)

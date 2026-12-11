@@ -20,6 +20,8 @@
 
 **引擎与技术**: Godot
 
+**开发模型**: Claude
+
 **收录**: 2026-12-10
 
 [开玩](https://yas4i.itch.io/rising-gale)

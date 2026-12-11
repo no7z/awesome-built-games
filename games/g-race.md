@@ -20,6 +20,8 @@ Race one of ten drivers around Bahrain, Monaco, Spa, Monza and four other outlin
 
 **Players**: Single-player
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://antodippo.com/g-race/) · [Source](https://github.com/antodippo/g-race)

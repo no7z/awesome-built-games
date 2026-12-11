@@ -12,6 +12,8 @@ Sail across eight seas, fish along the coast and carry letters or cargo between 
 
 **Run**: Open the author’s game page in a browser.
 
+**Development models**: Fable 5.2, Opus 5.5, Sonnet 5.5
+
 **Added**: 2026-12-07
 
 [Play](https://lonelysail.app/) · [Source](https://github.com/Ares-X/LonelySail)

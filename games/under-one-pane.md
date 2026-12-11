@@ -22,6 +22,8 @@ Two players take the roles of Ivo and Nell and must cooperate to cross the rooft
 
 **Engine and tech**: Three.js, Colyseus
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-10
 
 [Play](https://coop.ahmedfahim.dev) · [Source](https://github.com/ahmedfahim21/Under-One-Pane)

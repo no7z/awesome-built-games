@@ -22,6 +22,8 @@
 
 **引擎与技术**: Phaser 4
 
+**开发模型**: Opus 5.5、Sonnet 5.5
+
 **收录**: 2026-12-09
 
 [开玩](https://blocky-survivors.dudusotero.workers.dev/) · [源码](https://github.com/dudusotero/blocky-survivors)

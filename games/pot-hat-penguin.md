@@ -12,6 +12,8 @@ Follow a runaway egg through colored-pencil scenery in a short side-scrolling pl
 
 **Run**: Open the OpenGame page and start the browser version. The creator page lists no account requirement.
 
+**Development models**: Gemini Neon, Claude
+
 **Added**: 2026-12-07
 
 [Play](https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg)

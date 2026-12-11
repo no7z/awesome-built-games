@@ -12,6 +12,8 @@ Pick a room, tree, ornaments and lights, then switch on the tree to reveal your 
 
 **Run**: Open the author’s browser build.
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-03
 
 [Play](https://oknatalia.github.io/christmas-tree-simulator/) · [Source](https://github.com/oknatalia/christmas-tree-simulator)

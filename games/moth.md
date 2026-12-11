@@ -22,6 +22,8 @@ Time each leap to land in the centre of the next star and build a combo; flying 
 
 **Players**: Single-player, online multiplayer
 
+**Development models**: Fable 5.2, Opus 4.6, Opus 5.5
+
 **Added**: 2026-12-10
 
 [Play](https://moth-lanterns.fly.dev/) · [Source](https://github.com/cenetex/moth)

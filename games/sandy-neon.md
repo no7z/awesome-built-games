@@ -12,6 +12,8 @@ Cross a neon city as Kit, slowing time to line up attacks where one hit can end 
 
 **Run**: Open the free game in a desktop browser. Keyboard and mouse are required.
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-05
 
 [Play](https://jstncg.github.io/sandy/) · [Source](https://github.com/jstncg/sandy)

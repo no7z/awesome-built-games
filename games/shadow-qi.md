@@ -22,6 +22,8 @@ Pick from nine fighters such as a shadow ninja, a staff prodigy, a gunslinger wh
 
 **Players**: Single-player, online multiplayer
 
+**Development models**: Fable 5.2, Sonnet 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://cn-eveer.github.io/shadow-qi/) · [Source](https://github.com/cn-eveer/shadow-qi)

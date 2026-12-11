@@ -12,6 +12,8 @@
 
 **启动方式**: 打开作者发布的网页版。
 
+**开发模型**: Fable 5.2、Opus 5.5
+
 **收录**: 2026-12-03
 
 [开玩](https://socialacolyte.github.io/free-at-sea/) · [源码](https://github.com/SocialAcolyte/free-at-sea-game) · [游戏官网](https://socialacolyte.github.io/free-at-sea-game/)

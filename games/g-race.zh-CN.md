@@ -20,6 +20,8 @@
 
 **玩家**: 单人
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-11
 
 [开玩](https://antodippo.com/g-race/) · [源码](https://github.com/antodippo/g-race)

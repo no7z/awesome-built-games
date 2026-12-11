@@ -12,6 +12,8 @@ Grow crops, raise livestock, befriend villagers and explore a cavern in a season
 
 **Run**: Open the project’s GitHub Pages site in a WebGL 2 browser.
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-02
 
 [Play](https://nervouna.github.io/glimmerbrook/) · [Source](https://github.com/nervouna/glimmerbrook) · [Version 2.0.0](https://github.com/nervouna/glimmerbrook/releases/tag/v2.0.0)

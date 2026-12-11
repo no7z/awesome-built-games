@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io 页面，点击 Run game。
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-04
 
 [开玩](https://ikkarteam.itch.io/terraforminc)

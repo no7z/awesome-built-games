@@ -20,6 +20,8 @@
 
 **引擎与技术**: Three.js、React、TypeScript
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-10
 
 [开玩](https://santiago-pan.github.io/lanefall/) · [源码](https://github.com/santiago-pan/lanefall)

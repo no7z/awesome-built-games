@@ -12,6 +12,8 @@ Investigate Leonardo da Vinci’s empty workshop in 1503 Florence, then follow c
 
 **Run**: Open the creator’s game page in a browser.
 
+**Development models**: Fable 5
+
 **Added**: 2026-12-05
 
 [Play](https://djm81.github.io/ancient-secrets/maestros-secret.html) · [Source](https://github.com/djm81/ancient-secrets)

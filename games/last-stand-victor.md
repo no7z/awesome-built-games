@@ -12,6 +12,8 @@ Hold an arena alone or with friends. Bank your loot after each wave, or risk los
 
 **Run**: Open the creator’s game page in a browser.
 
+**Development models**: Fable 5.2, Opus 5.5, Sonnet 5.5
+
 **Added**: 2026-12-05
 
 [Play](https://last-stand.cc/) · [Source](https://github.com/VictorZakharov/last-stand)

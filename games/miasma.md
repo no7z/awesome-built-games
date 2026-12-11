@@ -20,6 +20,8 @@ Your torch keeps you alive but also draws the infected: a big flame calls them f
 
 **Players**: Single-player
 
+**Development models**: Opus 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://darangonaut.github.io/miasma/) · [Source](https://github.com/darangonaut/miasma)

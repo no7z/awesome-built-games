@@ -20,6 +20,8 @@ Fight on foot in robot mode, then transform into a jet to cross the battlefield 
 
 **Engine and tech**: Godot
 
+**Development models**: Claude
+
 **Added**: 2026-12-10
 
 [Play](https://yas4i.itch.io/rising-gale)

@@ -24,6 +24,8 @@ Choose the red or the blue side and lead your team of tiny karatekas in a kumite
 
 **Engine and tech**: Three.js
 
+**Development models**: Neon, Nano Banana 3
+
 **Added**: 2026-12-10
 
 [Play](https://arturitu.github.io/jesolo-hajime/)

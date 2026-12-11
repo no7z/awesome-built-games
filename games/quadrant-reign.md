@@ -12,6 +12,8 @@ Grow a space empire by claiming sectors, building fleets, researching technologi
 
 **Run**: Open the game page in a browser.
 
+**Development models**: Fable 5.2, Opus 5.5
+
 **Added**: 2026-12-06
 
 [Play](https://enr-beck.github.io/quadrant-reign/) · [Source](https://github.com/enr-beck/quadrant-reign)

@@ -22,6 +22,8 @@ Choose one of three heroes whose weapons fire automatically, then steer clear of
 
 **Engine and tech**: Phaser 4
 
+**Development models**: Opus 5.5, Sonnet 5.5
+
 **Added**: 2026-12-09
 
 [Play](https://blocky-survivors.dudusotero.workers.dev/) · [Source](https://github.com/dudusotero/blocky-survivors)

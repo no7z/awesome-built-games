@@ -22,6 +22,8 @@
 
 **引擎与技术**: Three.js、Colyseus
 
+**开发模型**: Opus 5.5
+
 **收录**: 2026-12-10
 
 [开玩](https://coop.ahmedfahim.dev) · [源码](https://github.com/ahmedfahim21/Under-One-Pane)

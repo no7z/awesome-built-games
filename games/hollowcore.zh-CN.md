@@ -12,6 +12,8 @@
 
 **启动方式**: 在支持 WebGL 2 的桌面浏览器中打开游戏。
 
+**开发模型**: Fable 5.2、Opus 5.5
+
 **收录**: 2026-12-07
 
 [开玩](https://kevintngo.github.io/hollowcore/) · [源码](https://github.com/kevintngo/hollowcore)

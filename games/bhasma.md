@@ -22,6 +22,8 @@ Fight through thirteen roughly ten-minute levels drawn from Karnataka’s places
 
 **Engine and tech**: Three.js, WebGL 2
 
+**Development models**: Fable 5.2, Opus 5.5
+
 **Added**: 2026-12-11
 
 [Play](https://abhishekraok.github.io/bhasma/) · [Source](https://github.com/abhishekraok/bhasma)

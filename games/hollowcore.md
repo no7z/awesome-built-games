@@ -12,6 +12,8 @@ Descend through nine floors beneath a flooded city and shut down its core while 
 
 **Run**: Open the browser game on a desktop with WebGL 2.
 
+**Development models**: Fable 5.2, Opus 5.5
+
 **Added**: 2026-12-07
 
 [Play](https://kevintngo.github.io/hollowcore/) · [Source](https://github.com/kevintngo/hollowcore)

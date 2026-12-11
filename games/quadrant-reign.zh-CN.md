@@ -12,6 +12,8 @@
 
 **启动方式**: 用浏览器打开游戏页面。
 
+**开发模型**: Fable 5.2、Opus 5.5
+
 **收录**: 2026-12-06
 
 [开玩](https://enr-beck.github.io/quadrant-reign/) · [源码](https://github.com/enr-beck/quadrant-reign)
