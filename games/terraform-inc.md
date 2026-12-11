@@ -12,6 +12,8 @@ Schedule crew shifts and start a planet’s life-support systems in the right or
 
 **Run**: Open the itch.io page and select Run game.
 
+**AI use**: The itch.io AI disclosure says the planet, atmosphere, core and sky shaders were made with the help of Claude Opus 5.5.
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-04

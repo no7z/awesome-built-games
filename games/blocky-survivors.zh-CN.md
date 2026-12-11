@@ -22,6 +22,8 @@
 
 **引擎与技术**: Phaser 4
 
+**AI 使用**: README 写明由 AI 智能体团队按仓库议题构建其余部分，提交署名有 Claude Opus 5.5、Sonnet 5.5。[出处](https://github.com/dudusotero/blocky-survivors#readme)
+
 **开发模型**: Opus 5.5、Sonnet 5.5
 
 **收录**: 2026-12-09

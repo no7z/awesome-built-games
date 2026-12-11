@@ -24,6 +24,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: Steam 的 AI 披露说明，美术和音乐使用了生成式 AI 工具，并由开发者挑选和编辑。
+
 **收录**: 2026-12-09
 
 [Steam](https://store.steampowered.com/app/5651630/)

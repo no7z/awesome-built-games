@@ -14,6 +14,8 @@
 
 **启动方式**: 通过 Steam 购买并安装 Windows 抢先体验版。需 Steam 账号。
 
+**AI 使用**: Steam 的 AI 披露说明，宣传图和部分游戏内美术（道具图标、敌人头像、场景元素）由 AI 生成后经手工编辑。
+
 **收录**: 2026-12-08
 
 [Steam](https://store.steampowered.com/app/4514090/)

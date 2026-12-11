@@ -12,6 +12,8 @@ Steer a leaf boat down a river through sleeping worlds that come to life as you 
 
 **Run**: Open the game and select the title screen to set sail.
 
+**AI use**: The creator's X post says the full fantasy game was made with Fable 5.2 from one prompt and a few follow-ups, with no studio, engine or team.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

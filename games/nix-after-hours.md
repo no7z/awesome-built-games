@@ -12,6 +12,8 @@ Follow a punched ticket through a rain-soaked city, unlock the Threadhook and fi
 
 **Run**: Choose Run game for the free teaser. A Windows demo is also listed on itch.io.
 
+**AI use**: The itch.io AI disclosure marks the game's graphics as AI-assisted; no model is named.
+
 **Added**: 2026-12-03
 
 [Play](https://muustudios.itch.io/nix-after-hours)

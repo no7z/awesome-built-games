@@ -12,6 +12,8 @@ Grow a space empire by claiming sectors, building fleets, researching technologi
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5) as co-author and link Claude Code sessions. [Source](https://github.com/enr-beck/quadrant-reign/commits)
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-06

@@ -12,6 +12,8 @@ Race to the STOP panel of an orbital reactor before it melts down. Flip between 
 
 **Run**: Open the itch.io page and select Run game.
 
+**AI use**: The author's itch.io devlog credits Claude Code for programming and Google Gemini for character sheets, environments and art; sprites were cut by hand.
+
 **Development models**: Gemini
 
 **Added**: 2026-12-03

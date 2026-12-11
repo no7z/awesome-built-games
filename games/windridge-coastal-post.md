@@ -12,6 +12,8 @@ A storm has cut off the coastal post. Ring the valley bell, time your jumps acro
 
 **Run**: Select Run game on itch.io. Choose EN on the map for the English interface.
 
+**AI use**: The itch.io AI disclosure says AI tools assisted with artwork, code, synthesized effects and writing.
+
 **Added**: 2026-12-03
 
 [Play](https://felixliu0815.itch.io/windridge-coastal-post)

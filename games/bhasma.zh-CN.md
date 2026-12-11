@@ -22,6 +22,8 @@
 
 **引擎与技术**: Three.js、WebGL 2
 
+**AI 使用**: 作者仓库的提交署名里有 Claude（Fable 5.2、Opus 5.5）作为合作者，最近 100 次提交中有 76 次带有该署名。[出处](https://github.com/abhishekraok/bhasma/commits)
+
 **开发模型**: Fable 5.2、Opus 5.5
 
 **收录**: 2026-12-11

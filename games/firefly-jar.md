@@ -12,6 +12,8 @@ Explore a meadow at dusk and catch twenty fireflies in a glass jar before releas
 
 **Run**: Open the game in a browser with WebGPU or WebGL 2 and select its start screen.
 
+**AI use**: The creator used Claude Code with Fable 5.2 to build the game from a written brief. The project also uses field recordings for ambience.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-30

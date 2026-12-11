@@ -22,6 +22,8 @@ Fight through thirteen roughly ten-minute levels drawn from Karnataka’s places
 
 **Engine and tech**: Three.js, WebGL 2
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5) as co-author; 76 of the latest 100 commits carry it. [Source](https://github.com/abhishekraok/bhasma/commits)
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-11

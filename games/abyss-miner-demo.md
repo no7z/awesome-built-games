@@ -24,6 +24,8 @@ Lay belts and build smelters on the way down to prepare your escape route. Once 
 
 **Engine and tech**: Godot 4.7.2
 
+**AI use**: The official itch.io disclosure names Google Gemini and Claude as AI used in development, with the developer directing and testing; no versions are given.
+
 **Development models**: Gemini, Claude
 
 **Added**: 2026-12-09

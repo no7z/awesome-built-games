@@ -12,6 +12,8 @@ Guide a carp through obstacles in a short endless arcade game.
 
 **Run**: Open the itch.io page and select Run game.
 
+**AI use**: The itch.io page says AI helped only with an intro image and a small amount of code; no model is named.
+
 **Added**: 2026-12-04
 
 [Play](https://nigec.itch.io/swim-the-7-seas)

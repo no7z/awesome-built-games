@@ -12,6 +12,8 @@ Switch among three colors to move through matching walls, evade hunters and char
 
 **Run**: Open the game page and select Run game.
 
+**AI use**: The itch.io page says AI assisted with code and graphics; no model is named.
+
 **Added**: 2026-12-05
 
 [Play](https://nexting.itch.io/prism-current-v3)

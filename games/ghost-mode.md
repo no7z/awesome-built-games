@@ -12,6 +12,8 @@ Search a city for a missing friend and use camera filters to reveal clues in thr
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io AI Disclosure marks the game as AI assisted for code and graphics.
+
 **Added**: 2026-12-07
 
 [Play](https://polimi-game-collective.itch.io/ghost-mode)

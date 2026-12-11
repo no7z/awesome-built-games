@@ -12,6 +12,8 @@ Guide a lantern through the woods before dawn. Build a streak with fireflies or 
 
 **Run**: Select Run game for the free public playtest. The creator recommends a desktop keyboard.
 
+**AI use**: The itch.io page discloses AI assistance for code, interface text and original programmatic graphics; no model is named.
+
 **Added**: 2026-12-07
 
 [Play](https://nupanic.itch.io/mothlit-run)

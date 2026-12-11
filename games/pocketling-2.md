@@ -24,6 +24,8 @@ Hatch a small monster and look after its food, joy, energy and cleanliness with 
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's X post says the game was made with fal, Fable 5.2 and three.js.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-10

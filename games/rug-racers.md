@@ -12,6 +12,8 @@ Race toy cars through a miniature road network on a childhood play rug. The auth
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post compares game versions made by GPT-6.2 Sol and Fable 5.5 routing variants from the same rug prompt.
+
 **Development models**: GPT-6.2 Sol, Fable 5.5
 
 **Added**: 2026-12-02

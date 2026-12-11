@@ -12,6 +12,8 @@
 
 **启动方式**: 网页版免费开放前 10 道谜题。付费 Windows 和 Apple 芯片 Mac 版包含完整故事、30 道谜题和无尽夜班。
 
+**AI 使用**: itch.io 的 AI 披露标注游戏的代码、图形和文本有 AI 辅助。
+
 **收录**: 2026-12-03
 
 [开玩](https://wuyaya0518.itch.io/apartment-night-shift-rules)

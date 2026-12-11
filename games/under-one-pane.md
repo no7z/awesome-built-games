@@ -22,6 +22,8 @@ Two players take the roles of Ivo and Nell and must cooperate to cross the rooft
 
 **Engine and tech**: Three.js, Colyseus
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author; 28 of the latest 41 commits carry it. [Source](https://github.com/ahmedfahim21/Under-One-Pane/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-10

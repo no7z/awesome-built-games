@@ -24,6 +24,8 @@ Jump across platforms, stomp enemies and pick up relics as the clock ticks down.
 
 **Engine and tech**: Web Audio API
 
+**AI use**: The itch.io AI disclosure marks the game as AI assisted for code, graphics and text.
+
 **Added**: 2026-12-09
 
 [Play](https://ootssu.itch.io/relic-run)

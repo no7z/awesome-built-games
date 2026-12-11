@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏页，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，AI 编程助手参与编写游戏，封面由图像生成器制作，未提模型。
+
 **收录**: 2026-12-05
 
 [开玩](https://leosong.itch.io/neon-bangkok)

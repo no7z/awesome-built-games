@@ -12,6 +12,8 @@ Turn color wheels to reveal platforms and open paths as a rabbit knight trying t
 
 **Run**: Choose Run game on the itch.io page.
 
+**AI use**: The itch.io page discloses AI assistance only for debugging code, without naming a tool or model.
+
 **Added**: 2026-12-02
 
 [Play](https://atomic-lemon-studio.itch.io/colorshift) · [Source](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio) · [1.0 release notes](https://atomic-lemon-studio.itch.io/colorshift/devlog/1822301/10-release)

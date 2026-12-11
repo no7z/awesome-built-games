@@ -12,6 +12,8 @@
 
 **启动方式**: 在支持 WebGL 2 的新版浏览器中打开第一幕试玩。另有付费 Windows 版。
 
+**AI 使用**: itch.io 的 AI 披露标注，代码、声音和文本有 AI 协助。
+
 **收录**: 2026-12-08
 
 [开玩](https://bande-morte-studio.itch.io/237)

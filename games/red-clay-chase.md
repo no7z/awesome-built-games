@@ -12,6 +12,8 @@ Keep a convertible on the road while police try to ram or box it in. Survive the
 
 **Run**: Open the browser game from the creator’s site.
 
+**AI use**: The README credits Claude Fable 5.2 for building the game from chat messages, including its driving, collision and pursuit systems.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

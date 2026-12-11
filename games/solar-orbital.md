@@ -12,6 +12,8 @@ Pilot a ship between small planets in a continuous solar system with orbital mot
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post credits Fable 5.2 for Solar, a tiny solar system with orbital gravity and continuous flight between planets.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -12,6 +12,8 @@ Pick one of four fighters for a local duel. The creator’s demo also compares s
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says Fable 5.2 built the fighting game, and the ElevenLabs MCP added the announcer, music and punch sounds.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

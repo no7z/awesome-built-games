@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏页，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，电车美术和可选语音旁白为合成内容，脚本对白和实现也有 AI 协助。
+
 **收录**: 2026-12-05
 
 [开玩](https://mandyandlucia.itch.io/mandy-the-last-tram)

@@ -12,6 +12,8 @@ Hold off waves of zombies across several maps. The developer says Fable 5.2 help
 
 **Run**: Open the game page in a desktop browser.
 
+**AI use**: The creator's X post says Fable 5.2 created a new map with easter eggs in a few prompts and upgraded the other two maps.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

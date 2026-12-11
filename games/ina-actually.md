@@ -12,6 +12,8 @@ Spend a week with Ina in Bangalore and turn her to-do list into rhythm, escape a
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page discloses AI assistance with code, art and writing; no models are named.
+
 **Added**: 2026-12-07
 
 [Play](https://anunrndrn.itch.io/ina-actually)

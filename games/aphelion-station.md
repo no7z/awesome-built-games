@@ -12,6 +12,8 @@ Fight through guards with energy weapons and push out onto the decks of a space 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Perplexity in multi-agent mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built this arena shooter.
+
 **Development models**: Fable 5.2, Gemini Neon
 
 **Added**: 2026-12-02

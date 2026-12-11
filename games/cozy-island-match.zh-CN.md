@@ -22,6 +22,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: README 写明这款游戏借助 AI 制作，由 John Greene 指导，未写明具体模型。[出处](https://github.com/JGreene510/Cozy-Island-Match#readme)
+
 **收录**: 2026-12-10
 
 [开玩](https://jgreene510.github.io/Cozy-Island-Match/) · [源码](https://github.com/JGreene510/Cozy-Island-Match)

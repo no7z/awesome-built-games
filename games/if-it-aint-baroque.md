@@ -12,6 +12,8 @@ Jump across moving gears and clear a clock tower room by room as the soundtrack 
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page says the creator directed gameplay, art and music while an AI assistant used Moose Tracker via MCP as an instrument.
+
 **Added**: 2026-12-07
 
 [Play](https://moosetrackerapp.itch.io/if-it-aint-baroque)

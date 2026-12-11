@@ -12,6 +12,8 @@ Ride out under a black sun and learn the routes through a strange world.
 
 **Run**: Select Play Orrow. The creator lists a free browser build with no sign-in.
 
+**AI use**: Spawn's maker note says more than 1,600 Fable 5.2 agents built the game in one week, with every asset created in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-08

@@ -12,6 +12,8 @@ Break materials into aspects, combine them into new elements and automate the qu
 
 **Run**: Open the game page and select Run game.
 
+**AI use**: The itch.io page credits Claude for code, procedural pixel art, audio and text, with the author directing, testing and refining.
+
 **Development models**: Claude
 
 **Added**: 2026-12-05

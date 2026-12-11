@@ -12,6 +12,8 @@ Dive a shallow reef, board a submarine and descend through wrecks and a whale fa
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Perplexity Teammate on Fable 5.2 made HADAL, a Mariana Trench dive playable in a browser tab.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

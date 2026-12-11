@@ -12,6 +12,8 @@ Ride a mountain bike down rough trails. The creator says they tested builds for 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Claude Fable 5.2 built the downhill MTB game, and the creator spent 7 days riding every build and telling it what felt wrong.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

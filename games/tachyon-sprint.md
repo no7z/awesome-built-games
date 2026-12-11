@@ -12,6 +12,8 @@ Drive a sports car around a circuit rendered by the creator’s own browser raci
 
 **Run**: Open the current build in desktop Chrome with WebGPU and GPU acceleration enabled.
 
+**AI use**: The creator's X post says most assets, including the car, were made by Fable 5.2 and GPT-6.2-Astra; the engine is the creator's own, built from scratch.
+
 **Development models**: Fable 5.2, GPT-6.2 Astra
 
 **Added**: 2026-12-02

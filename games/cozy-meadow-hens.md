@@ -12,6 +12,8 @@ Help the neighbours and bring Hazel’s six escaped hens home to their coop.
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page credits Claude with code, pixel art, music and text, and says no image model was used.
+
 **Development models**: Claude
 
 **Added**: 2026-12-06

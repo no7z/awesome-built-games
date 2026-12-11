@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io 页面，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，AI 仅用于一张开场图和少量代码，未提模型。
+
 **收录**: 2026-12-04
 
 [开玩](https://nigec.itch.io/swim-the-7-seas)

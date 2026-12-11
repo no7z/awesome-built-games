@@ -22,6 +22,8 @@ Swap tiles to make matches and earn bells before the 90-second clock ends, with 
 
 **Players**: Single-player
 
+**AI use**: The README says the game was made with AI and directed by John Greene; no model is named. [Source](https://github.com/JGreene510/Cozy-Island-Match#readme)
+
 **Added**: 2026-12-10
 
 [Play](https://jgreene510.github.io/Cozy-Island-Match/) · [Source](https://github.com/JGreene510/Cozy-Island-Match)

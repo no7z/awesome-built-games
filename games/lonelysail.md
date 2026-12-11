@@ -12,6 +12,8 @@ Sail across eight seas, fish along the coast and carry letters or cargo between 
 
 **Run**: Open the author’s game page in a browser.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5, Sonnet 5.5) as co-author and link Claude Code sessions. [Source](https://github.com/Ares-X/LonelySail/commits)
+
 **Development models**: Fable 5.2, Opus 5.5, Sonnet 5.5
 
 **Added**: 2026-12-07

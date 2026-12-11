@@ -20,6 +20,8 @@ Fly a small ship over colony cores, refineries, mines and military outposts and 
 
 **Players**: Single-player
 
+**AI use**: The README says Starwake is written by AI coding agents in BotBandit. [Source](https://github.com/janole/starwake#readme)
+
 **Added**: 2026-12-11
 
 [Play](https://janole.github.io/starwake/) · [Source](https://github.com/janole/starwake)

@@ -12,6 +12,8 @@ Race dirt bikes against computer-controlled riders on three tracks, with nitro b
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says Fable 5.2 built the 3D dirt bike racing game in one chat, with physics, tracks, rivals and music all generated.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

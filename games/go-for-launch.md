@@ -12,6 +12,8 @@ Fly a one-seat mission from Earth to the Moon. Follow timed calls from mission c
 
 **Run**: Choose a difficulty and begin the mission. Use a desktop browser or rotate a phone or tablet to landscape.
 
+**AI use**: The creator's X post attributes the one-prompt initial build of the cockpit game to Claude Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

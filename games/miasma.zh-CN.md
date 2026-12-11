@@ -20,6 +20,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: 作者仓库的提交署名里有 Claude Opus 5.5 作为合作者并附 Claude Code 会话链接，最近 31 次提交全部带有。[出处](https://github.com/darangonaut/miasma/commits)
+
 **开发模型**: Opus 5.5
 
 **收录**: 2026-12-11

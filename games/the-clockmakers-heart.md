@@ -12,6 +12,8 @@ Rebuild a sleeping giant one gear at a time.
 
 **Run**: Open the public browser game.
 
+**AI use**: The game page credits Claude Fable 5.2 for making the game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

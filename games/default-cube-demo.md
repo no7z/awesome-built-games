@@ -24,6 +24,8 @@ Stack modifiers as the cube becomes more elaborate and use upgrades to increase 
 
 **Players**: Single-player
 
+**AI use**: The Steam AI disclosure says AI tools were used only for some music and text translations, and nothing is generated during play.
+
 **Added**: 2026-12-09
 
 [Steam](https://store.steampowered.com/app/5641140/)

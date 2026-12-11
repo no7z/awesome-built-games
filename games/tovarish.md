@@ -20,6 +20,8 @@ Fight other players in deathmatch across a war-worn housing block, or squad up f
 
 **Players**: Online multiplayer
 
+**AI use**: The creator's X post says the game was built with Fable 5.2 and Spawn.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-10

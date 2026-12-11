@@ -12,6 +12,8 @@ Grow crops, raise livestock, befriend villagers and explore a cavern in a season
 
 **Run**: Open the project’s GitHub Pages site in a WebGL 2 browser.
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author, in 1 of the latest 49 commits. [Source](https://github.com/nervouna/glimmerbrook/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-02

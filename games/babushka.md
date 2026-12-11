@@ -18,6 +18,8 @@ Take the metro between districts or ride a bike along the streets. Quests take y
 
 **Players**: Online multiplayer
 
+**AI use**: Spawn's game page says it was made by @babushka in conversation with Savi, Spawn's AI game builder.
+
 **Added**: 2026-12-09
 
 [Play](https://www.spawn.co/@babushka/babushka)

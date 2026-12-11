@@ -12,6 +12,8 @@ Browse the Echo Arcade series, from Paper Starsea’s papercraft strategy to Gua
 
 **Run**: Open Echo Arcade or choose a game below to play it directly.
 
+**AI use**: The README of the creator's everyday-game repository credits Fable 5.2 and Claude Code for the 18 games in Echo Arcade. [Source](https://github.com/zhgarylu/everyday-game/blob/main/README.md)
+
 **Added**: 2026-12-04
 
 [Play](https://zhgarylu.github.io/everyday-game/) · [Source](https://github.com/zhgarylu/everyday-game)

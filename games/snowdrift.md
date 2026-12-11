@@ -12,6 +12,8 @@ Drift around snowy tracks, earning points for sustained slides while trying to b
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the high speed racing and drifting game was built with Claude Code and Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

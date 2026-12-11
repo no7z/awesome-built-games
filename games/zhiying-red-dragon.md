@@ -12,6 +12,8 @@ Fight through a Chinese shadow-puppet stage in a red paper-cut style. Parry inco
 
 **Run**: Open the game in a desktop browser with WebGPU and start from the title screen.
 
+**AI use**: The creator's X post says Fable 5.2 orchestrated, Opus 5.5 implemented, GPT-Image made concept images and Tripo H3.1 made the 3D models; Mixamo motion was retargeted separately.
+
 **Development models**: Fable 5.2, Opus 5.5, GPT-Image, Tripo H3.1
 
 **Added**: 2026-12-03

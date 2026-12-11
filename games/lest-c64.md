@@ -12,6 +12,8 @@ Navigate ten first-person levels designed for a stock Commodore 64, with a brows
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The itch.io disclosure names Claude Code for implementation; no underlying model is identified.
+
 **Added**: 2026-12-08
 
 [Play](https://needlestack.github.io/lest-c64/) · [Source](https://github.com/needlestack/lest-c64)

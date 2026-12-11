@@ -24,6 +24,8 @@ The skater rides automatically while the speed keeps climbing. Jump over traffic
 
 **Engine and tech**: HTML5 Canvas
 
+**AI use**: The creator's X post says Claude planned the art list, Nano Banana 3 drew 13 images, and Claude turned them into the playable game.
+
 **Development models**: Claude, Nano Banana 3
 
 **Added**: 2026-12-10

@@ -12,6 +12,8 @@ Defend a port from hostile forces in a first-person survival shooter with adjust
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the COD-style game was built in Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

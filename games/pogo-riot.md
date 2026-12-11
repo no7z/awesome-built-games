@@ -12,6 +12,8 @@ Bounce above a candy-colored city on a pogo stick while aiming in a free-for-all
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they built this competitive FPS with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

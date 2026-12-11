@@ -22,6 +22,8 @@ Time each leap to land in the centre of the next star and build a combo; flying 
 
 **Players**: Single-player, online multiplayer
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 4.6, Opus 5.5) as co-author; all 59 of the latest 59 commits carry it. [Source](https://github.com/cenetex/moth/commits)
+
 **Development models**: Fable 5.2, Opus 4.6, Opus 5.5
 
 **Added**: 2026-12-10

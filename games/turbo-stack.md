@@ -12,6 +12,8 @@ Race compact cars around a circuit rendered from stacked layers of pixel art.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post credits Fable 5.2 for a racing game that uses sprite stacking; the attached video shows Turbo Stack.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

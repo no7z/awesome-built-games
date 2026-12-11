@@ -20,6 +20,8 @@ Fight on foot in robot mode, then transform into a jet to cross the battlefield 
 
 **Engine and tech**: Godot
 
+**AI use**: The itch.io AI disclosure says an AI coding assistant (Claude) wrote the code from the creator's design, and the 3D models and sky images were built from code.
+
 **Development models**: Claude
 
 **Added**: 2026-12-10

@@ -16,6 +16,8 @@ Follow a repeating signal down an ocean trench, work through environmental puzzl
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the creator’s official links.
 
+**AI use**: The creator's itch.io jam devlog credits Codex GPT-6.1 Sol for gameplay C++ and dive art, Fable 5.2 for kit meshes, and Opus 5.5 for dialogue.
+
 **Development models**: GPT-6.1 Sol, Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-03

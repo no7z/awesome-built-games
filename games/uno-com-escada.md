@@ -12,6 +12,8 @@ Drive a 1996 Fiat Uno Mille with a ladder on its roof around a closed circuit. T
 
 **Run**: Open the Fable version in a desktop browser. The creator’s repository links the other two builds.
 
+**AI use**: The creator compared three models on the same racing brief. The builds draw the car, track and scenery in code. Fable also added synthesized audio to the Fable and Opus versions.
+
 **Development models**: Fable 5.2, Opus 5.5, GPT-6.2 Astra
 
 **Added**: 2026-11-30

@@ -12,6 +12,8 @@ Ride a winged horse through locations from Napoleon’s life and collect objecti
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game, which turns Napoleon riding through his life into play, was made with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

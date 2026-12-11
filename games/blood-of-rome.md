@@ -26,6 +26,8 @@ Each level-up adds a soldier whose class you choose, so the legion itself become
 
 **Players**: Single-player, online multiplayer
 
+**AI use**: The Steam AI disclosure says AI was used to conceptualize, refine and create variations of pixel-art sprites.
+
 **Added**: 2026-12-10
 
 [Steam](https://store.steampowered.com/app/2659460/)

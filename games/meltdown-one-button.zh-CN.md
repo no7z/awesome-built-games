@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io 页面并选择 Run game。
 
+**AI 使用**: 作者在 itch.io 日志里说编程用 Claude Code，角色设定图、环境和美术用 Google Gemini，精灵图为手工切图。
+
 **开发模型**: Gemini
 
 **收录**: 2026-12-03

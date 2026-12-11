@@ -12,6 +12,8 @@ Ride through a stylized sky world and complete aerial quests while navigating fl
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the flying quest game was made with Fable 5.2, Opus 5.5, Crayon and threejs.
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-02

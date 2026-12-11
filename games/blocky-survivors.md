@@ -22,6 +22,8 @@ Choose one of three heroes whose weapons fire automatically, then steer clear of
 
 **Engine and tech**: Phaser 4
 
+**AI use**: The README says an autonomous team of AI agents builds the rest of the game from the repository's issues, and the creator's commits credit Claude Opus 5.5 and Claude Sonnet 5.5 as co-authors. [Source](https://github.com/dudusotero/blocky-survivors#readme)
+
 **Development models**: Opus 5.5, Sonnet 5.5
 
 **Added**: 2026-12-09

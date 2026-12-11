@@ -12,6 +12,8 @@ Play a forest pinball table where animals cross the lanes and change how the bal
 
 **Run**: Open the browser prototype. It is designed for portrait screens and also supports desktop play.
 
+**AI use**: The README says the author designed and iterated the game with Claude Code through written briefs and checkpoints.
+
 **Added**: 2026-12-03
 
 [Play](https://sandeep-aipm.github.io/pinpaws/) · [Source](https://github.com/Sandeep-AIPM/pinpaws)

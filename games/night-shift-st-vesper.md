@@ -24,6 +24,8 @@ During the day, stand beside patients to treat them and prepare at supply statio
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's X post says they used the Tripo AI MCP (Tripo 3.5) to improve the quality of the 3D models.
+
 **Development models**: Tripo 3.5
 
 **Added**: 2026-12-10

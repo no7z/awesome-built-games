@@ -14,6 +14,8 @@ Forge gear, develop a champion and test the build against monsters or another pl
 
 **Run**: Sign in to Steam on Windows and select Install Demo.
 
+**AI use**: The Steam AI disclosure says generative AI only refined some artwork and animation frames and helped with translations.
+
 **Added**: 2026-12-05
 
 [Steam](https://store.steampowered.com/app/5458590/)

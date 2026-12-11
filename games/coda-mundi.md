@@ -12,6 +12,8 @@ Build spells from words and elements, then try different combinations against op
 
 **Run**: Open the itch.io page to use the embedded prototype.
 
+**AI use**: The itch.io page credits Claude with coding and balance assistance; the creator supplied the idea, design, direction and testing.
+
 **Development models**: Claude
 
 **Added**: 2026-12-06

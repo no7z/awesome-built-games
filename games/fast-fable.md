@@ -12,6 +12,8 @@ Drift through a 15-event career with changing weather and six cars to unlock.
 
 **Run**: Open the creator’s Compo.tv release in a desktop browser with WebGL 2.
 
+**AI use**: The creator's Hacker News post credits Fable 5.2 with the custom racing engine.
+
 **Development models**: Claude Fable 5.2
 
 **Added**: 2026-12-08

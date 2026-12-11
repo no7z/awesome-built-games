@@ -12,6 +12,8 @@ Rescue kittens, hiss at dogs and face an old tomcat in yowling duels. The creato
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says the stray cat game was made with Fable 5.2 and CHIMERA, and every sound is synthesized.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

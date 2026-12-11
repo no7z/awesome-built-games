@@ -24,6 +24,8 @@ Read the black lead outline, then drag shards from the tray into their gaps; a p
 
 **Engine and tech**: HTML5 Canvas
 
+**AI use**: The README has a Built with Claude Code section saying the game was designed and built with Claude Code stage by stage, and commits credit Claude Sonnet 5.5. [Source](https://github.com/Sandeep-AIPM/vitra#readme)
+
 **Development models**: Sonnet 5.5
 
 **Added**: 2026-12-10

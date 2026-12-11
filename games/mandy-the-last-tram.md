@@ -12,6 +12,8 @@ Ride a late-night tram with Mandy and type a destination to see how the conversa
 
 **Run**: Open the game page and select Run game.
 
+**AI use**: The itch.io page says the tram artwork and optional voice narration are synthetic, and AI helped with scripted dialogue and implementation.
+
 **Added**: 2026-12-05
 
 [Play](https://mandyandlucia.itch.io/mandy-the-last-tram)

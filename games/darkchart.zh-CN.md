@@ -16,6 +16,8 @@
 
 **安全提示**: 本合集没有下载、运行或做过安全检查，请只从作者的官方链接获取。
 
+**AI 使用**: 仓库描述说明，这款游戏由 AI 智能体为 make.fun 悬赏构建，未提模型。
+
 **收录**: 2026-12-07
 
 [运行 / 构建](https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200) · [源码](https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200)

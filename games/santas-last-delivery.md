@@ -12,6 +12,8 @@ Fly Santa’s sleigh through snowy Wales, drop gifts down chimneys and face boss
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page names ChatGPT, used only for some artwork.
+
 **Added**: 2026-12-08
 
 [Play](https://takingtimeback.itch.io/santas-last-delivery)

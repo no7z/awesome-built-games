@@ -12,6 +12,8 @@ Fight one-on-one at a harbor festival and rewind three seconds to change the out
 
 **Run**: Open the current Cloudflare build with JavaScript enabled. The earlier Claude Artifact remains available.
 
+**AI use**: The creator's X post says the fighting game was updated with Fable 5.2, with voice, music and sound effects changed to generated audio.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

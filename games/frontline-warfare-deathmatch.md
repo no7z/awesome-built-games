@@ -12,6 +12,8 @@ Fight bots and other players in team deathmatches across a ruined desert city an
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the COD-like browser game was built with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

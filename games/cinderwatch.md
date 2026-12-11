@@ -12,6 +12,8 @@ Build and upgrade towers to defend a beacon from waves of monsters across miniat
 
 **Run**: Open the public game page in a browser.
 
+**AI use**: Kevin Ngo’s development history credits Fable 5.2 on the first game build and later changes to touch controls, tower placement and battlefield presentation.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-30

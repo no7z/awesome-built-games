@@ -12,6 +12,8 @@ Pick a driver and wager in-game credits before a simulated street Grand Prix wit
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 built the Grand Prix game as one HTML file, and the project page also names Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -22,6 +22,8 @@ Take one letter on your route each day and see how its delivery changes the peop
 
 **Engine and tech**: Phaser 3
 
+**AI use**: The creators' itch.io page discloses Claude Code as a tool used to make the game; no model version is given.
+
 **Added**: 2026-12-09
 
 [Play](https://prouderthings.itch.io/better-late)

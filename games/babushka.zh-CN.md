@@ -18,6 +18,8 @@
 
 **玩家**: 在线多人
 
+**AI 使用**: Spawn 的游戏页面说明，这款游戏由 @babushka 与 Spawn 的 AI 游戏构建器 Savi 对话制作。
+
 **收录**: 2026-12-09
 
 [开玩](https://www.spawn.co/@babushka/babushka)

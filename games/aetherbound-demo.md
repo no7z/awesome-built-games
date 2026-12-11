@@ -12,6 +12,8 @@ Grow up in a frontier village where swordplay, spellcasting and gathering improv
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io AI Disclosure marks AI assistance for code and sounds, and the page says the story film voices are AI-generated.
+
 **Added**: 2026-12-08
 
 [Play](https://aether-bound.itch.io/aetherbound-demo)

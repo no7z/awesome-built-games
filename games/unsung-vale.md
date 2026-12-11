@@ -12,6 +12,8 @@ Play a masked wanderer, fight the constructs guarding eight spires and restore s
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the open world RPG demo was built with Fable 5.2, with no assets and everything made in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

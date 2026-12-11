@@ -20,6 +20,8 @@
 
 **引擎与技术**: Godot
 
+**AI 使用**: 作者的 itch.io 页面说明部分界面和代码得到了 AI 协助，未写明具体模型。
+
 **收录**: 2026-12-09
 
 [开玩](https://attiladev.itch.io/storm-racer)

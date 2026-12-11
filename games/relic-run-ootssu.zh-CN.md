@@ -24,6 +24,8 @@
 
 **引擎与技术**: Web Audio API
 
+**AI 使用**: itch.io 的 AI 披露标注，这款游戏的代码、图形和文本使用了 AI 辅助。
+
 **收录**: 2026-12-09
 
 [开玩](https://ootssu.itch.io/relic-run)

@@ -12,6 +12,8 @@
 
 **启动方式**: 点击 Run game，进入浏览器试玩版。
 
+**AI 使用**: itch.io 的 AI 披露标注，代码、图形和文本有 AI 协助。
+
 **收录**: 2026-12-07
 
 [开玩](https://maurongas.itch.io/florarium)

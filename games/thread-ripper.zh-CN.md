@@ -12,6 +12,8 @@
 
 **启动方式**: 用浏览器打开游戏页面。
 
+**AI 使用**: 作者在 X 帖子里说游戏使用 Fable 5.2、Gemini Neon、Crayon 和 Threejs 制作。
+
 **开发模型**: Fable 5.2、Gemini Neon
 
 **收录**: 2026-12-02

@@ -12,6 +12,8 @@ Tilt the landscape to roll, split and reunite a group of sleepy creatures. The c
 
 **Run**: Open the creator’s itch.io page and select Run game.
 
+**AI use**: The creator directed Claude Code on the code, code-drawn art, text and music arrangement, and used ElevenLabs for sound effects. The store page does not name a model version.
+
 **Added**: 2026-11-30
 
 [Play](https://kengoworks.itch.io/dawnlings)

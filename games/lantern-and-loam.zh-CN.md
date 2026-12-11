@@ -20,6 +20,8 @@
 
 **玩家**: 单人、在线多人
 
+**AI 使用**: README 写明游戏由 Claude 编排的 AI 智能体团队设计并构建，作者提交也署名 Claude Fable 5.2 作为合作者。[出处](https://github.com/DJJJNabba/lantern-and-loam#readme)
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-11

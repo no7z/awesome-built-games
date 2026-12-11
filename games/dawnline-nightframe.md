@@ -12,6 +12,8 @@ Set up and upgrade three kinds of rooftop lights to stop drones and defend the c
 
 **Run**: Open the free public demo. The README says it requires no account.
 
+**AI use**: The README says the code was AI-assisted; it does not name a development model.
+
 **Added**: 2026-12-03
 
 [Play](https://jackjordan.github.io/dawnline-nightframe/) · [Source](https://github.com/jackjordan/dawnline-nightframe)

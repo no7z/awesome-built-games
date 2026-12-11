@@ -24,6 +24,8 @@
 
 **引擎与技术**: three.js
 
+**AI 使用**: NOTICE 说明 Claude Code 写了大部分代码、Codex 写了少量，FLUX.2 \[klein\] 4B 做了许多 3D 道具，歌曲用 Lyria 3 和 ACE-Step 1.5 生成。[出处](https://redneck.hertzmc.com/NOTICE.txt)
+
 **开发模型**: FLUX.2 [klein] 4B、Lyria 3、ACE-Step 1.5
 
 **收录**: 2026-12-10

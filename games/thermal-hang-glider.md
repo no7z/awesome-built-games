@@ -12,6 +12,8 @@ Use rising pockets of warm air to stay aloft and reach the target in a hang glid
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they had Fable 5.2 make this hang glider game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

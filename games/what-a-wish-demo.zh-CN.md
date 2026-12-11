@@ -14,6 +14,8 @@
 
 **启动方式**: 在 Steam 商店页点击安装试玩版。需 Steam 账号。
 
+**AI 使用**: Steam 的 AI 披露说明，生成式 AI 仅用于翻译和本地化界面文本与对话，开发者审核了每条文本。
+
 **收录**: 2026-12-07
 
 [Steam](https://store.steampowered.com/app/5546250/)

@@ -12,6 +12,8 @@
 
 **启动方式**: 用桌面浏览器打开原型。作者建议使用 Firefox 或 Chrome。
 
+**AI 使用**: itch.io 页面说明创意和故事出自作者，原型由 AI 构建，涉及代码和图像；X 帖子提到 Grok Bot。[出处](https://cryptomanx.itch.io/kaltfront)
+
 **收录**: 2026-12-02
 
 [开玩](https://cryptoman-ship-it.github.io/kaltfront/) · [源码](https://github.com/cryptoman-ship-it/kaltfront)

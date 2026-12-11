@@ -20,6 +20,8 @@ You inherit an overgrown farm at the foot of nine terraces: clear fields, run wa
 
 **Players**: Single-player, online multiplayer
 
+**AI use**: The README says the game was designed and built by a team of AI agents orchestrated by Claude, and the creator's commits credit Claude Fable 5.2 as co-author. [Source](https://github.com/DJJJNabba/lantern-and-loam#readme)
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-11

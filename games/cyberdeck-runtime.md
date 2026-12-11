@@ -12,6 +12,8 @@ Build a cyberdeck, let programs break fictional security barriers, and decide wh
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io AI Disclosure marks the game as AI assisted for code and text.
+
 **Added**: 2026-12-08
 
 [Play](https://nullblackgames.itch.io/cyberdeck-runtime)

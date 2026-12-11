@@ -12,6 +12,8 @@
 
 **启动方式**: 用浏览器打开作者的游戏页面。
 
+**AI 使用**: README 标明用了 Claude Fable 5.2，并称世界、故事、角色和代码均为原创；作者的 X 帖子也提到 Fable 5.2。[出处](https://github.com/Tetriss22/unwritten/blob/main/README.md)
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-02

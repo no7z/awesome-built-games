@@ -12,6 +12,8 @@ Fly a folded plane through a three-dimensional world that looks drawn in a pen-a
 
 **Run**: Open the Wavedash browser build. The creator documents WebGPU and a WebGL 2 fallback.
 
+**AI use**: The creator's X post says Claude Fable 5.2 drew the paper plane with code and painted the world it flies in, with no images or 3D models.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

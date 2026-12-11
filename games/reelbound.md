@@ -12,6 +12,8 @@ Play actor Dex and camera operator Monty in an action RPG built around filming a
 
 **Run**: Open the game in a desktop browser. The developer specifies desktop play.
 
+**AI use**: The creator's X post credits Fable 5.2 and fal, and describes four days of work with untitled_sys in Unreal Engine 5.9.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-04

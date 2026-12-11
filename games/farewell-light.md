@@ -12,6 +12,8 @@ Explore a lighthouse and a road reclaimed by the tide in a short playable demo a
 
 **Run**: Open the demo and select Click to play.
 
+**AI use**: The creator's X post says they made the gameplay demo overnight with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

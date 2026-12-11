@@ -12,6 +12,8 @@ Read attack patterns, defeat multi-phase guardians and use their relics to unloc
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page discloses AI help with brainstorming, balancing and GDScript; no model is named.
+
 **Added**: 2026-12-07
 
 [Play](https://ancientpawz.itch.io/crystal-knight)

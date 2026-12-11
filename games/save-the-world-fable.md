@@ -12,6 +12,8 @@ Accept a street combat mission and take on enemies before the five-minute timer 
 
 **Run**: Open the game in a browser. The author recommends a laptop.
 
+**AI use**: The creator's X post says Claude Fable 5.2 wrote every line of code, built the street, found the 3D models and sounds, and played the game to record the video.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

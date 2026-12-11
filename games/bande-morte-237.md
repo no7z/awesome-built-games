@@ -12,6 +12,8 @@ Descend into a changing forest to photograph anomalies, then return to the agenc
 
 **Run**: Open the Act I demo in a recent WebGL 2 browser. A paid Windows edition is available.
 
+**AI use**: The itch.io AI Disclosure marks the game as AI assisted for code, sounds and text.
+
 **Added**: 2026-12-08
 
 [Play](https://bande-morte-studio.itch.io/237)

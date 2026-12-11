@@ -14,6 +14,8 @@ Dig through a junkyard for scrap and old USB drives, then upgrade tools and auto
 
 **Run**: Buy and install on Windows through Steam. A Steam account is required.
 
+**AI use**: The Steam AI disclosure says one person made the game with generative AI help for almost all content, iterating with the AI hundreds of times.
+
 **Added**: 2026-12-07
 
 [Steam](https://store.steampowered.com/app/5427110/)

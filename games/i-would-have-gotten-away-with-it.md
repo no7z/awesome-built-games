@@ -12,6 +12,8 @@ Haunt a mansion as the culprit and scare meddling kids away. Ethan Mollick calls
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they had Fable 5.2 build the parody game, and that it also made the trailer, including the music and sounds.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

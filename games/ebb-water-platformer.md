@@ -12,6 +12,8 @@ Melt, freeze or change form as a small water creature to navigate handcrafted pl
 
 **Run**: Open the Tesana project page and select Play. The page lists controller support.
 
+**AI use**: An X post says the physics platformer about shapeshifting water was built with AI in one hour with Fable 5.2, and is entirely procedural.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

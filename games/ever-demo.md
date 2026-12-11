@@ -24,6 +24,8 @@ Read scenes and decide how to respond as fragments of the robot’s past come ba
 
 **Players**: Single-player
 
+**AI use**: The Steam AI disclosure says generative AI tools were used for the artwork and music, which the developer selected and edited.
+
 **Added**: 2026-12-09
 
 [Steam](https://store.steampowered.com/app/5651630/)

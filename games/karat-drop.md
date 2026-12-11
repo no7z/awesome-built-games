@@ -12,6 +12,8 @@ Cut bolts to guide gold through vault machinery, then try the daily set of three
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io AI disclosure gives AI use for code; no model is named.
+
 **Added**: 2026-12-08
 
 [Play](https://roeecicu.itch.io/karat-drop)

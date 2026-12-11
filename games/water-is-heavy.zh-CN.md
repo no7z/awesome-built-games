@@ -14,6 +14,8 @@
 
 **启动方式**: 通过 Steam 购买并安装抢先体验版，需要 Steam 账号和客户端。
 
+**AI 使用**: Steam 的 AI 披露说明，部分早期概念稿和 3D、特效基础素材由 AI 生成后经手工重做；玩法和战斗设计由人完成。
+
 **收录**: 2026-12-03
 
 [Steam](https://store.steampowered.com/app/4145180/Water_is_Heavy/)

@@ -14,6 +14,8 @@ Run a workshop at the bottom of your desktop, tune cars and take on the rivals i
 
 **Run**: Open Steam and select Download Demo. Requires a Steam account.
 
+**AI use**: The Steam AI disclosure says generative AI helped write the code, create the pixel art, and write and translate the dialogue and text.
+
 **Added**: 2026-12-08
 
 [Steam](https://store.steampowered.com/app/5645120/)

@@ -12,6 +12,8 @@ Arrange bouquets for customers, pay the weekly rent and grow flowers in grandmaâ
 
 **Run**: Select Run game for the browser demo.
 
+**AI use**: The itch.io AI Disclosure marks the game as AI assisted for code, graphics and text.
+
 **Added**: 2026-12-07
 
 [Play](https://maurongas.itch.io/florarium)

@@ -12,6 +12,8 @@ Explore a mountain hotel, examine objects and unravel the secrets of its guests 
 
 **Run**: Open the game and select BEGIN to start the prologue. The creator describes the current release as free.
 
+**AI use**: The creator lists Opus 5.5, “image 2.5”, Seedance and ElevenLabs. The post does not specify every tool’s role or the vendor behind “image 2.5”.
+
 **Development models**: Claude Opus 5.5, image 2.5, Seedance
 
 **Added**: 2026-11-11

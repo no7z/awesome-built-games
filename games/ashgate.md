@@ -22,6 +22,8 @@ Walk a single painted reactor level and fight its enemies in turn-based battles 
 
 **Players**: Single-player
 
+**AI use**: The creator's repository commits credit Claude Fable 5.2 as co-author; all 6 of the latest 6 commits carry it. [Source](https://github.com/kevintngo/ashgate/commits)
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-10

@@ -12,6 +12,8 @@ Take missions through procedurally generated worlds, fight enemies and bosses, a
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 made the whole action RPG in one 802 kB HTML file, with no asset files or runtime dependencies.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

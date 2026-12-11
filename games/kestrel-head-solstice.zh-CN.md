@@ -12,6 +12,8 @@
 
 **启动方式**: 用支持 WebGPU 的浏览器（如 Chrome）打开。作者也说明支持手柄。
 
+**AI 使用**: 作者在 X 帖子里说 Astra 和 Fable 5.2 在其 Rust 与 WebGPU 引擎上做出赛车游戏，含 Blender 车模。
+
 **开发模型**: Fable 5.2、Astra
 
 **收录**: 2026-12-02

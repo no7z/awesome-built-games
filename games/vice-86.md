@@ -12,6 +12,8 @@ Free-roam through a neon 1986 city at the wheel, with rain, traffic and a genera
 
 **Run**: Open the build in a browser with JavaScript and WebGL 2 enabled.
 
+**AI use**: The creator's X post says Perplexity Teammate on Fable 5.2 built the driving game, writing its own WebGL2 renderer with no engine or external assets.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

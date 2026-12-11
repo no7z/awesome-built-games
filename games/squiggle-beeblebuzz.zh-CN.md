@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，Claude 协助制作了谜题，开发披露里提到了 Claude Code。
+
 **开发模型**: Claude
 
 **收录**: 2026-12-07

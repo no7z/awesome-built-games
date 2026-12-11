@@ -12,6 +12,8 @@ Gather a party and set out across a Bronze Age world built on the ruins of an ol
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post credits Fable 5.2 and Spawn 7 for this browser MMORPG set in a Bronze Age world.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

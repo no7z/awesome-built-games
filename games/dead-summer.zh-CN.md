@@ -12,6 +12,8 @@
 
 **启动方式**: 在浏览器中打开免费早期测试版。作者说明无需下载。
 
+**AI 使用**: README 写明用了 Fable 5.2，作者的 X 帖子也说这款僵尸游戏的早期测试版由 Claude Fable 5.2 制作。[出处](https://github.com/Tetriss22/dead-summer/blob/main/README.md)
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-02

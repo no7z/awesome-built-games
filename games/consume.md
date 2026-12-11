@@ -12,6 +12,8 @@ Grow from a puddle of goo by swallowing creatures and objects. Turn what you abs
 
 **Run**: Choose Run game for the free early-access web build. The author also offers a Windows download.
 
+**AI use**: The itch.io AI disclosure marks AI use in the game's code and assets, with no model named.
+
 **Added**: 2026-12-03
 
 [Play](https://consumetheworld.itch.io/consume)

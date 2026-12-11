@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game 开始免费试玩。完整版另售。
 
+**AI 使用**: itch.io 页面写明，美术用 FLUX.1 schnell 和 Qwen-Image，代码有 AI 协助，音频为合成。
+
 **开发模型**: FLUX.1 schnell、Qwen-Image
 
 **收录**: 2026-12-06

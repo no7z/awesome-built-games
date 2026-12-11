@@ -12,6 +12,8 @@ Fold a paper dart and glide through an unfolding pop-up valley from dawn to a la
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the paper airplane flying game was built with Fable 5.2 and three.js, iterating progressively with the agents.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

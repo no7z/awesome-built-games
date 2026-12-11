@@ -20,6 +20,8 @@ Land your commander on an island and expand while scouting through fog of war. C
 
 **Players**: Single-player, online multiplayer
 
+**AI use**: The author's itch.io page names Claude for the game's code, 3D models, synthesized audio and text; no version is given.
+
 **Development models**: Claude
 
 **Added**: 2026-12-09

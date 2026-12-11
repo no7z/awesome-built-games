@@ -12,6 +12,8 @@ Ride a steam train through fields, lakes and villages from golden hour to dusk. 
 
 **Run**: Open the ride in desktop Chrome or Edge with WebGPU and wait for the scenery and shaders to load.
 
+**AI use**: The creator's X post says the game was made with Claude Code and the Claude Sonnet Next model, and the README also names Claude Sonnet Next.
+
 **Development models**: Claude Sonnet Next
 
 **Added**: 2026-12-02

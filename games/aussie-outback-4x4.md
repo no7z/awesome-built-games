@@ -12,6 +12,8 @@ Drive trucks through the Australian bush and manage traction over mud, water cro
 
 **Run**: Open the project site and choose the browser version.
 
+**AI use**: The creator's X post says Fable 5.2 created the 4x4 demo, built on their Rust and WebGPU engine.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

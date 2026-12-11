@@ -12,6 +12,8 @@ Wield seven spells in the author’s browser sandbox, knocking apart a small wor
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they used Fable 5.2 to make the wizard sandbox game in 1 day, with no 3D models or textures, all in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

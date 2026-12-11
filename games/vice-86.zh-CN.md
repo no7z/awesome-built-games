@@ -12,6 +12,8 @@
 
 **启动方式**: 在开启 JavaScript、支持 WebGL 2 的浏览器中打开。
 
+**AI 使用**: 作者在 X 帖子里说 Perplexity Teammate 用 Fable 5.2 构建了游戏，自写 WebGL2 渲染器，无外部素材。
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-02

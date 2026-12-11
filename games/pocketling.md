@@ -24,6 +24,8 @@ Knock on an egg until it hatches, then use three rubber keys to drop in berries,
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's X post says the game was made with Fable 5.2 and three.js.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-10

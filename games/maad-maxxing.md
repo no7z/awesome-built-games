@@ -12,6 +12,8 @@ Drive a buggy through an interactive desert action sequence. The author describe
 
 **Run**: The author lists WebGPU. The game warns of flashing lights and offers a calm mode.
 
+**AI use**: The creator's X post says Fable 5.2 wrote all of the game as code with no assets, and credits ElevenLabs for the audio.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

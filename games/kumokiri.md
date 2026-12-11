@@ -12,6 +12,8 @@ Glide above the clouds as a wandering ronin, cut down spirits and face the threa
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the painterly samurai game is made with Fable 5.2, Crayon and threejs.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -12,6 +12,8 @@ Surf a shared lake and type a word to change the scenery for everyone. Collect l
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the surf multiplayer game was made with fal and Claude Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

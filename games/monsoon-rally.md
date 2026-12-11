@@ -12,6 +12,8 @@ Race a hatchback down a rain-soaked gravel stage through a hillside tea estate.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The author's X post says MiniMax M4 built the rally game in MiniMax Code.
+
 **Development models**: MiniMax M4
 
 **Added**: 2026-12-06

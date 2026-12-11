@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏页，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，代码和图形有 AI 协助，未提模型。
+
 **收录**: 2026-12-05
 
 [开玩](https://nexting.itch.io/prism-current-v3)

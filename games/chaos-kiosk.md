@@ -22,6 +22,8 @@ Drag stock from the tray to the customers in the queue while a dial counts down 
 
 **Players**: Single-player
 
+**AI use**: The game page's AI disclosure says the code, copy and art direction were built with AI models; no model is named.
+
 **Added**: 2026-12-11
 
 [Play](https://chaos-kiosk.vercel.app) · [Source](https://github.com/itzebe/chaos-kiosk) · [Gameplay video](https://github.com/itzebe/chaos-kiosk/releases/download/v1.2.2/chaos-kiosk-demo.mp4)

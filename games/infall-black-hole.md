@@ -12,6 +12,8 @@ Start as a tiny black hole above Earth and grow by consuming objects around you.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 one-shot the game from idea to code after being told to go crazy and blow their mind.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -22,6 +22,8 @@ Take off from an airfield or carrier, follow the target arrow and destroy depots
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5) as co-author, with links to Claude Code sessions; all of the latest 100 commits carry it. [Source](https://github.com/Ralf1108/SandboxWar/commits)
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-11

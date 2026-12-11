@@ -12,6 +12,8 @@ Drive through a nocturnal city, collide with traffic and get away from the polic
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 built the open-world driving game from one prompt, with every car, building, texture and sound generated in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

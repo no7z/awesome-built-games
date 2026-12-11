@@ -12,6 +12,8 @@ Scavenge buildings for supplies and headlamp batteries, explore the subway, and 
 
 **Run**: Open the free early-test build in a browser. The author says there is no download.
 
+**AI use**: The README names Fable 5.2, and the creator's X post credits Claude Fable 5.2 for the early test of this zombie game. [Source](https://github.com/Tetriss22/dead-summer/blob/main/README.md)
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

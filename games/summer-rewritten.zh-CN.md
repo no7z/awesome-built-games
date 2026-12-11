@@ -12,6 +12,8 @@
 
 **启动方式**: 用桌面或手机浏览器打开，手机需横屏。
 
+**AI 使用**: README 写明，实现、剧情、翻译、音频和测试由 Claude Code 完成，未提模型版本。
+
 **收录**: 2026-12-05
 
 [开玩](https://cryptowluha.github.io/summer-rewritten/) · [源码](https://github.com/cryptowluha/summer-rewritten)

@@ -12,6 +12,8 @@ Claw, dash and spin through waves of stitched enemies in a ruined shrine.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was created with Fable 5.2, Gemini Neon, Crayon and Threejs.
+
 **Development models**: Fable 5.2, Gemini Neon
 
 **Added**: 2026-12-02

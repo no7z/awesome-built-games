@@ -12,6 +12,8 @@ Hold a ruined cloister until dawn in a top-down survival game.
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says a single message to Fable 5.2 in Claude produced this 3D survivor-like game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

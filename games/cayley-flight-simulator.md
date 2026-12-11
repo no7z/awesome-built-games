@@ -12,6 +12,8 @@ A browser flight simulator with nine aircraft, real-world terrain and live weath
 
 **Run**: Open the simulator in a desktop browser with WebGL 2, choose an aircraft and conditions, then select Fly.
 
+**AI use**: The creator says Fable 5.2 built the simulator overnight and used multiple AI helpers; the one-shot claim is the creator’s description.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-12

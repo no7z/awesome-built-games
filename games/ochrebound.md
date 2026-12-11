@@ -24,6 +24,8 @@ Play as the siblings Ishia and Kai across four painted street panels, their home
 
 **Engine and tech**: Unity, WebGL
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author, with links to Claude Code sessions; 41 of the latest 100 commits carry it. [Source](https://github.com/xIBBAx/ochrebound/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-11

@@ -24,6 +24,8 @@ Ride the mine cart along a track through the canyon and pick up the gold nuggets
 
 **Engine and tech**: WebGL 2
 
+**AI use**: The creator's X post says they asked MiniMax M4 for the whole ride, a raccoon in a mine cart through a canyon.
+
 **Development models**: MiniMax M4
 
 **Added**: 2026-12-11

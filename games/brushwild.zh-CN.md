@@ -12,6 +12,8 @@
 
 **启动方式**: 用浏览器打开公开游戏页面。
 
+**AI 使用**: Kevin Ngo 的开发提交将战斗、声音和成长系统的改动署名为有 Fable 5.2 参与，后续职业更新有 Opus 5.5 参与。该角色的头部素材通过 fal 使用 Nano Banana Pro 和 Tripo3D 制作。
+
 **开发模型**: Fable 5.2、Opus 5.5、Nano Banana Pro
 
 **收录**: 2026-11-30

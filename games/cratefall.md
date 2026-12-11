@@ -12,6 +12,8 @@ Explore a multiplayer fantasy world and fight through playable zones in the brow
 
 **Run**: Open the Cratefall zone page and select a build to play.
 
+**AI use**: The creator's X post says Fable 5.2 one-shot a new MMO in about 18 hours using 70 subagents, and Opus tried to make the trailer.
+
 **Development models**: Fable 5.2, Opus
 
 **Added**: 2026-12-02

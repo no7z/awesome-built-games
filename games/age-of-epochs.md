@@ -12,6 +12,8 @@ Develop a settlement across eras in a colorful browser strategy game.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was developed in Opus 5.5 and Fable 5.2, with music cover by Suno and logo animation by Gemini.
+
 **Development models**: Fable 5.2, Opus 5.5, Gemini
 
 **Added**: 2026-12-02

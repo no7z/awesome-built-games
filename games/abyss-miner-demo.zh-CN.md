@@ -24,6 +24,8 @@
 
 **引擎与技术**: Godot 4.7.2
 
+**AI 使用**: 官方 itch.io 披露说明开发中使用了 Google Gemini 和 Claude，由开发者负责指导和测试，未写明版本。
+
 **开发模型**: Gemini、Claude
 
 **收录**: 2026-12-09

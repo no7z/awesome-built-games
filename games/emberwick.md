@@ -18,6 +18,8 @@ Fight through a rain-soaked gothic city in the vein of classic castle-crawling a
 
 **Players**: Single-player
 
+**AI use**: The creator's X post says Fable 5.2 built the game, with Nano Banana 3 for graphics and Lyria 3.5 for music and sound.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-11

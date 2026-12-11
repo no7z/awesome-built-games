@@ -12,6 +12,8 @@ Sail through a night storm and relight five lighthouses.
 
 **Run**: Open the game in a WebGPU or WebGL-compatible browser. Select Code to inspect the source.
 
+**AI use**: The creator's X post credits Fable 5.2 for the single-file Godot game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-04

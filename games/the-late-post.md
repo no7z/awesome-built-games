@@ -12,6 +12,8 @@ Deliver a sack of letters forty years late to a snowy village. Each delivery bri
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page credits Claude, via Claude Code, with writing, code, pixel art drawn in code and synthesized music.
+
 **Development models**: Claude
 
 **Added**: 2026-12-06

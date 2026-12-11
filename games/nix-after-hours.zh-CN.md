@@ -12,6 +12,8 @@
 
 **启动方式**: 在 itch.io 点 Run game 试玩免费预告版，也可选择 Windows 演示版。
 
+**AI 使用**: itch.io 的 AI 披露标注游戏的图形部分有 AI 辅助，未说明具体模型。
+
 **收录**: 2026-12-03
 
 [开玩](https://muustudios.itch.io/nix-after-hours)

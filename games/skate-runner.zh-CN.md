@@ -24,6 +24,8 @@
 
 **引擎与技术**: HTML5 Canvas
 
+**AI 使用**: 作者在 X 帖子里说 Claude 规划了美术清单，Nano Banana 3 绘制了 13 张图，再由 Claude 做成可玩的游戏。
+
 **开发模型**: Claude、Nano Banana 3
 
 **收录**: 2026-12-10

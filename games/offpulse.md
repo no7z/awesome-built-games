@@ -20,6 +20,8 @@ Run and leap across rooftops in first person, keeping ahead of NEXO hunters, dro
 
 **Players**: Single-player
 
+**AI use**: Spawn's game page says it was made by @chucky in conversation with Savi, Spawn's AI game builder.
+
 **Added**: 2026-12-10
 
 [Play](https://www.spawn.co/@chucky/offpulse)

@@ -22,6 +22,8 @@
 
 **引擎与技术**: Three.js、Colyseus
 
+**AI 使用**: 作者仓库的提交署名里有 Claude Opus 5.5 作为合作者，最近 41 次提交中有 28 次带有该署名。[出处](https://github.com/ahmedfahim21/Under-One-Pane/commits)
+
 **开发模型**: Opus 5.5
 
 **收录**: 2026-12-10

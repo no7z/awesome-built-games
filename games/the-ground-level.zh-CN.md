@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 页面披露，音乐、旁白、配音和代码有 AI 协助，未提模型。
+
 **收录**: 2026-12-07
 
 [开玩](https://sintai-studio.itch.io/the-ground-level)

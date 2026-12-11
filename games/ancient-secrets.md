@@ -12,6 +12,8 @@ Investigate Leonardo da Vinci’s empty workshop in 1503 Florence, then follow c
 
 **Run**: Open the creator’s game page in a browser.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5) as co-author. [Source](https://github.com/djm81/ancient-secrets/commits)
+
 **Development models**: Fable 5
 
 **Added**: 2026-12-05

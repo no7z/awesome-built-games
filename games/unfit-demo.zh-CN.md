@@ -14,6 +14,8 @@
 
 **启动方式**: 在 Windows 登录 Steam，从商店页安装免费试玩。
 
+**AI 使用**: Steam 的 AI 披露说明，AI 协助撰写游戏文本、背景设定和 31 种语言的本地化，并制作了部分商店图；3D 模型、贴图和音乐不是 AI 生成的。
+
 **收录**: 2026-12-04
 
 [Steam](https://store.steampowered.com/app/5671900/UNFIT_Demo/)

@@ -12,6 +12,8 @@ Keep four secrets, recover your passport and dodge watchful characters across se
 
 **Run**: Open the game and choose Begin escape. The start screen offers pointer, keyboard and touch input.
 
+**AI use**: The creator's X post says Fable 5.2 made the game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

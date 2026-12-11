@@ -22,6 +22,8 @@ Enter your matador name, watch the bull telegraph its charge and dodge right bef
 
 **Players**: Single-player
 
+**AI use**: The itch.io AI disclosure marks the game as AI assisted, without listing which parts.
+
 **Added**: 2026-12-10
 
 [Play](https://captain-princess.itch.io/toro-plaza-de-toros)

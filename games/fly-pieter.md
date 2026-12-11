@@ -12,6 +12,8 @@ Fly and dogfight with other players in a low-poly shared world.
 
 **Run**: Open the game in a browser, preferably on desktop. Enter a name and select Join the game. The launch page describes it as free to play.
 
+**AI use**: The creator's development retrospective calls it their first vibe-coded game, and the launch page says it was made with AI and credits Cursor.
+
 **Added**: 2026-11-11
 
 [Play](https://fly.pieter.com/)

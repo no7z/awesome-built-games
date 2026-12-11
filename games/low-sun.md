@@ -12,6 +12,8 @@ Drive a classic coupé along a sunset coast road, weave through traffic and chai
 
 **Run**: Open the official game page in your browser.
 
+**AI use**: The creator's X posts credit Claude and fal, describing a mix of procedural and generated 3D assets, with fal used for sound and visual effects. [Source](https://x.com/OdinLovis/status/2127504953560510605)
+
 **Added**: 2026-12-02
 
 [Play](https://low-sun-five.vercel.app/)

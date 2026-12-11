@@ -12,6 +12,8 @@ Fight three waves of drones in an underground substation. The creator built this
 
 **Run**: Open the direct demo for experiment 04 in a desktop browser with WebGL.
 
+**AI use**: The creator used Fable 5.2 in Claude Code to generate the prototype and its visuals and audio. Saltline inspired the experiment, and the author says it contains none of Saltline’s code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-30

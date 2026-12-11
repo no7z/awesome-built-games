@@ -20,6 +20,8 @@ Choose one of eight species and move fleets along star lanes between systems. Bu
 
 **Engine and tech**: Three.js, React, TypeScript
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author; all 28 of the latest 28 commits carry it. [Source](https://github.com/santiago-pan/lanefall/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-10

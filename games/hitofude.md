@@ -12,6 +12,8 @@ Fight with an ink brush across a paper landscape. Parry, send out ink waves and 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 made the game with no engine, sprites or image model, painting every frame in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02
