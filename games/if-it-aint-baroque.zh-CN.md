@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，作者指导玩法、美术和音乐，AI 助手通过 MCP 把 Moose Tracker 当作乐器使用。
+
 **收录**: 2026-12-07
 
 [开玩](https://moosetrackerapp.itch.io/if-it-aint-baroque)

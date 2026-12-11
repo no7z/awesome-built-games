@@ -12,6 +12,8 @@ Clear an arena with energy weapons and abilities that reward chained hits and cl
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they built the FPS on Patch using Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

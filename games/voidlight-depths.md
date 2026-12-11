@@ -12,6 +12,8 @@ Explore a space dungeon in a browser game that draws its rooms and effects in co
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 made the space dungeon crawler as a 164kB HTML file, with every texture, model and sound generated in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

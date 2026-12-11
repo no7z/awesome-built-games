@@ -22,6 +22,8 @@ Choose a trip such as Saigon to Paris or Alaska to Patagonia and drive it countr
 
 **Players**: Single-player
 
+**AI use**: The creator's X post says they vibe-coded the road trip game with AI; no model is named.
+
 **Added**: 2026-12-10
 
 [Play](https://lahmho.itch.io/three-borders)

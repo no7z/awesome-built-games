@@ -12,6 +12,8 @@ Reach a dead mining station, trace its beacons and find out why its crew never e
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the first-person 3D space game was made with Claude Fable 5.2, Opus 5.5 and the creator's old Half-Life 2 mapping experience.
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-02

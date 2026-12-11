@@ -12,6 +12,8 @@
 
 **启动方式**: 用支持 WebGL 2 的浏览器打开游戏官网。
 
+**AI 使用**: 作者仓库的提交署名里有 Claude Opus 5.5 作为合作者，最近 49 次提交中有 1 次。[出处](https://github.com/nervouna/glimmerbrook/commits)
+
 **开发模型**: Opus 5.5
 
 **收录**: 2026-12-02

@@ -12,6 +12,8 @@ Flee through a pixel-styled valley in a dinosaur chase built as a browser game.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 built the dino chase from scratch in vanilla JS with its own WebGL renderer and sprite-stacked art.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

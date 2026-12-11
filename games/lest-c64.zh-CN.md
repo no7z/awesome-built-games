@@ -12,6 +12,8 @@
 
 **启动方式**: 在浏览器中打开游戏页面。
 
+**AI 使用**: itch.io 的披露说明，实现部分使用了 Claude Code，未提底层模型。
+
 **收录**: 2026-12-08
 
 [开玩](https://needlestack.github.io/lest-c64/) · [源码](https://github.com/needlestack/lest-c64)

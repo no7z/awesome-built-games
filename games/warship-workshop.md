@@ -12,6 +12,8 @@ Build a spacecraft from individual parts, set its tactics and watch it fight for
 
 **Run**: Open the free official game page, or select Run game on itch.io.
 
+**AI use**: Ant Games says it directed and reviewed AI work on the code, game text, ship models, images and music. The game synthesizes sound effects in code.
+
 **Development models**: Claude, GPT, Gemini, Hunyuan3D 2.1, gpt-image-2.6, Opus, Neon
 
 **Added**: 2026-11-30

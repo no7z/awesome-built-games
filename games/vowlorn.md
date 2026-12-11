@@ -12,6 +12,8 @@ Fight through eight lands, wake checkpoints and face bosses in a dark-fantasy ac
 
 **Run**: Open the public browser game.
 
+**AI use**: Higgsfield's X post says Fable 5.2 built the RPG from pure code, with no downloaded models, textures or audio, and published it through Higgsfield MCP.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

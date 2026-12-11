@@ -12,6 +12,8 @@
 
 **启动方式**: 在 itch.io 选择 Run game。在地图上选择 EN 可切换英文界面。
 
+**AI 使用**: itch.io 的 AI 披露说明 AI 工具辅助了美术、代码、合成音效和文字。
+
 **收录**: 2026-12-03
 
 [开玩](https://felixliu0815.itch.io/windridge-coastal-post)

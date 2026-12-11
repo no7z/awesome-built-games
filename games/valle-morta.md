@@ -12,6 +12,8 @@ Survive zombies in an alpine valley with ruined villages, walkable buildings and
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they built the FPS with Fable 5.2 over two days, using no pre-made 3D assets and making everything in code.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

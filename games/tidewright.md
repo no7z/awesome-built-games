@@ -12,6 +12,8 @@ Carry the last flame through the Thrumming Isles after a gale has put out their 
 
 **Run**: Open the public browser game.
 
+**AI use**: The game page credits Claude Fable 5.2 for making the game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 的 AI 披露标注，代码和文本有 AI 协助。
+
 **收录**: 2026-12-08
 
 [开玩](https://nullblackgames.itch.io/cyberdeck-runtime)

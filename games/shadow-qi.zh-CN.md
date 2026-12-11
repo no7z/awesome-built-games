@@ -22,6 +22,8 @@
 
 **玩家**: 单人、在线多人
 
+**AI 使用**: 作者仓库的提交署名里有 Claude（Fable 5.2、Sonnet 5.5）作为合作者，并附会话链接。[出处](https://github.com/cn-eveer/shadow-qi/commits)
+
 **开发模型**: Fable 5.2、Sonnet 5.5
 
 **收录**: 2026-12-11

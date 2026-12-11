@@ -12,6 +12,8 @@ Follow a child and a dog named Moss on a long journey home by canoe, train, ball
 
 **Run**: Open the Tesana game page and select Play.
 
+**AI use**: An X post says the hand-painted-feel 2D storybook game was made from scratch in 5 hours by asking Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

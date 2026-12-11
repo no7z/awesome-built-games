@@ -16,6 +16,8 @@ Push a shopping cart out of a supermarket and across surreal roads, valleys, wat
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the creator’s official links.
 
+**AI use**: The team names ChatGPT for visual ideation and promotional art, and ElevenLabs for background music. It also discloses AI-assisted programming and an AI-generated shopping-cart model; people directed and integrated the work.
+
 **Added**: 2026-11-11
 
 [Download](https://cavluo.itch.io/trolleyphoria)

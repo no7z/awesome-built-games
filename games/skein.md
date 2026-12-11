@@ -18,6 +18,8 @@ Travel into the Cinder Fields and clear the threats you find there. The route le
 
 **Players**: Online multiplayer
 
+**AI use**: Spawn's game page says it was made by @abbidabbi in conversation with Savi, Spawn's AI game builder.
+
 **Added**: 2026-12-09
 
 [Play](https://www.spawn.co/@abbidabbi/skein)

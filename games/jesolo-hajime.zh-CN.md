@@ -24,6 +24,8 @@ three.js 空手道小游戏：选红方 AKA 或蓝方 AO，在意大利海滨广
 
 **引擎与技术**: Three.js
 
+**AI 使用**: 作者在 X 帖子里说在手机浏览器的 Antigravity 中编码，主要用 Neon，Q 版人脸由 Nano Banana 3 生成。
+
 **开发模型**: Neon、Nano Banana 3
 
 **收录**: 2026-12-10

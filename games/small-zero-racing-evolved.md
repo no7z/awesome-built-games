@@ -12,6 +12,8 @@ Race from the driver’s seat through a neon city, a sunrise coast or a snowy pa
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the racing game was vibe coded with Fable 5.2 on Spawn.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

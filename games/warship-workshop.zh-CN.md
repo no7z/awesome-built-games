@@ -12,6 +12,8 @@
 
 **启动方式**: 打开免费的官网游戏页面，或在 itch.io 选择 Run game。
 
+**AI 使用**: Ant Games 称团队指导并审核了 AI 参与制作的代码、游戏文字、舰船模型、图片和音乐。音效由游戏代码合成。
+
 **开发模型**: Claude、GPT、Gemini、Hunyuan3D 2.1、gpt-image-2.6、Opus、Neon
 
 **收录**: 2026-11-30

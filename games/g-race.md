@@ -20,6 +20,8 @@ Race one of ten drivers around Bahrain, Monaco, Spa, Monza and four other outlin
 
 **Players**: Single-player
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author, with links to Claude Code sessions; 3 of the latest 10 commits carry it. [Source](https://github.com/antodippo/g-race/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-11

@@ -22,6 +22,8 @@ Game Jam 作品：照看一台每隔几秒就翻转重力的售货机，给顾�
 
 **玩家**: 单人
 
+**AI 使用**: 游戏页面的 AI 披露说明代码、文案和美术方向由 AI 模型构建，未写明具体模型。
+
 **收录**: 2026-12-11
 
 [开玩](https://chaos-kiosk.vercel.app) · [源码](https://github.com/itzebe/chaos-kiosk) · [实机视频](https://github.com/itzebe/chaos-kiosk/releases/download/v1.2.2/chaos-kiosk-demo.mp4)

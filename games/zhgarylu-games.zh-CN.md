@@ -12,6 +12,8 @@
 
 **启动方式**: 打开回声游戏厅，或点击下方游戏名称直接试玩。
 
+**AI 使用**: 作者仓库的 README 写明，Echo Arcade 的 18 个游戏由 Fable 5.2 和 Claude Code 制作。[出处](https://github.com/zhgarylu/everyday-game/blob/main/README.md)
+
 **收录**: 2026-12-04
 
 [开玩](https://zhgarylu.github.io/everyday-game/) · [源码](https://github.com/zhgarylu/everyday-game)

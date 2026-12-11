@@ -12,6 +12,8 @@
 
 **启动方式**: 打开网页原型。游戏以竖屏为主，也可以在电脑上玩。
 
+**AI 使用**: README 写明作者通过书面说明和检查点，用 Claude Code 设计并迭代了这款游戏。
+
 **收录**: 2026-12-03
 
 [开玩](https://sandeep-aipm.github.io/pinpaws/) · [源码](https://github.com/Sandeep-AIPM/pinpaws)

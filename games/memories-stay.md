@@ -12,6 +12,8 @@ Explore a pixel-art village as Kyle with Lia following behind. This early demo f
 
 **Run**: Open the creator’s browser demo. The author lists keyboard controls and about 30 MB of data on first load.
 
+**AI use**: The itch.io page lists Claude for planning and review, Claude Code for code, and Gemini and ComfyUI for images.
+
 **Development models**: Gemini
 
 **Added**: 2026-12-03

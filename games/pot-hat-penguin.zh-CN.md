@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 OpenGame 页面开始游玩。作品页标明无需账号。
 
+**AI 使用**: 游戏页面说明，游戏是用 Gemini Neon 和 Claude 在 PixiJS 引擎上制作的。
+
 **开发模型**: Gemini Neon、Claude
 
 **收录**: 2026-12-07

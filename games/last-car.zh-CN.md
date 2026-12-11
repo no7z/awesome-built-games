@@ -22,6 +22,8 @@
 
 **引擎与技术**: Three.js
 
+**AI 使用**: 作者在 X 帖子里说通过提示词让 AI 生成了 3D 地铁格斗游戏，再用后续提示和 ElevenLabs MCP 打磨，未写明模型。
+
 **收录**: 2026-12-10
 
 [开玩](https://claude.ai/artifact/PpZw592JnzFeZ6cXVxdqiE)

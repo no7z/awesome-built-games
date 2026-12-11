@@ -12,6 +12,8 @@ Hop through a colorful meadow and reach the flag at the other end of the stage.
 
 **Run**: Open the game page and select its play option.
 
+**AI use**: The creator's X post presents the game as made with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

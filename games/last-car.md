@@ -22,6 +22,8 @@ Fight your way through a single New York subway station and car in third person,
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's X posts describe prompting an AI for the 3D subway brawler, then polishing it with follow-up prompts and an ElevenLabs MCP; no model is named.
+
 **Added**: 2026-12-10
 
 [Play](https://claude.ai/artifact/PpZw592JnzFeZ6cXVxdqiE)

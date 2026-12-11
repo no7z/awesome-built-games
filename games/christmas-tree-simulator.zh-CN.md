@@ -12,6 +12,8 @@
 
 **启动方式**: 打开作者发布的网页版。
 
+**AI 使用**: 作者仓库的提交署名里有 Claude（Opus 5.5）作为合作者，并附有 Claude Code 会话链接。[出处](https://github.com/oknatalia/christmas-tree-simulator/commits)
+
 **开发模型**: Opus 5.5
 
 **收录**: 2026-12-03

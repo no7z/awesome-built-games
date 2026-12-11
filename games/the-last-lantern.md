@@ -12,6 +12,8 @@ Keep a flame burning across eight hand-drawn lands as waves of monsters close in
 
 **Run**: Open the creator’s game page in a browser.
 
+**AI use**: The creator's X post identifies fal and Fable 5.2 as the tools behind this browser game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-04

@@ -16,6 +16,8 @@ Ride a giant sandworm through a desert arena and intercept convoys before they e
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the creator’s official links.
 
+**AI use**: The creator used Claude Code with Fable 5.2 to develop the code, procedural models, gameplay, effects and sound in one working session.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-30

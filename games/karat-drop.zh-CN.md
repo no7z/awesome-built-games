@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 的 AI 披露说明，代码使用了 AI，未提模型。
+
 **收录**: 2026-12-08
 
 [开玩](https://roeecicu.itch.io/karat-drop)

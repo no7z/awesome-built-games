@@ -20,6 +20,8 @@ Start by piecing together a receipt, then work out missing elevator numbers and 
 
 **Price**: Free
 
+**AI use**: The author's itch.io page discloses AI assistance for the puzzles, text and code; no model is named.
+
 **Added**: 2026-12-09
 
 [Play](https://davit00.itch.io/office-escape-11-pm-dec-31)

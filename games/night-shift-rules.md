@@ -12,6 +12,8 @@ Staff an apartment’s night desk and assign rooms to non-human guests whose res
 
 **Run**: Play the first 10 puzzles for free in the browser. The paid Windows and Apple-silicon Mac versions add the full story, 30 puzzles and Endless Shift.
 
+**AI use**: The itch.io AI disclosure marks the game as AI assisted for code, graphics and text.
+
 **Added**: 2026-12-03
 
 [Play](https://wuyaya0518.itch.io/apartment-night-shift-rules)

@@ -16,6 +16,8 @@ Grow a coral reef from a buried seabed toward the surface, making choices across
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the creator’s official links.
 
+**AI use**: The author names Claude Opus 5.5 and describes giving it an incremental-game brief and creative freedom, then prompting it to continue improving the project. The development interface is not disclosed.
+
 **Development models**: Claude Opus 5.5
 
 **Added**: 2026-11-11

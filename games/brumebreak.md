@@ -12,6 +12,8 @@ Explore the Isle of Kirrow by kart, talk to its residents and build your way thr
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says Fable 5.2 one-shot this open-world kart adventure game in three hours.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

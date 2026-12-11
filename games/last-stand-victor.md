@@ -12,6 +12,8 @@ Hold an arena alone or with friends. Bank your loot after each wave, or risk los
 
 **Run**: Open the creator’s game page in a browser.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5, Sonnet 5.5) as co-author and link Claude Code sessions. [Source](https://github.com/VictorZakharov/last-stand/commits)
+
 **Development models**: Fable 5.2, Opus 5.5, Sonnet 5.5
 
 **Added**: 2026-12-05

@@ -12,6 +12,8 @@ Follow a runaway egg through colored-pencil scenery in a short side-scrolling pl
 
 **Run**: Open the OpenGame page and start the browser version. The creator page lists no account requirement.
 
+**AI use**: The game page says it was made with Gemini Neon and Claude on the PixiJS engine.
+
 **Development models**: Gemini Neon, Claude
 
 **Added**: 2026-12-07

@@ -12,6 +12,8 @@ Build a floating settlement above the water and dive for resources beneath it. P
 
 **Run**: Open the author’s browser build.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5) as co-author, in 11 of the latest 20 commits. [Source](https://github.com/socialacolyte/free-at-sea/commits)
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-03

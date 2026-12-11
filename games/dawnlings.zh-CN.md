@@ -12,6 +12,8 @@
 
 **启动方式**: 打开作者的 itch.io 页面，选择 Run game。
 
+**AI 使用**: 作者指导 Claude Code 完成代码、代码绘制的美术、文字及编曲，并用 ElevenLabs 生成音效。商店页未披露模型版本。
+
 **收录**: 2026-11-30
 
 [开玩](https://kengoworks.itch.io/dawnlings)

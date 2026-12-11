@@ -20,6 +20,8 @@
 
 **引擎与技术**: Three.js、React、TypeScript
 
+**AI 使用**: 作者仓库的提交署名里有 Claude Opus 5.5 作为合作者，最近 28 次提交全部带有该署名。[出处](https://github.com/santiago-pan/lanefall/commits)
+
 **开发模型**: Opus 5.5
 
 **收录**: 2026-12-10

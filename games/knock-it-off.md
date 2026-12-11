@@ -12,6 +12,8 @@ Play a cat at three in the morning and knock objects off a desk without waking y
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was made with Fable 5.2 as one HTML file with no 3D models, in 1h20m; the project page also names Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -22,6 +22,8 @@
 
 **引擎与技术**: Phaser 3
 
+**AI 使用**: 作者的 itch.io 页面披露制作游戏时使用了 Claude Code 工具，未写明模型版本。
+
 **收录**: 2026-12-09
 
 [开玩](https://prouderthings.itch.io/better-late)

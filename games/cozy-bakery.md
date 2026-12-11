@@ -12,6 +12,8 @@ Cook and serve Portuguese dishes across thirteen kitchens, alone or with up to t
 
 **Run**: Open the free browser game on a computer or phone. Choose solo play or invite friends to co-op.
 
+**AI use**: The creator's X post says Fable 5.2 built the fully playable multiplayer cooking game on top of their earlier game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

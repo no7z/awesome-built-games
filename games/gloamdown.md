@@ -20,6 +20,8 @@ Pick a calling, track hunger and search for equipment as you go down. Enemies ca
 
 **Price**: Free
 
+**AI use**: The creator's itch.io page credits Claude for help with code, text and synthesized audio, and names Voidless Monarch 3D for the voxel assets.
+
 **Development models**: Claude
 
 **Added**: 2026-12-09

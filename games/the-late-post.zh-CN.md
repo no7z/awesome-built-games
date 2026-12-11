@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 页面说明，文字、代码、用代码绘制的像素画和合成音乐来自 Claude Code 中的 Claude。
+
 **开发模型**: Claude
 
 **收录**: 2026-12-06

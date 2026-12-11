@@ -22,6 +22,8 @@ Use each row and column’s clues to decide which squares to stitch or mark empt
 
 **Engine and tech**: HTML, CSS, JavaScript
 
+**AI use**: The creator's itch.io page attributes the game's code and motif grids to Claude assistance; no version is given.
+
 **Development models**: Claude
 
 **Added**: 2026-12-09

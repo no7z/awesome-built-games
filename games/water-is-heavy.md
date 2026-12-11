@@ -14,6 +14,8 @@ Descend into the deep as a fish. Fight swarms with bubble attacks and combine sk
 
 **Run**: Purchase and install the Early Access release through Steam. A Steam account and client are required.
 
+**AI use**: The Steam AI disclosure says some early concept drafts and select 3D and VFX base assets were AI-generated, then reworked by hand; gameplay and combat design are human-made.
+
 **Added**: 2026-12-03
 
 [Steam](https://store.steampowered.com/app/4145180/Water_is_Heavy/)

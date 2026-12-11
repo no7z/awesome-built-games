@@ -20,6 +20,8 @@ Your torch keeps you alive but also draws the infected: a big flame calls them f
 
 **Players**: Single-player
 
+**AI use**: The creator's repository commits credit Claude Opus 5.5 as co-author, with links to Claude Code sessions; all 31 of the latest 31 commits carry it. [Source](https://github.com/darangonaut/miasma/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-11

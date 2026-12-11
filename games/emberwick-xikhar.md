@@ -12,6 +12,8 @@ A side-scrolling pixel-art action demo set in the layered ruins of Mosswake Yard
 
 **Run**: Open the creator’s demo in a desktop browser with WebGL 2.
 
+**AI use**: The creator's X post says the pixel metroidvania was built in one day using Fable 5.2 and fal MCP, with procedural rendering in WebGL2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

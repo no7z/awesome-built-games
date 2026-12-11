@@ -12,6 +12,8 @@ Descend into a stone temple and challenge a towering Guardian in a short third-p
 
 **Run**: Select Jogar no navegador on the creator’s page. Use a desktop browser that supports WebGL 2.
 
+**AI use**: The creator's process document says GPT-6.2 Astra made reference art and architecture, GPT-6.2 Sol wrote integration and code, Fable 5.2 coordinated and polished, and Tripo H3.5 Preview and TripoSG made 3D assets.
+
 **Development models**: GPT-6.2 Astra, GPT-6.2 Sol, Fable 5.2, Tripo H3.5 Preview, TripoSG
 
 **Added**: 2026-12-05

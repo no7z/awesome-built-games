@@ -20,6 +20,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: Spawn 的游戏页面说明，这款游戏由 @chucky 与 Spawn 的 AI 游戏构建器 Savi 对话制作。
+
 **收录**: 2026-12-10
 
 [开玩](https://www.spawn.co/@chucky/offpulse)

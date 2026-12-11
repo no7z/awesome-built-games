@@ -12,6 +12,8 @@ Break blocks, collect power-ups and keep the ball in play as the game speeds up.
 
 **Run**: Open the game page and select its play option.
 
+**AI use**: The creator's X post says they asked Fable 5.2 to build the craziest game it could and got this block breaker.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

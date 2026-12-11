@@ -14,6 +14,8 @@ Cross-reference messages, social posts and calendar entries to answer an investi
 
 **Run**: Open the Steam page and select Install Demo. A Steam account is required.
 
+**AI use**: The Steam AI disclosure says some music was made with Suno AI, and generative image tools helped create some in-game visuals and marketing images.
+
 **Added**: 2026-12-06
 
 [Steam](https://store.steampowered.com/app/5174520/)

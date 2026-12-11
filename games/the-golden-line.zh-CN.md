@@ -12,6 +12,8 @@
 
 **启动方式**: 用支持 WebGPU 的桌面版 Chrome 或 Edge 打开，等待风景和着色器加载。
 
+**AI 使用**: 作者在 X 帖子里说用 Claude Code 和 Claude Sonnet Next 制作，README 也写明了该模型。
+
 **开发模型**: Claude Sonnet Next
 
 **收录**: 2026-12-02

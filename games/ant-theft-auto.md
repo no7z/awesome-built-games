@@ -22,6 +22,8 @@ Take timed quests from the Queen, such as crumb runs, aphid squashing, wasp swat
 
 **Players**: Single-player
 
+**AI use**: The game page credits the idea to Ant Pulley and the design, code, art, music and sound effects to Claude (Claude Code).
+
 **Development models**: Claude
 
 **Added**: 2026-12-10

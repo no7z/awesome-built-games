@@ -12,6 +12,8 @@
 
 **启动方式**: 打开免费公开试玩。原仓库说明无需账号。
 
+**AI 使用**: README 写明代码有 AI 辅助，未说明具体模型。
+
 **收录**: 2026-12-03
 
 [开玩](https://jackjordan.github.io/dawnline-nightframe/) · [源码](https://github.com/jackjordan/dawnline-nightframe)

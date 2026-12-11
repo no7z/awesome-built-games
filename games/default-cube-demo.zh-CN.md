@@ -24,6 +24,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: Steam 的 AI 披露说明，AI 工具仅用于部分音乐和文本翻译，游戏运行时不会生成内容。
+
 **收录**: 2026-12-09
 
 [Steam](https://store.steampowered.com/app/5641140/)

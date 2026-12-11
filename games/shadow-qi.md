@@ -22,6 +22,8 @@ Pick from nine fighters such as a shadow ninja, a staff prodigy, a gunslinger wh
 
 **Players**: Single-player, online multiplayer
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Sonnet 5.5) as co-author, with links to Claude Code sessions; all of the latest 100 commits carry it. [Source](https://github.com/cn-eveer/shadow-qi/commits)
+
 **Development models**: Fable 5.2, Sonnet 5.5
 
 **Added**: 2026-12-11

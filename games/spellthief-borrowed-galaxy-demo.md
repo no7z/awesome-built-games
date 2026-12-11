@@ -14,6 +14,8 @@ Steal enemy powers and combine them into constellations to survive bullet-hell b
 
 **Run**: Open Steam and select Download Demo. Requires a Steam account.
 
+**AI use**: The Steam AI disclosure says generative AI helped create some visual assets, promotional art, a character voice and portions of the code, under the developer's direction.
+
 **Added**: 2026-12-08
 
 [Steam](https://store.steampowered.com/app/5580910/)

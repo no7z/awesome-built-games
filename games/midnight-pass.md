@@ -12,6 +12,8 @@ Hold your drift on a mountain pass at night and earn points over two laps.
 
 **Run**: Open the public browser game.
 
+**AI use**: The creator's X post says Claude Fable 5.2 built the game in one chat as a single HTML file with no assets, including drift physics, the mountain and synthesized engine sound.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

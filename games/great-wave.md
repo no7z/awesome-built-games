@@ -12,6 +12,8 @@ Surf through a world based on Hokusai’s Great Wave, past the wind and thunder 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says they turned Hokusai's Great Wave into a surfable game with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

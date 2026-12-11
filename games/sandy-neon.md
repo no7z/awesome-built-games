@@ -12,6 +12,8 @@ Cross a neon city as Kit, slowing time to line up attacks where one hit can end 
 
 **Run**: Open the free game in a desktop browser. Keyboard and mouse are required.
 
+**AI use**: The creator's repository commits credit Claude (Opus 5.5) as co-author and link Claude Code sessions. [Source](https://github.com/jstncg/sandy/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-05

@@ -12,6 +12,8 @@ Ride across five lands as the last Scribe, battle creatures and recover letters 
 
 **Run**: Open the creator’s game page in your browser.
 
+**AI use**: The README credits Claude Fable 5.2 and describes the world, story, characters and code as original; the creator's X post also credits Fable 5.2. [Source](https://github.com/Tetriss22/unwritten/blob/main/README.md)
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

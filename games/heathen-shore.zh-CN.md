@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io 发布页，点 Run game 免费试玩。
 
+**AI 使用**: itch.io 页面说明游戏使用了 Claude Code，未给出模型版本。
+
 **收录**: 2026-12-03
 
 [开玩](https://edbiden.itch.io/heathenshore)

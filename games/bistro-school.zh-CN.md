@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏，选择 Start the service 进入晚餐营业场景。
 
+**AI 使用**: 作者在 X 帖子里说用了 Fable 5.2，并列出 World Labs Atlas、Higgsfield 和 Gemini，分工未说明。
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-02

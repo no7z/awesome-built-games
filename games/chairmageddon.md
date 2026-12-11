@@ -12,6 +12,8 @@ Take a potato launcher into a town populated by chairs and send its furniture fl
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was made with Fable 5.2 on high, and the creator's project page also names Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

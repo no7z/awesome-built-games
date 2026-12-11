@@ -22,6 +22,8 @@ Each run lasts about four minutes as enemies with varied attack patterns close i
 
 **Players**: Single-player
 
+**AI use**: The itch.io AI disclosure says generative AI produced the program, images, music, sound effects and text, while the creator handled planning, design, balance and testing.
+
 **Added**: 2026-12-10
 
 [Play](https://cha-mika.itch.io/loot-girl-survivor)

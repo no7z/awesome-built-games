@@ -12,6 +12,8 @@ Cycle through settings inspired by Klee and Van Gogh. Collect fallen suns and st
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was built with Claude Fable 5.2, from the 3D cities to the music.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

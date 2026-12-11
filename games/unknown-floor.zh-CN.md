@@ -12,6 +12,8 @@
 
 **启动方式**: 打开电脑网页版。启动页标明使用键盘和鼠标。
 
+**AI 使用**: README 写明这是一个用 Codex 完成的一小时做游戏项目。
+
 **收录**: 2026-12-03
 
 [开玩](https://77nnks.github.io/unknown-floor/) · [源码](https://github.com/77nnks/unknown-floor)

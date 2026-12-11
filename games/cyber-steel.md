@@ -20,6 +20,8 @@ Run through endless pixel-art cyberpunk worlds as a Scientist, a Soldier or a Te
 
 **Players**: Single-player
 
+**AI use**: The creator's X post says the game was built with Nano Banana 3, Lyria 3.5 and Gemini 4 Neon.
+
 **Development models**: Gemini 4 Neon
 
 **Added**: 2026-12-10

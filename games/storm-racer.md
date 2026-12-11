@@ -20,6 +20,8 @@ Pick a character and an arena, then move around the farm looking for eggs. Try t
 
 **Engine and tech**: Godot
 
+**AI use**: The author's itch.io page credits AI assistance for some of the UI and code; no model is named.
+
 **Added**: 2026-12-09
 
 [Play](https://attiladev.itch.io/storm-racer)

@@ -14,6 +14,8 @@ Choose a hero, develop a skill build and fight giant bosses in a fast action rog
 
 **Run**: Open the Steam page and select Install Demo. A Steam account is required.
 
+**AI use**: The Steam AI disclosure says the game uses AI-generated art and music created during development.
+
 **Added**: 2026-12-06
 
 [Steam](https://store.steampowered.com/app/5632100/)

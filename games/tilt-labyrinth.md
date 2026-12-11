@@ -12,6 +12,8 @@ Tilt a wooden board to roll a steel ball around holes and into the brass ring ac
 
 **Run**: Open the game and choose one of three boards. The game page lists mouse, keyboard and touch input.
 
+**AI use**: The creator's X post says Fable 5.2 made the wooden marble maze itself, about 2000 lines of three.js, and optimized its frame time.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

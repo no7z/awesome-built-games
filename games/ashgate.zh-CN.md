@@ -22,6 +22,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: 作者仓库的提交署名里有 Claude Fable 5.2 作为合作者，最近 6 次提交全部带有该署名。[出处](https://github.com/kevintngo/ashgate/commits)
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-10

@@ -14,6 +14,8 @@
 
 **启动方式**: 在 Windows 上通过 Steam 购买和安装。需 Steam 账号。
 
+**AI 使用**: Steam 的 AI 披露说明，游戏由一人开发，几乎所有内容都借助生成式 AI，并与 AI 反复迭代了数百次。
+
 **收录**: 2026-12-07
 
 [Steam](https://store.steampowered.com/app/5427110/)

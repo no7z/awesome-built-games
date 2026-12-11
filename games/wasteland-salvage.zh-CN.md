@@ -12,6 +12,8 @@
 
 **启动方式**: 点击 Run game，免费试玩锈蚀工厂区域。同页另有 Windows 版。
 
+**AI 使用**: itch.io 页面说明，AI 协助了美术、音效和部分代码，设计、布局、平衡和整合由作者完成。
+
 **收录**: 2026-12-05
 
 [开玩](https://maxiaoyou.itch.io/wasteland-salvage)

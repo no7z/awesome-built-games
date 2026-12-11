@@ -24,6 +24,8 @@ Sit in a boat on a quiet lake at dawn, cast your line and work the hook and reel
 
 **Engine and tech**: WebGL
 
+**AI use**: The creator's X post says the fishing simulator was one-shotted with Opus 5.5, and a second session added a phone-as-rod feature.
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-11

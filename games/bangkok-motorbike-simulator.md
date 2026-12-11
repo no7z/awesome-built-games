@@ -20,6 +20,8 @@ The bike accelerates on its own between four columns of traffic. Tap to flick in
 
 **Players**: Single-player
 
+**AI use**: The creator's X post says they made the game with Claude Code.
+
 **Added**: 2026-12-10
 
 [Play](https://moto.itslit.dev/)

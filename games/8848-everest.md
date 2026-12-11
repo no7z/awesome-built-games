@@ -12,6 +12,8 @@ Attempt to survive an Everest expedition in a browser game set on the mountain.
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Perplexity in multi-agent mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built this Everest survival game.
+
 **Development models**: Fable 5.2, Gemini Neon
 
 **Added**: 2026-12-02

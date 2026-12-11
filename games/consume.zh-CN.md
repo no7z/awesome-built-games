@@ -12,6 +12,8 @@
 
 **启动方式**: 点 Run game 进入免费抢先体验网页版。作者也提供 Windows 下载。
 
+**AI 使用**: itch.io 的 AI 披露标注游戏的代码和素材使用了 AI，未说明具体模型。
+
 **收录**: 2026-12-03
 
 [开玩](https://consumetheworld.itch.io/consume)

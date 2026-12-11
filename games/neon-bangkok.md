@@ -12,6 +12,8 @@ Defend a rainy Bangkok crossroads, collect coins and upgrade three weapons betwe
 
 **Run**: Open the game page and select Run game.
 
+**AI use**: The itch.io page says an AI coding assistant helped write the game and an image generator made the cover; no model is named.
+
 **Added**: 2026-12-05
 
 [Play](https://leosong.itch.io/neon-bangkok)

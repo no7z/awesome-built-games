@@ -12,6 +12,8 @@ Breach a cargo terminal, disable three security uplinks and escape by boat. A sh
 
 **Run**: Open the Claude artifact and select Deploy. The linked version includes the creator’s later refinements; the initial one-shot version is linked separately.
 
+**AI use**: The creator reports using Fable 5.2 to build the game, including code that generates geometry, textures and sound. The current version includes subsequent human-directed refinements.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-11

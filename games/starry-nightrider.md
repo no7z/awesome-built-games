@@ -12,6 +12,8 @@ Ride a bicycle through an interpretation of Van Gogh’s The Starry Night, colle
 
 **Run**: Open the game to ride in the browser. The start screen also offers a VR mode.
 
+**AI use**: The creator's X post says they turned Van Gogh riding through Starry Night into a game with Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

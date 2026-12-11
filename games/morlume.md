@@ -12,6 +12,8 @@ Send a pair of explorers into a well beneath a dying city, ration lantern oil an
 
 **Run**: Select Run game for the browser demo.
 
+**AI use**: The itch.io page credits Claude for help with code, art, writing, music and sound, with design, direction and revision by the author.
+
 **Development models**: Claude
 
 **Added**: 2026-12-07

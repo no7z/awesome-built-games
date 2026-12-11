@@ -12,6 +12,8 @@ Run a fantasy transport authority. Lay out routes and move passengers and cargo 
 
 **Run**: Open the browser game with WebGL 2 support.
 
+**AI use**: The creator's X post says they gave Claude Fable 5.2 a vague paragraph and left agents to argue over art, lore and jokes.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

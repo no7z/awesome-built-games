@@ -24,6 +24,8 @@
 
 **引擎与技术**: HTML5 Canvas
 
+**AI 使用**: README 说明游戏由 Claude Code 分阶段设计构建，提交署名有 Claude Sonnet 5.5。[出处](https://github.com/Sandeep-AIPM/vitra#readme)
+
 **开发模型**: Sonnet 5.5
 
 **收录**: 2026-12-10

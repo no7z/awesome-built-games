@@ -22,6 +22,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: itch.io 的 AI 披露标注这款游戏使用了 AI 辅助，但未列明具体部分。
+
 **收录**: 2026-12-10
 
 [开玩](https://captain-princess.itch.io/toro-plaza-de-toros)

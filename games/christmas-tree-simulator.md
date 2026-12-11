@@ -12,6 +12,8 @@ Pick a room, tree, ornaments and lights, then switch on the tree to reveal your 
 
 **Run**: Open the author’s browser build.
 
+**AI use**: The creator's repository commits credit Claude (Opus 5.5) as co-author and link Claude Code sessions, in all of the latest 26 commits. [Source](https://github.com/oknatalia/christmas-tree-simulator/commits)
+
 **Development models**: Opus 5.5
 
 **Added**: 2026-12-03

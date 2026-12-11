@@ -12,6 +12,8 @@ Cut through geometric opponents across three zones, with anime-inspired impacts 
 
 **Run**: Open the browser build. For a local build, see the source README for the supported Node versions and build commands.
 
+**AI use**: The PixiJS X post says this open source game was written entirely by Fable and Opus.
+
 **Development models**: Fable, Opus
 
 **Added**: 2026-12-02

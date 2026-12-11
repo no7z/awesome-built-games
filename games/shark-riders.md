@@ -12,6 +12,8 @@ Ride a great white shark, dive to hide and use harpoons and bites in underwater 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says the game was developed with Fable 5.2, which made it easy to create, test and alter the game within days.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

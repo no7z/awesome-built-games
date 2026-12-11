@@ -12,6 +12,8 @@ Drift through neon Tokyo, snowy mountain roads and the Adriatic coast in a brows
 
 **Run**: Open the free game with JavaScript enabled. Available resolution depends on the graphics hardware.
 
+**AI use**: The creator's X post says Fable 5.2 wrote the game in code, with Blender for the city and Higgsfield for art and 3D models.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

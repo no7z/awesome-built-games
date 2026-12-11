@@ -12,6 +12,8 @@
 
 **启动方式**: 在 Wavedash 打开 Rooftop Rally。云存档和成就可用 Wavedash 免费账号。
 
+**AI 使用**: 作者在 X 帖子里说用 Fable 5.2、Claude Code 和 Unreal Engine 5.9 Preview 做了这款游戏。
+
 **开发模型**: Fable 5.2
 
 **收录**: 2026-12-02

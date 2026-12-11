@@ -12,6 +12,8 @@
 
 **启动方式**: 在浏览器打开作者游戏页。
 
+**AI 使用**: 作者仓库的提交署名里有 Claude（Fable 5.2、Opus 5.5、Sonnet 5.5）作为合作者。[出处](https://github.com/VictorZakharov/last-stand/commits)
+
 **开发模型**: Fable 5.2、Opus 5.5、Sonnet 5.5
 
 **收录**: 2026-12-05

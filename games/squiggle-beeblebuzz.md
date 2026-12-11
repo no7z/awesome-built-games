@@ -12,6 +12,8 @@ Draw one continuous trail to fill every square, then use the level editor to des
 
 **Run**: Open itch.io and select Run game.
 
+**AI use**: The itch.io page says Claude helped make the puzzles, and the development disclosure names Claude Code.
+
 **Development models**: Claude
 
 **Added**: 2026-12-07

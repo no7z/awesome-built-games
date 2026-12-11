@@ -12,6 +12,8 @@ Place simple blocks and watch them turn into inhabited streets in a hand-drawn m
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable 5.2 was asked to make a sandbox city builder game inspired by Townscaper.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

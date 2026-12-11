@@ -20,6 +20,8 @@ Five hundred rakshasas march on your ridge. Hold to draw and release to fire you
 
 **Engine and tech**: WebGL
 
+**AI use**: The game page credits technical implementation and coding to Claude (Anthropic), with @anenth as creator and director.
+
 **Development models**: Claude
 
 **Added**: 2026-12-10

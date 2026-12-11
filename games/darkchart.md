@@ -16,6 +16,8 @@ Budget fuel as you chart unvisited stars, scan worlds and catalogue discoveries 
 
 **Safety**: This list has not downloaded, run or security-checked it. Get it only from the creator’s official links.
 
+**AI use**: The repository description says the game was built by an AI agent for a make.fun bounty; no model is named.
+
 **Added**: 2026-12-07
 
 [Run / build](https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200) · [Source](https://github.com/adriansyahsc07/best-space-exploration-game-20261204-1200)

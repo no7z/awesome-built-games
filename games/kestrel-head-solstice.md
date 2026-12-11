@@ -12,6 +12,8 @@ Drive a GT3 car around an island circuit and improve your lap time.
 
 **Run**: Open the game in a WebGPU-capable browser such as Chrome. The author also documents controller support.
 
+**AI use**: The creator's X post says Astra and Fable 5.2 built the racing game on their Rust and WebGPU engine, including a Blender-made Porsche and the island circuit.
+
 **Development models**: Fable 5.2, Astra
 
 **Added**: 2026-12-02

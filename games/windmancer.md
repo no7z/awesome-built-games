@@ -12,6 +12,8 @@ Ride thermals and mountain winds, time each glide and restore the sleeping winds
 
 **Run**: Open itch.io and select Run game for the free demo. The full game is sold separately.
 
+**AI use**: The itch.io page names FLUX.1 schnell and Qwen-Image for artwork and describes AI-assisted code and synthesized audio.
+
 **Development models**: FLUX.1 schnell, Qwen-Image
 
 **Added**: 2026-12-06

@@ -24,6 +24,8 @@ Trade broadsides with rival ships, board prizes and raid coastal forts as you ex
 
 **Players**: Single-player
 
+**AI use**: The Steam AI disclosure says generative AI was used only for pre-visualizing character portraits; game design, code, writing and card rules are by hand.
+
 **Added**: 2026-12-09
 
 [Steam](https://store.steampowered.com/app/5647020/)

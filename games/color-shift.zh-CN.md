@@ -12,6 +12,8 @@
 
 **启动方式**: 在 itch.io 页面选择 Run game。
 
+**AI 使用**: itch.io 页面披露仅在调试代码时使用了 AI 辅助，未说明工具或模型。
+
 **收录**: 2026-12-02
 
 [开玩](https://atomic-lemon-studio.itch.io/colorshift) · [源码](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio) · [1.0 发布日志](https://atomic-lemon-studio.itch.io/colorshift/devlog/1822301/10-release)

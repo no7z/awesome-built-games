@@ -12,6 +12,8 @@ Wander a paper town on the morning after the first snow and gather what you need
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Claude Fable 5.2 built the snow day game as one 98kb HTML file with no images, 3D models or sound files.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -20,6 +20,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: 作者在 X 帖子里说这款游戏是用 Nano Banana 3、Lyria 3.5 和 Gemini 4 Neon 构建的。
+
 **开发模型**: Gemini 4 Neon
 
 **收录**: 2026-12-10

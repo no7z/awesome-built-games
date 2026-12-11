@@ -12,6 +12,8 @@ Run missions in a city where a stock ticker changes the weather and the level of
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post says Fable made the game, in which everything from wanted level to weather is driven by ANT's stock price.
+
 **Development models**: Fable
 
 **Added**: 2026-12-02

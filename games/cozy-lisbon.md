@@ -12,6 +12,8 @@ Fly over Lisbon at your own pace, collecting landmark postcards and Portuguese c
 
 **Run**: Open the free game in a desktop or phone browser.
 
+**AI use**: The creator's X post says Fable 5.2 (xHigh) made the game from one prompt and then made a video about it; the project page also names Fable 5.2.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

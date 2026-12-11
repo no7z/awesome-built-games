@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏时保持 JavaScript 开启，手机可使用 Safari 或 Chrome。作者推荐横屏，原仓库说明无需登录。
 
+**AI 使用**: X 帖子里说 Grok Bot 出初版，ChatGPT 的 GPT6 Astra Ultra 修复，Claude Fable 5.2 收尾。
+
 **开发模型**: GPT6 Astra Ultra、Fable 5.2
 
 **收录**: 2026-12-02

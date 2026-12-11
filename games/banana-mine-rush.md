@@ -12,6 +12,8 @@ Steer a mine cart through a jungle course, switch rails and jump gaps while coll
 
 **Run**: Open the Remix game page. The author says browser play needs no account.
 
+**AI use**: The creator's X post credits Fable 5.2 with Venice AI on Remix for this 3D kart racer.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

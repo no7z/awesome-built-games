@@ -14,6 +14,8 @@ Pop escaping bubbles to discover wishes, then decide whether to grant them or up
 
 **Run**: Select Install Demo on Steam. A Steam account is required.
 
+**AI use**: The Steam AI disclosure says generative AI only helped translate and localize UI text and dialogue, with every string reviewed by the developer.
+
 **Added**: 2026-12-07
 
 [Steam](https://store.steampowered.com/app/5546250/)

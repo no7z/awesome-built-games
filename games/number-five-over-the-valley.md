@@ -12,6 +12,8 @@ Fly a cat’s red biplane past waterfalls, through gates and over a mountain vil
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post credits early-access MiniMax M4 for the original 3D prototype.
+
 **Development models**: MiniMax M4
 
 **Added**: 2026-12-06

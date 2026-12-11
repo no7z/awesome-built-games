@@ -12,6 +12,8 @@ Start with a hand crank, build power sources and connect a valley to an expandin
 
 **Run**: Open itch.io and select Run game for the free demo. The full game is sold separately.
 
+**AI use**: The itch.io page names FLUX.1 schnell and Qwen-Image for art and reports AI assistance on code and game text.
+
 **Development models**: FLUX.1 schnell, Qwen-Image
 
 **Added**: 2026-12-06

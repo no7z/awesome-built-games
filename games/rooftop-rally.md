@@ -12,6 +12,8 @@ Play singles pickleball on a rooftop court. Time your swings, mix drives and lob
 
 **Run**: Open Rooftop Rally on Wavedash. Wavedash offers a free account for cloud saves and achievements.
 
+**AI use**: The creator's X post says they combined Fable 5.2 with Unreal Engine 5.9 Preview and Claude Code to build the pickleball game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

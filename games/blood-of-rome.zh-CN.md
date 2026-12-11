@@ -26,6 +26,8 @@
 
 **玩家**: 单人、在线多人
 
+**AI 使用**: Steam 的 AI 披露说明，AI 被用于构思、优化像素画精灵图并生成其变体。
+
 **收录**: 2026-12-10
 
 [Steam](https://store.steampowered.com/app/2659460/)

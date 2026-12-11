@@ -12,6 +12,8 @@ Run a harvest at a small winery. Clean the vat, crush grapes, measure sugar and 
 
 **Run**: Open the game and sign in with an Every account, as documented by the creator.
 
+**AI use**: The creator's X post says they had Fable 5.2 build this winemaking educational game for them.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

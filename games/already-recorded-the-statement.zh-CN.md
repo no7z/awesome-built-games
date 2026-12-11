@@ -14,6 +14,8 @@
 
 **启动方式**: 打开 Steam 商店页，点击安装试玩版。需 Steam 账号。
 
+**AI 使用**: Steam 的 AI 披露说明，部分音乐用 Suno AI 制作，部分游戏内图像和宣传图用了生成式图像工具。
+
 **收录**: 2026-12-06
 
 [Steam](https://store.steampowered.com/app/5174520/)

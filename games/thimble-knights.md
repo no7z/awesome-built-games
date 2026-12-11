@@ -12,6 +12,8 @@ Build a deck of small animals in borrowed armor and use it to win real-time towe
 
 **Run**: Open the game page and select its play option.
 
+**AI use**: The creator's X post calls it their second Fable 5.2 game, built from a prompt to make a good game, and notes it used 30% of their Fable usage.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

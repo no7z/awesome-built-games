@@ -20,6 +20,8 @@
 
 **玩家**: 单人
 
+**AI 使用**: README 写明 Starwake 由 AI 编程智能体在 BotBandit 中编写。[出处](https://github.com/janole/starwake#readme)
+
 **收录**: 2026-12-11
 
 [开玩](https://janole.github.io/starwake/) · [源码](https://github.com/janole/starwake)

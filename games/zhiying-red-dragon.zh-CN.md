@@ -12,6 +12,8 @@
 
 **启动方式**: 用支持 WebGPU 的桌面浏览器打开，在启动画面中开始。
 
+**AI 使用**: 作者在 X 帖子里说 Fable 5.2 统筹、Opus 5.5 实现、GPT-Image 出概念图、Tripo H3.1 做 3D 模型。
+
 **开发模型**: Fable 5.2、Opus 5.5、GPT-Image、Tripo H3.1
 
 **收录**: 2026-12-03

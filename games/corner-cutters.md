@@ -14,6 +14,8 @@ Fight for racing lines in changing weather while tyre temperatures, wear and tra
 
 **Run**: Buy and install the Windows or macOS version through Steam. Requires a Steam account.
 
+**AI use**: The Steam AI disclosure says the solo developer used generative AI for music, translations, most scenery and dialogue and some art, and AI wrote code to the developer’s specifications.
+
 **Added**: 2026-12-08
 
 [Steam](https://store.steampowered.com/app/5406740/)

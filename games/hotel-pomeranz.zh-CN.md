@@ -12,6 +12,8 @@
 
 **启动方式**: 打开游戏，点击 BEGIN 开始序章。作者说明当前版本免费。
 
+**AI 使用**: 作者列出 Opus 5.5、“image 2.5”、Seedance 和 ElevenLabs，未逐项说明分工，也未明确“image 2.5”的厂商。
+
 **开发模型**: Claude Opus 5.5、image 2.5、Seedance
 
 **收录**: 2026-11-11

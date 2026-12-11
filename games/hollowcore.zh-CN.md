@@ -12,6 +12,8 @@
 
 **启动方式**: 在支持 WebGL 2 的桌面浏览器中打开游戏。
 
+**AI 使用**: 作者仓库的提交署名里有 Claude（Fable 5.2、Opus 5.5）作为合作者。[出处](https://github.com/kevintngo/hollowcore/commits)
+
 **开发模型**: Fable 5.2、Opus 5.5
 
 **收录**: 2026-12-07

@@ -12,6 +12,8 @@ Descend through nine floors beneath a flooded city and shut down its core while 
 
 **Run**: Open the browser game on a desktop with WebGL 2.
 
+**AI use**: The creator's repository commits credit Claude (Fable 5.2, Opus 5.5) as co-author. [Source](https://github.com/kevintngo/hollowcore/commits)
+
 **Development models**: Fable 5.2, Opus 5.5
 
 **Added**: 2026-12-07

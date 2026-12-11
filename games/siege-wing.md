@@ -12,6 +12,8 @@ Pilot one attack helicopter against a medieval fortress and its army before dayl
 
 **Run**: Open the browser version in desktop Chrome or Edge with WebGL 2. For local play, obtain the repository or release ZIP and use Python 3 to run tools/serve.py 8765, then visit http://localhost:8765/. The author notes an initial web load of about 100 MB.
 
+**AI use**: The README names Claude Code for design, code and procedural Blender asset pipelines, and ElevenLabs API for sound, voices and music. It separately credits Poly Haven’s photoscanned CC0 materials.
+
 **Added**: 2026-11-11
 
 [Play](https://wjw12.github.io/siege-wing/) · [Source](https://github.com/wjw12/siege-wing)

@@ -12,6 +12,8 @@ A short sword-fighting game set on a snowy mountain temple path, with a skirmish
 
 **Run**: Open the creator’s game page in a desktop browser and click to start after loading.
 
+**AI use**: The creator reports building the game with Fable 5.2, Tripo and 即梦 CLI, with several rounds of human-directed revision.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-11-12

@@ -18,6 +18,8 @@ Move and dodge while your weapon attacks on its own, keeping its hunger from run
 
 **Price**: Free
 
+**AI use**: The itch.io AI disclosure marks the game as AI assisted for code, graphics and text.
+
 **Added**: 2026-12-09
 
 [Play](https://goodjunghee.itch.io/cursed-arsenal)

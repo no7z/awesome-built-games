@@ -12,6 +12,8 @@ Race with one of six drivers through four circuits. Drift, hop off ramps and use
 
 **Run**: Open the free browser game and choose single-player or create an online room to invite friends.
 
+**AI use**: The creator's X post credits Claude Fable 5.2 for their free browser kart racer.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

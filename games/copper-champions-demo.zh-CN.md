@@ -14,6 +14,8 @@
 
 **启动方式**: 在 Windows 登录 Steam，点击安装试玩版。
 
+**AI 使用**: Steam 的 AI 披露说明，生成式 AI 仅用于修整部分美术和动画帧，并协助翻译。
+
 **收录**: 2026-12-05
 
 [Steam](https://store.steampowered.com/app/5458590/)

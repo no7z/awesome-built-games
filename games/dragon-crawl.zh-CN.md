@@ -24,6 +24,8 @@
 
 **费用**: 免费
 
+**AI 使用**: 作者的 itch.io 页面披露开发中的若干工作使用了 AI，未写明具体模型。
+
 **收录**: 2026-12-09
 
 [下载](https://gallmerci.itch.io/dragon-crawl)

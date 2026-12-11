@@ -24,6 +24,8 @@ Upgrade rooms around the cooling core while keeping residents fed and healthy. A
 
 **Engine and tech**: Godot
 
+**AI use**: The creator's itch.io page and release announcement say the game's code, art and writing were AI-assisted; no model is named.
+
 **Added**: 2026-12-09
 
 [Play](https://pyniiepushinp.itch.io/night-haul)

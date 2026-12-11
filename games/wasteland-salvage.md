@@ -12,6 +12,8 @@ Search irradiated ruins with a dog, recover supplies and escape from scavengers 
 
 **Run**: Select Run game for the free Rusted Works playtest. A Windows build is also listed.
 
+**AI use**: The itch.io page says AI helped with art, sound and some code, while the creator handled design, layouts, balance and assembly.
+
 **Added**: 2026-12-05
 
 [Play](https://maxiaoyou.itch.io/wasteland-salvage)

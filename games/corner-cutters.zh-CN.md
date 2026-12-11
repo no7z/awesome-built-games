@@ -14,6 +14,8 @@
 
 **启动方式**: 通过 Steam 购买并安装 Windows 或 macOS 版。需 Steam 账号。
 
+**AI 使用**: Steam 的 AI 披露说明，独立开发者用生成式 AI 做了音乐、翻译、大部分场景和对话及部分美术，AI 还按他的要求写了代码。
+
 **收录**: 2026-12-08
 
 [Steam](https://store.steampowered.com/app/5406740/)

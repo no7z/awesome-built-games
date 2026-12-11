@@ -24,6 +24,8 @@
 
 **引擎与技术**: Godot
 
+**AI 使用**: 作者的 itch.io 页面和发布公告说明，游戏的代码、美术和文字使用了 AI 辅助，未写明具体模型。
+
 **收录**: 2026-12-09
 
 [开玩](https://pyniiepushinp.itch.io/night-haul)

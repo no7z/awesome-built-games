@@ -12,6 +12,8 @@ Study an office corridor from the elevator in a deserted building. Decide whethe
 
 **Run**: Open the PC browser build. The start screen lists keyboard and mouse.
 
+**AI use**: The README says this one-hour game-making project was made using Codex.
+
 **Added**: 2026-12-03
 
 [Play](https://77nnks.github.io/unknown-floor/) · [Source](https://github.com/77nnks/unknown-floor)

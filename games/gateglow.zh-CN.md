@@ -12,6 +12,8 @@
 
 **启动方式**: 点击 Run game 可免费试玩前四个房间和无尽工坊。同页出售完整桌面版。
 
+**AI 使用**: itch.io 页面写明，美术用 FLUX.1 schnell 和 Qwen-Image，音乐用 ACE-Step，代码也有 AI 协助。
+
 **开发模型**: FLUX.1 schnell、Qwen-Image、ACE-Step
 
 **收录**: 2026-12-05

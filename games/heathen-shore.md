@@ -12,6 +12,8 @@ Start with a longship, build a Norse settlement and defend it when the island’
 
 **Run**: Open the itch.io page and choose Run game to play free.
 
+**AI use**: The itch.io page names Claude Code as the AI tool used for the game, with no model version given.
+
 **Added**: 2026-12-03
 
 [Play](https://edbiden.itch.io/heathenshore)

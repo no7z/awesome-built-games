@@ -12,6 +12,8 @@ Draft combat cards and descend through a dark dungeon while adapting to new enem
 
 **Run**: Choose Run game for the 20-floor Act I demo. The full three-act version is listed for Windows and Android.
 
+**AI use**: The itch.io AI disclosure says generative AI was used for some artwork, audio and development code; no model is named.
+
 **Added**: 2026-12-05
 
 [Play](https://vargburz.itch.io/the-abyss-has-teeth)

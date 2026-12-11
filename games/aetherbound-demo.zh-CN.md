@@ -12,6 +12,8 @@
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
+**AI 使用**: itch.io 的 AI 披露标注代码和声音有 AI 协助，页面还说明剧情影片的配音由 AI 生成。
+
 **收录**: 2026-12-08
 
 [开玩](https://aether-bound.itch.io/aetherbound-demo)

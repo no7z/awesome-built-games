@@ -24,6 +24,8 @@ Opening rooms makes noise, so choose which paths are worth taking before the dra
 
 **Price**: Free
 
+**AI use**: The creator's itch.io page discloses AI use for several development tasks; no model is named.
+
 **Added**: 2026-12-09
 
 [Download](https://gallmerci.itch.io/dragon-crawl)

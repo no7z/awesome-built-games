@@ -12,6 +12,8 @@ Reach into a voxel island with a giant hand and help its tiny inhabitants reach 
 
 **Run**: Open the game page in a browser.
 
+**AI use**: The creator's X post calls it their third Fable 5.2 game.
+
 **Development models**: Fable 5.2
 
 **Added**: 2026-12-02

@@ -24,6 +24,8 @@ Choose the red or the blue side and lead your team of tiny karatekas in a kumite
 
 **Engine and tech**: Three.js
 
+**AI use**: The creator's X post says they coded the game entirely in Antigravity on a phone browser, using mostly Neon, with chibi faces by Nano Banana 3.
+
 **Development models**: Neon, Nano Banana 3
 
 **Added**: 2026-12-10
