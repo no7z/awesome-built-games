@@ -14,7 +14,7 @@ Drift through a 15-event career with changing weather and six cars to unlock.
 
 **AI use**: The creator's Hacker News post credits Fable 5.2 with the custom racing engine.
 
-**Development models**: Claude Fable 5.2
+**Development models**: Fable 5.2
 
 **Added**: 2026-12-08
 

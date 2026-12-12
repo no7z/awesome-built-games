@@ -14,7 +14,7 @@ Wire up oscillators and filters to recreate a reference sound for each client.
 
 **AI use**: The creator's repository commit for the initial playable prototype lists Claude Opus 5.5 as co-author. [Source](https://github.com/swarkentin/synth-patch-hero/commit/a345e2b6bbb531a2acfa0aaf0d1c3af4a756a283)
 
-**Development models**: Claude Opus 5.5
+**Development models**: Opus 5.5
 
 **Added**: 2026-12-04
 

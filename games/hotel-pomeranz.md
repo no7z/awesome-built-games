@@ -14,7 +14,7 @@ Explore a mountain hotel, examine objects and unravel the secrets of its guests 
 
 **AI use**: The creator lists Opus 5.5, “image 2.5”, Seedance and ElevenLabs. The post does not specify every tool’s role or the vendor behind “image 2.5”.
 
-**Development models**: Claude Opus 5.5, image 2.5, Seedance
+**Development models**: Opus 5.5, image 2.5, Seedance
 
 **Added**: 2026-11-11
 

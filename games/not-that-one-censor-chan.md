@@ -26,7 +26,7 @@ You work at the Postal Censorship Bureau, where letters slide past in two lanes 
 
 **AI use**: The creator's itch.io page says the game was made with Claude Code (Opus 5.5).
 
-**Development models**: Claude Opus 5.5
+**Development models**: Opus 5.5
 
 **Added**: 2026-12-10
 

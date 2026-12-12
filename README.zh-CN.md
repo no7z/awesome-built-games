@@ -28,14 +28,14 @@
 <b><a href="https://rattleboom.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rattle Boom&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cushmachine/rattle-boom">@cushmachine</a></sup><br>
 <sup>零重力竞技射击</sup><br>
-<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/thumbs/black-rain-requiem.jpg" alt="BLACK RAIN: Requiem" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BLACK RAIN: Requiem&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/TokenGremlin/status/2131546330287784256">@TokenGremlin</a></sup><br>
 <sup>丧尸波次射击</sup><br>
-<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a></sup>
+<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -44,21 +44,21 @@
 <b><a href="https://www.spawn.co/@25th/back-door"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Back Door&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/25THPRMR/status/2131526072986460421">@25THPRMR</a></sup><br>
 <sup>丧尸竞技场射击</sup><br>
-<sup><a href="games/back-door.zh-CN.md">详情</a></sup>
+<sup><a href="games/back-door.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/thumbs/halo-of-a-thousand-moths.jpg" alt="Halo of a Thousand Moths" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo of a Thousand Moths&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lcmjmc/status/2131521655407051008">@lcmjmc</a></sup><br>
 <sup>双摇杆波次射击</sup><br>
-<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a></sup>
+<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
 <sup>旅馆经营</sup><br>
-<sup><a href="games/cloudbell.zh-CN.md">详情</a></sup>
+<sup><a href="games/cloudbell.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -67,21 +67,21 @@
 <b><a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skywick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lcmjmc/status/2131522563998146913">@lcmjmc</a></sup><br>
 <sup>灯笼飞行</sup><br>
-<sup><a href="games/skywick.zh-CN.md">详情</a></sup>
+<sup><a href="games/skywick.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/thumbs/sunwind.jpg" alt="Sunwind" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
 <sup>开放世界骑行</sup><br>
-<sup><a href="games/sunwind.zh-CN.md">详情</a></sup>
+<sup><a href="games/sunwind.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>决策科学像素游戏</sup><br>
-<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -90,21 +90,21 @@
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/agrande/status/2131077790426611978">@agrande</a></sup><br>
 <sup>氛围横版游戏</sup><br>
-<sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
+<sup><a href="games/lumbre.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/theo/status/2131472985521607127">@theo</a></sup><br>
 <sup>潜艇探索</sup><br>
-<sup><a href="games/slopwater.zh-CN.md">详情</a></sup>
+<sup><a href="games/slopwater.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/bellmore/"><img src="assets/thumbs/bellmore.jpg" alt="Bellmore" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/theo/status/2131600272317468776">@theo</a></sup><br>
 <sup>开放世界寻铃</sup><br>
-<sup><a href="games/bellmore.zh-CN.md">详情</a></sup>
+<sup><a href="games/bellmore.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -113,21 +113,21 @@
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BLCNYY/status/2131511491702518091">@BLCNYY</a></sup><br>
 <sup>开放世界猫咪冒险</sup><br>
-<sup><a href="games/whisker-bay.zh-CN.md">详情</a></sup>
+<sup><a href="games/whisker-bay.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
 <sup>休闲村庄探索</sup><br>
-<sup><a href="games/koharu-village.zh-CN.md">详情</a></sup>
+<sup><a href="games/koharu-village.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ducksphere.com/game/duck-simulator"><img src="assets/thumbs/duck-simulator.jpg" alt="Duck Simulator" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/validatedev/status/2131542126462751098">@validatedev</a></sup><br>
 <sup>鸭子探索</sup><br>
-<sup><a href="games/duck-simulator.zh-CN.md">详情</a></sup>
+<sup><a href="games/duck-simulator.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -136,21 +136,21 @@
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BlendiByl/status/2131625330167402954">@BlendiByl</a></sup><br>
 <sup>行走房屋探索</sup><br>
-<sup><a href="games/the-wandering-house.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-wandering-house.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PikoCosmicPanda/status/2131619270828454092">@PikoCosmicPanda</a></sup><br>
 <sup>3D 恐怖</sup><br>
-<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a></sup>
+<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://juanelo.com.mx/"><img src="assets/thumbs/orbita-53.jpg" alt="Órbita 53" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/JuaneloM53/status/2131653700514882016">@JuaneloM53</a></sup><br>
 <sup>太空飞行剧情</sup><br>
-<sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
+<sup><a href="games/orbita-53.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -159,14 +159,14 @@
 <b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
 <sup>后室恐怖</sup><br>
-<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="月蝕トーキョー" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;月蝕トーキョー&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/shim0114/eclipse-tokyo">@shim0114</a></sup><br>
 <sup>3D 剑戟动作</sup><br>
-<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
@@ -182,21 +182,21 @@
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/junchengyan/status/2130607786925117822">@junchengyan</a></sup><br>
 <sup>3D 物理破坏</sup><br>
-<sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
+<sup><a href="games/brick-siege.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/thumbs/aftershock.jpg" alt="Aftershock" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aftershock&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a></sup><br>
 <sup>破坏沙盒</sup><br>
-<sup><a href="games/aftershock.zh-CN.md">详情</a></sup>
+<sup><a href="games/aftershock.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131558789879136442">@_nilni</a></sup><br>
 <sup>太鼓节奏</sup><br>
-<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a></sup>
+<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -205,7 +205,7 @@
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Ancap08/tarpit">@Ancap08</a></sup><br>
 <sup>塔防</sup><br>
-<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/thumbs/summoner-black-knight-princess.jpg" alt="伝説の召喚士と黒騎士姫の物語" title="浏览器直接玩" width="100%"></a><br>
@@ -219,7 +219,7 @@
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/thami_tsa/status/2131589720597807214">@thami_tsa</a></sup><br>
 <sup>小巴出租车驾驶</sup><br>
-<sup><a href="games/jozi-rush.zh-CN.md">详情</a></sup>
+<sup><a href="games/jozi-rush.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -228,14 +228,14 @@
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
 <sup>像素动作角色扮演</sup><br>
-<sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
+<sup><a href="games/moonpaws.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/thumbs/emberfall-hollow.jpg" alt="Emberfall: The Hollow Below" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
 <sup>像素动作 RPG</sup><br>
-<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a></sup>
+<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -254,7 +254,7 @@
 <b><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Saltline&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/felixrieseberg/status/2119925633564463609">@felixrieseberg</a></sup><br>
 <sup>第一人称射击</sup><br>
-<sup><a href="games/saltline.zh-CN.md">详情</a></sup>
+<sup><a href="games/saltline.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://wjw12.github.io/siege-wing/"><img src="assets/thumbs/siege-wing.jpg" alt="Siege Wing" title="浏览器直接玩" width="100%"></a><br>
@@ -268,7 +268,7 @@
 <b><a href="https://wquguru.github.io/fable52-fps-repro/demos/04-fps/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SUBLEVEL 07&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/wquguru/fable52-fps-repro/blob/main/README.md">@wquguru</a></sup><br>
 <sup>第一人称波次射击</sup><br>
-<sup><a href="https://github.com/wquguru/fable52-fps-repro">源码</a> · <a href="games/sublevel-07.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/wquguru/fable52-fps-repro">源码</a> · <a href="games/sublevel-07.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -277,21 +277,21 @@
 <b><a href="https://www.spawn.co/@robot/frontline-warfare-deathmatch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frontline Warfare: Deathmatch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/alightinastorm/status/2120020469487440210">@robot</a></sup><br>
 <sup>第一人称死亡竞赛</sup><br>
-<sup><a href="games/frontline-warfare-deathmatch.zh-CN.md">详情</a></sup>
+<sup><a href="games/frontline-warfare-deathmatch.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://vippi.vercel.app/"><img src="assets/thumbs/vippi.jpg" alt="Vippi" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://vippi.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vippi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Shrit1401/status/2120060593763926314">@Shrit1401</a></sup><br>
 <sup>第一人称生存射击</sup><br>
-<sup><a href="games/vippi.zh-CN.md">详情</a></sup>
+<sup><a href="games/vippi.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://luminabench.com/games/lumina-zombies/"><img src="assets/thumbs/lumina-zombies.jpg" alt="Lumina Zombies" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://luminabench.com/games/lumina-zombies/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumina Zombies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/LuminaBench/status/2120660076927099048">@LuminaBench</a></sup><br>
 <sup>第一人称波次生存</sup><br>
-<sup><a href="games/lumina-zombies.zh-CN.md">详情</a></sup>
+<sup><a href="games/lumina-zombies.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -300,21 +300,21 @@
 <b><a href="https://patch.gg/games/rehan/ringfall"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ringfall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/rehan_shei/status/2119994607291584962">@rehan_shei</a></sup><br>
 <sup>竞技场射击</sup><br>
-<sup><a href="games/ringfall.zh-CN.md">详情</a></sup>
+<sup><a href="games/ringfall.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://save-the-world-fable.vercel.app/"><img src="assets/thumbs/save-the-world-fable.jpg" alt="Save the World" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://save-the-world-fable.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Save the World&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/global_techgirl/status/2120246750459961453">@global_techgirl</a></sup><br>
 <sup>限时第一人称任务</sup><br>
-<sup><a href="games/save-the-world-fable.zh-CN.md">详情</a></sup>
+<sup><a href="games/save-the-world-fable.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@abbidabbi/pogo-riot"><img src="assets/thumbs/pogo-riot.jpg" alt="Pogo Riot" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@abbidabbi/pogo-riot"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pogo Riot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Pumpnasterr/status/2121343507885682917">@Pumpnasterr</a></sup><br>
 <sup>弹跳竞技场射击</sup><br>
-<sup><a href="games/pogo-riot.zh-CN.md">详情</a></sup>
+<sup><a href="games/pogo-riot.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -323,21 +323,21 @@
 <b><a href="https://valle-morta.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valle Morta&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/LexnLin/status/2121934071429468543">@LexnLin</a></sup><br>
 <sup>第一人称僵尸生存</sup><br>
-<sup><a href="https://github.com/Leonxlnx/valle-morta">源码</a> · <a href="games/valle-morta.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Leonxlnx/valle-morta">源码</a> · <a href="games/valle-morta.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@abbidabbi/shark-riders"><img src="assets/thumbs/shark-riders.jpg" alt="Shark Riders" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@abbidabbi/shark-riders"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shark Riders&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Pumpnasterr/status/2124565052766216236">@Pumpnasterr</a></sup><br>
 <sup>水下第一人称战斗</sup><br>
-<sup><a href="games/shark-riders.zh-CN.md">详情</a></sup>
+<sup><a href="games/shark-riders.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/dead-summer/"><img src="assets/thumbs/dead-summer.jpg" alt="DEAD SUMMER" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tetriss22.github.io/dead-summer/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DEAD SUMMER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Tetriss112/status/2127141789907943831">@Tetriss112</a></sup><br>
 <sup>开放世界僵尸生存</sup><br>
-<sup><a href="https://github.com/Tetriss22/dead-summer">源码</a> · <a href="games/dead-summer.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Tetriss22/dead-summer">源码</a> · <a href="games/dead-summer.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -346,7 +346,7 @@
 <b><a href="https://aphelion.pplx.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aphelion Station&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/AravSrinivas/status/2127435993674641499">@AravSrinivas</a></sup><br>
 <sup>空间站竞技场射击</sup><br>
-<sup><a href="games/aphelion-station.zh-CN.md">详情</a></sup>
+<sup><a href="games/aphelion-station.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://leosong.itch.io/neon-bangkok"><img src="assets/thumbs/neon-bangkok.jpg" alt="霓虹曼谷" title="浏览器直接玩" width="100%"></a><br>
@@ -369,7 +369,7 @@
 <b><a href="https://kevintngo.github.io/hollowcore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HOLLOWCORE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/hollowcore/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>俯视角弹幕地牢射击</sup><br>
-<sup><a href="https://github.com/kevintngo/hollowcore">源码</a> · <a href="games/hollowcore.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/hollowcore">源码</a> · <a href="games/hollowcore.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://takingtimeback.itch.io/santas-last-delivery"><img src="assets/thumbs/santas-last-delivery.jpg" alt="圣诞老人的最后一趟送货" title="浏览器直接玩" width="100%"></a><br>
@@ -399,7 +399,7 @@
 <b><a href="https://yas4i.itch.io/rising-gale"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RISING GALE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/yas4_i/status/2130663486946783270">@yas4_i</a></sup><br>
 <sup>变形机甲射击</sup><br>
-<sup><a href="games/rising-gale.zh-CN.md">详情</a></sup>
+<sup><a href="games/rising-gale.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://nightshift.chirostudio.xyz"><img src="assets/thumbs/night-shift-st-vesper.jpg" alt="NIGHT SHIFT — St. Vesper General" title="浏览器直接玩" width="100%"></a><br>
@@ -415,14 +415,14 @@
 <b><a href="https://www.spawn.co/@tiger/tovarish"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TOVARISH&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/TAbrodi/status/2130773503196750044">@TAbrodi</a></sup><br>
 <sup>随身摄像头视角射击</sup><br>
-<sup><a href="games/tovarish.zh-CN.md">详情</a></sup>
+<sup><a href="games/tovarish.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/thumbs/sandbox-war.jpg" alt="Sandbox War" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ralf1108.github.io/SandboxWar/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandbox War&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Ralf1108/SandboxWar">@Ralf1108</a></sup><br>
 <sup>街机载具战斗沙盒</sup><br>
-<sup><a href="https://github.com/Ralf1108/SandboxWar">源码</a> · <a href="games/sandbox-war.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Ralf1108/SandboxWar">源码</a> · <a href="games/sandbox-war.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://janole.github.io/starwake/"><img src="assets/thumbs/starwake.jpg" alt="Starwake" title="浏览器直接玩" width="100%"></a><br>
@@ -445,14 +445,14 @@
 <b><a href="https://rattleboom.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rattle Boom&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cushmachine/rattle-boom">@cushmachine</a></sup><br>
 <sup>零重力竞技射击</sup><br>
-<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/thumbs/black-rain-requiem.jpg" alt="BLACK RAIN: Requiem" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BLACK RAIN: Requiem&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/TokenGremlin/status/2131546330287784256">@TokenGremlin</a></sup><br>
 <sup>丧尸波次射击</sup><br>
-<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a></sup>
+<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -461,14 +461,14 @@
 <b><a href="https://www.spawn.co/@25th/back-door"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Back Door&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/25THPRMR/status/2131526072986460421">@25THPRMR</a></sup><br>
 <sup>丧尸竞技场射击</sup><br>
-<sup><a href="games/back-door.zh-CN.md">详情</a></sup>
+<sup><a href="games/back-door.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/thumbs/halo-of-a-thousand-moths.jpg" alt="Halo of a Thousand Moths" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo of a Thousand Moths&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lcmjmc/status/2131521655407051008">@lcmjmc</a></sup><br>
 <sup>双摇杆波次射击</sup><br>
-<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a></sup>
+<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -494,14 +494,14 @@
 <b><a href="https://lauramionel.github.io/cayley-flight-simulator/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cayley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lionel_mora/status/2120554787812860294">@lionel_mora</a></sup><br>
 <sup>飞行模拟</sup><br>
-<sup><a href="https://github.com/lauramionel/cayley-flight-simulator">源码</a> · <a href="games/cayley-flight-simulator.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/lauramionel/cayley-flight-simulator">源码</a> · <a href="games/cayley-flight-simulator.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/golden-line/"><img src="assets/thumbs/the-golden-line.jpg" alt="The Golden Line" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://starknightt.github.io/golden-line/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Golden Line&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/prasenx/status/2127035541594296533">@prasenx</a></sup><br>
 <sup>交互式蒸汽列车体验</sup><br>
-<sup><a href="https://github.com/StarKnightt/golden-line">源码</a> · <a href="games/the-golden-line.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/StarKnightt/golden-line">源码</a> · <a href="games/the-golden-line.zh-CN.md">详情</a> · Sonnet Next</sup>
 </td>
 </tr>
 <tr>
@@ -510,21 +510,21 @@
 <b><a href="https://nervouna.github.io/glimmerbrook/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;微光溪谷（Glimmerbrook）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/nervouna/glimmerbrook">@nervouna</a></sup><br>
 <sup>像素风农场角色扮演</sup><br>
-<sup><a href="https://github.com/nervouna/glimmerbrook">源码</a> · <a href="games/glimmerbrook.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/nervouna/glimmerbrook">源码</a> · <a href="games/glimmerbrook.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://dread-and-district.netlify.app"><img src="assets/thumbs/dread-and-district.jpg" alt="Dread &amp; District" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://dread-and-district.netlify.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dread &amp; District&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/emollick/status/2120248525254742318">@emollick</a></sup><br>
 <sup>奇幻交通经营</sup><br>
-<sup><a href="games/dread-and-district.zh-CN.md">详情</a></sup>
+<sup><a href="games/dread-and-district.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://firstcrush.town/"><img src="assets/thumbs/first-crush-winemaking.jpg" alt="First Crush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://firstcrush.town/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;First Crush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kieranklaassen/status/2119871673294037280">@kieranklaassen</a></sup><br>
 <sup>酿酒模拟</sup><br>
-<sup><a href="games/first-crush-winemaking.zh-CN.md">详情</a></sup>
+<sup><a href="games/first-crush-winemaking.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -533,21 +533,21 @@
 <b><a href="https://giant-leap.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Giant Leap&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/handsher_NGU/status/2120287667141374212">@handsher_NGU</a></sup><br>
 <sup>月面起飞与着陆</sup><br>
-<sup><a href="games/giant-leap.zh-CN.md">详情</a></sup>
+<sup><a href="games/giant-leap.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cozylisbon.vercel.app"><img src="assets/thumbs/cozy-lisbon.jpg" alt="Cozy Lisbon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cozylisbon.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cozy Lisbon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/goncalo_canhoto/status/2119932946346094690">@goncalo_canhoto</a></sup><br>
 <sup>休闲飞行与收集</sup><br>
-<sup><a href="games/cozy-lisbon.zh-CN.md">详情</a></sup>
+<sup><a href="games/cozy-lisbon.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"><img src="assets/thumbs/thermal-hang-glider.jpg" alt="Thermal" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thermal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/loktar00/status/2121005021131083851">@loktar00</a></sup><br>
 <sup>悬挂滑翔挑战</sup><br>
-<sup><a href="https://github.com/loktar00/llm-test-pages/tree/main/fable52-hang-glider">源码</a> · <a href="games/thermal-hang-glider.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/loktar00/llm-test-pages/tree/main/fable52-hang-glider">源码</a> · <a href="games/thermal-hang-glider.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -556,21 +556,21 @@
 <b><a href="https://tetriss22.github.io/harbor-gp/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Harbor Lights Grand Prix&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Tetriss112/status/2120946576663134308">@Tetriss112</a></sup><br>
 <sup>赛车赛事管理</sup><br>
-<sup><a href="https://github.com/Tetriss22/harbor-gp">源码</a> · <a href="games/harbor-lights-grand-prix.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Tetriss22/harbor-gp">源码</a> · <a href="games/harbor-lights-grand-prix.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cozybakery.vercel.app"><img src="assets/thumbs/cozy-bakery.jpg" alt="Cozy Bakery" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cozybakery.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cozy Bakery&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/goncalo_canhoto/status/2120530199649432063">@goncalo_canhoto</a></sup><br>
 <sup>合作烹饪</sup><br>
-<sup><a href="games/cozy-bakery.zh-CN.md">详情</a></sup>
+<sup><a href="games/cozy-bakery.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/island-god-game?play=1&amp;mode=fullscreen"><img src="assets/thumbs/handful-island-god.jpg" alt="Handful: Island God" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/island-god-game?play=1&amp;mode=fullscreen"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Handful: Island God&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2120639452146250153">@_nilni</a></sup><br>
 <sup>上帝模拟</sup><br>
-<sup><a href="games/handful-island-god.zh-CN.md">详情</a></sup>
+<sup><a href="games/handful-island-god.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -579,21 +579,21 @@
 <b><a href="https://clockendbader.github.io/fable-builds/go-for-launch/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Go for Launch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/clockendbader/status/2121251400533631304">@clockendbader</a></sup><br>
 <sup>登月飞行模拟</sup><br>
-<sup><a href="https://github.com/clockendbader/fable-builds/tree/main/go-for-launch">源码</a> · <a href="games/go-for-launch.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/clockendbader/fable-builds/tree/main/go-for-launch">源码</a> · <a href="games/go-for-launch.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://rust4x4.com/"><img src="assets/thumbs/aussie-outback-4x4.jpg" alt="Aussie Outback 4x4" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://rust4x4.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aussie Outback 4x4&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/SamGCoder/status/2121513178303811931">@SamGCoder</a></sup><br>
 <sup>越野驾驶模拟</sup><br>
-<sup><a href="games/aussie-outback-4x4.zh-CN.md">详情</a></sup>
+<sup><a href="games/aussie-outback-4x4.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/solar"><img src="assets/thumbs/solar-orbital.jpg" alt="Solar" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://patch.gg/play/blendi/solar"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Solar&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BlendiByl/status/2122673770607591855">@BlendiByl</a></sup><br>
 <sup>轨道飞行</sup><br>
-<sup><a href="games/solar-orbital.zh-CN.md">详情</a></sup>
+<sup><a href="games/solar-orbital.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -602,21 +602,21 @@
 <b><a href="https://wavedash.com/games/ink-flight"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ink Flight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/prasenx/status/2123467881170243808">@prasenx</a></sup><br>
 <sup>纸飞机飞行</sup><br>
-<sup><a href="https://github.com/StarKnightt/ink-flight">源码</a> · <a href="games/ink-flight.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/StarKnightt/ink-flight">源码</a> · <a href="games/ink-flight.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://bistroschool.app/"><img src="assets/thumbs/bistro-school.jpg" alt="Bistro School" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://bistroschool.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bistro School&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/WilliamZhu3541/status/2123173309286158597">@WilliamZhu3541</a></sup><br>
 <sup>餐厅经营</sup><br>
-<sup><a href="games/bistro-school.zh-CN.md">详情</a></sup>
+<sup><a href="games/bistro-school.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://littlecity.io"><img src="assets/thumbs/little-city.jpg" alt="Little City" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://littlecity.io"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Little City&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/sprezzyyy/status/2125321545665192054">@sprezzyyy</a></sup><br>
 <sup>手绘城市沙盒</sup><br>
-<sup><a href="https://github.com/yaoderek/littlecity.io">源码</a> · <a href="games/little-city.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/yaoderek/littlecity.io">源码</a> · <a href="games/little-city.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -625,21 +625,21 @@
 <b><a href="https://demos.trev.in/games/paperwing"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paperwing&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/trevin/status/2126817332450427105">@trevin</a></sup><br>
 <sup>纸飞机街机飞行</sup><br>
-<sup><a href="games/paperwing.zh-CN.md">详情</a></sup>
+<sup><a href="games/paperwing.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/thumbs/christmas-tree-simulator.jpg" alt="圣诞树模拟器" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://oknatalia.github.io/christmas-tree-simulator/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞树模拟器&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/oknatalia/christmas-tree-simulator">@oknatalia</a></sup><br>
 <sup>像素装饰沙盒</sup><br>
-<sup><a href="https://github.com/oknatalia/christmas-tree-simulator">源码</a> · <a href="games/christmas-tree-simulator.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/oknatalia/christmas-tree-simulator">源码</a> · <a href="games/christmas-tree-simulator.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/thumbs/free-at-sea.jpg" alt="Free at Sea" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://socialacolyte.github.io/free-at-sea/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Free at Sea&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/SocialAcolyte/free-at-sea-game">@SocialAcolyte</a></sup><br>
 <sup>海上浮城建造</sup><br>
-<sup><a href="https://github.com/SocialAcolyte/free-at-sea-game">源码</a> · <a href="games/free-at-sea.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/SocialAcolyte/free-at-sea-game">源码</a> · <a href="games/free-at-sea.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <b><a href="https://cat-over-the-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Number Five Over the Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Nyxera0x/status/2128490792872292373">@Nyxera0x</a></sup><br>
 <sup>街机飞行</sup><br>
-<sup><a href="games/number-five-over-the-valley.zh-CN.md">详情</a></sup>
+<sup><a href="games/number-five-over-the-valley.zh-CN.md">详情</a> · MiniMax M4</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://maurongas.itch.io/florarium"><img src="assets/thumbs/florarium.jpg" alt="Florarium" title="浏览器直接玩" width="100%"></a><br>
@@ -685,7 +685,7 @@
 <b><a href="https://lonelysail.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;孤帆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Ares-X/LonelySail/blob/main/README.md">@Ares-X</a></sup><br>
 <sup>开放世界航海</sup><br>
-<sup><a href="https://github.com/Ares-X/LonelySail">源码</a> · <a href="games/lonelysail.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Ares-X/LonelySail">源码</a> · <a href="games/lonelysail.zh-CN.md">详情</a> · Fable 5.2 +2</sup>
 </td>
 </tr>
 <tr>
@@ -694,21 +694,21 @@
 <b><a href="https://kevintngo.github.io/pocketling/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pocketling&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2130233460816248933">@kevin_t_ngo</a></sup><br>
 <sup>电子宠物玩具</sup><br>
-<sup><a href="https://github.com/kevintngo/pocketling">源码</a> · <a href="games/pocketling.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/pocketling">源码</a> · <a href="games/pocketling.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/pocketling2/"><img src="assets/thumbs/pocketling-2.jpg" alt="Pocketling 2" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/pocketling2/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pocketling 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2130424840687636499">@kevin_t_ngo</a></sup><br>
 <sup>电子宠物玩具</sup><br>
-<sup><a href="https://github.com/kevintngo/pocketling2">源码</a> · <a href="games/pocketling-2.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/pocketling2">源码</a> · <a href="games/pocketling-2.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/thumbs/lantern-and-loam.jpg" alt="Lantern &amp; Loam" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://djjjnabba.github.io/lantern-and-loam/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lantern &amp; Loam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/DJJJNabba/lantern-and-loam">@DJJJNabba</a></sup><br>
 <sup>田园生活模拟</sup><br>
-<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">源码</a> · <a href="games/lantern-and-loam.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/DJJJNabba/lantern-and-loam">源码</a> · <a href="games/lantern-and-loam.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -717,21 +717,21 @@
 <b><a href="https://gonefishing.fun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Misty Lake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/CraigsonTech/status/2131097556113400284">@CraigsonTech</a></sup><br>
 <sup>钓鱼模拟</sup><br>
-<sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
+<sup><a href="games/misty-lake.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
 <sup>旅馆经营</sup><br>
-<sup><a href="games/cloudbell.zh-CN.md">详情</a></sup>
+<sup><a href="games/cloudbell.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/thumbs/skywick.jpg" alt="Skywick" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skywick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lcmjmc/status/2131522563998146913">@lcmjmc</a></sup><br>
 <sup>灯笼飞行</sup><br>
-<sup><a href="games/skywick.zh-CN.md">详情</a></sup>
+<sup><a href="games/skywick.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
 <sup>开放世界骑行</sup><br>
-<sup><a href="games/sunwind.zh-CN.md">详情</a></sup>
+<sup><a href="games/sunwind.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -760,7 +760,7 @@
 <b><a href="https://hotel-pomeranz.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hotel Pomeranz&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/SvenandAI/status/2120445180671058084">@SvenandAI</a></sup><br>
 <sup>点选解谜</sup><br>
-<sup><a href="games/hotel-pomeranz.zh-CN.md">详情</a></sup>
+<sup><a href="games/hotel-pomeranz.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cavluo.itch.io/trolleyphoria"><img src="assets/thumbs/trolleyphoria.jpg" alt="Trolleyphoria" title="需下载" width="100%"></a><br>
@@ -774,7 +774,7 @@
 <b><a href="https://starknightt.github.io/firefly-jar"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Firefly Jar（萤火虫罐）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/StarKnightt/firefly-jar/blob/main/README.md">@StarKnightt</a></sup><br>
 <sup>第一人称收集游戏</sup><br>
-<sup><a href="https://github.com/StarKnightt/firefly-jar">源码</a> · <a href="games/firefly-jar.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/StarKnightt/firefly-jar">源码</a> · <a href="games/firefly-jar.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -790,14 +790,14 @@
 <b><a href="https://i-would-have-gotten-away-with-it.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Would Have Gotten Away With It&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/emollick/status/2119876449494540554">@emollick</a></sup><br>
 <sup>喜剧潜行</sup><br>
-<sup><a href="games/i-would-have-gotten-away-with-it.zh-CN.md">详情</a></sup>
+<sup><a href="games/i-would-have-gotten-away-with-it.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><img src="assets/thumbs/tilt-labyrinth.jpg" alt="Tilt Labyrinth" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://blog.silencestar.com/posts/tilt-labyrinth/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tilt Labyrinth&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/mylifcc/status/2120054646282870910">@mylifcc</a></sup><br>
 <sup>滚珠迷宫</sup><br>
-<sup><a href="games/tilt-labyrinth.zh-CN.md">详情</a></sup>
+<sup><a href="games/tilt-labyrinth.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -806,21 +806,21 @@
 <b><a href="https://silicon-seduction.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Silicon Seduction&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/ZryMiller/status/2119918766691954691">@ZryMiller</a></sup><br>
 <sup>街机潜行</sup><br>
-<sup><a href="games/silicon-seduction.zh-CN.md">详情</a></sup>
+<sup><a href="games/silicon-seduction.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://rivergame-kappa.vercel.app"><img src="assets/thumbs/the-waking-river.jpg" alt="The Waking River" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://rivergame-kappa.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Waking River&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/flxrnc/status/2120494277528580110">@flxrnc</a></sup><br>
 <sup>划船探索</sup><br>
-<sup><a href="games/the-waking-river.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-waking-river.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://starrynightrider.com"><img src="assets/thumbs/starry-nightrider.jpg" alt="Starry Nightrider" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://starrynightrider.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starry Nightrider&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/ebbyamir/status/2120284261089673376">@ebbyamir</a></sup><br>
 <sup>骑行收集</sup><br>
-<sup><a href="games/starry-nightrider.zh-CN.md">详情</a></sup>
+<sup><a href="games/starry-nightrider.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -829,21 +829,21 @@
 <b><a href="https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SKYWAKE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/aniketjart/status/2120378493729222700">@aniketjart</a></sup><br>
 <sup>飞行探索与任务</sup><br>
-<sup><a href="games/skywake.zh-CN.md">详情</a></sup>
+<sup><a href="games/skywake.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://sael.net/demo/farewell-light/"><img src="assets/thumbs/farewell-light.jpg" alt="Farewell Light" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://sael.net/demo/farewell-light/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Farewell Light&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/RyanSael/status/2120695866684231998">@RyanSael</a></sup><br>
 <sup>海岸叙事冒险</sup><br>
-<sup><a href="games/farewell-light.zh-CN.md">详情</a></sup>
+<sup><a href="games/farewell-light.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/hoppy-meadow"><img src="assets/thumbs/hoppy-meadow.jpg" alt="Hoppy Meadow" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://remix.gg/g/hoppy-meadow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hoppy Meadow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/0xChuckstock/status/2120620907865473448">@0xChuckstock</a></sup><br>
 <sup>平台跳跃</sup><br>
-<sup><a href="games/hoppy-meadow.zh-CN.md">详情</a></sup>
+<sup><a href="games/hoppy-meadow.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -852,21 +852,21 @@
 <b><a href="https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&amp;mode=fullscreen"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Great Wave&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2120797996610994355">@_nilni</a></sup><br>
 <sup>冲浪冒险</sup><br>
-<sup><a href="games/great-wave.zh-CN.md">详情</a></sup>
+<sup><a href="games/great-wave.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://aashishgtbit.github.io/PaletteRider/"><img src="assets/thumbs/palette-rider.jpg" alt="PaletteRider" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://aashishgtbit.github.io/PaletteRider/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PaletteRider&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Aashish_Tiwari_/status/2120963463610880150">@Aashish_Tiwari_</a></sup><br>
 <sup>骑行探索与解谜</sup><br>
-<sup><a href="https://github.com/Aashishgtbit/PaletteRider">源码</a> · <a href="games/palette-rider.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Aashishgtbit/PaletteRider">源码</a> · <a href="games/palette-rider.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://mariana.pplx.app"><img src="assets/thumbs/hadal-trench.jpg" alt="HADAL" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://mariana.pplx.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HADAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/AravSrinivas/status/2122713692324384793">@AravSrinivas</a></sup><br>
 <sup>深海探索</sup><br>
-<sup><a href="games/hadal-trench.zh-CN.md">详情</a></sup>
+<sup><a href="games/hadal-trench.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -875,21 +875,21 @@
 <b><a href="https://www.napolehim.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Napoleon × Locke&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/lockeorca/status/2123044026152890803">@lockeorca</a></sup><br>
 <sup>飞马探索</sup><br>
-<sup><a href="games/napoleon-x-locke.zh-CN.md">详情</a></sup>
+<sup><a href="games/napoleon-x-locke.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://drift.harma.cc/en/"><img src="assets/thumbs/drift-veresk-9.jpg" alt="DRIFT: Veresk-9" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://drift.harma.cc/en/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DRIFT: Veresk-9&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Rencrypta/status/2123527249064321465">@Rencrypta</a></sup><br>
 <sup>第一人称太空解谜</sup><br>
-<sup><a href="games/drift-veresk-9.zh-CN.md">详情</a></sup>
+<sup><a href="games/drift-veresk-9.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="assets/thumbs/ebb-water-platformer.jpg" alt="EBB" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tesana.com/game/ebb"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EBB&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Rubzem/status/2124142554371502140">@jonesiller</a></sup><br>
 <sup>物理解谜平台跳跃</sup><br>
-<sup><a href="games/ebb-water-platformer.zh-CN.md">详情</a></sup>
+<sup><a href="games/ebb-water-platformer.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -898,21 +898,21 @@
 <b><a href="https://thaxnay.com/ramayana/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ramayana: The Sacred Fires&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Thaxnay/status/2124574054296219939">@Thaxnay</a></sup><br>
 <sup>第三人称神话动作冒险</sup><br>
-<sup><a href="games/ramayana-sacred-fires.zh-CN.md">详情</a></sup>
+<sup><a href="games/ramayana-sacred-fires.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/paper-snow/"><img src="assets/thumbs/paper-snow.jpg" alt="Paper Snow" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://starknightt.github.io/paper-snow/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paper Snow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/prasenx/status/2126314965833560130">@prasenx</a></sup><br>
 <sup>冬日探索与收集</sup><br>
-<sup><a href="https://github.com/StarKnightt/paper-snow">源码</a> · <a href="games/paper-snow.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/StarKnightt/paper-snow">源码</a> · <a href="games/paper-snow.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="assets/thumbs/getting-there.jpg" alt="Getting There" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tesana.com/game/getting-there"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Getting There&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Rubzem/status/2127489547328233732">@jonesiller</a></sup><br>
 <sup>绘本风旅程</sup><br>
-<sup><a href="games/getting-there.zh-CN.md">详情</a></sup>
+<sup><a href="games/getting-there.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -921,21 +921,21 @@
 <b><a href="https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stray Cat&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/aimikoda/status/2120120133712593118">@aimikoda</a></sup><br>
 <sup>猫咪救援冒险</sup><br>
-<sup><a href="games/stray-cat-rescue.zh-CN.md">详情</a></sup>
+<sup><a href="games/stray-cat-rescue.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><img src="assets/thumbs/brumebreak.jpg" alt="Brumebreak" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Brumebreak&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/realWeZZard/status/2120379500492185939">@realWeZZard</a></sup><br>
 <sup>开放世界卡丁车冒险</sup><br>
-<sup><a href="games/brumebreak.zh-CN.md">详情</a></sup>
+<sup><a href="games/brumebreak.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa"><img src="assets/thumbs/the-clockmakers-heart.jpg" alt="The Clockmaker’s Heart" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/6MjtQjf4ee1ZZjEpafaEpa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Clockmaker’s Heart&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Felix Rieseberg</a></sup><br>
 <sup>机械解谜</sup><br>
-<sup><a href="games/the-clockmakers-heart.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-clockmakers-heart.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -944,14 +944,14 @@
 <b><a href="https://claude.ai/artifact/JTgyEMn7sn1q2riWrMb7D4"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tidewright&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin">Felix Rieseberg</a></sup><br>
 <sup>航海探索</sup><br>
-<sup><a href="games/tidewright.zh-CN.md">详情</a></sup>
+<sup><a href="games/tidewright.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://laiturigames.itch.io/abyssal-signal"><img src="assets/thumbs/abyssal-signal.jpg" alt="Abyssal Signal" title="需下载" width="100%"></a><br>
 <b><a href="https://laiturigames.itch.io/abyssal-signal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Abyssal Signal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://laiturigames.itch.io/abyssal-signal/devlog/1780826/abyssal-signal-full-jam-devlog">@laiturigames</a></sup><br>
 <sup>水下第一人称解谜</sup><br>
-<sup><a href="games/abyssal-signal.zh-CN.md">详情</a></sup>
+<sup><a href="games/abyssal-signal.zh-CN.md">详情</a> · GPT-6.1 Sol +2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://wuyaya0518.itch.io/apartment-night-shift-rules"><img src="assets/thumbs/night-shift-rules.jpg" alt="Night Shift Rules（公寓夜班）" title="浏览器直接玩" width="100%"></a><br>
@@ -990,21 +990,21 @@
 <b><a href="https://shinygen.ai/godot_html/lighthouse_storm.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Light&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/davidpwalter/status/2127466185021411421">@davidpwalter</a></sup><br>
 <sup>夜航冒险</sup><br>
-<sup><a href="games/last-light-shinygen.zh-CN.md">详情</a></sup>
+<sup><a href="games/last-light-shinygen.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/thumbs/synth-patch-hero.jpg" alt="Synth Patch Hero" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://swarkentin.github.io/synth-patch-hero/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Synth Patch Hero&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/swarkentin/synth-patch-hero/blob/main/README.md">@swarkentin</a></sup><br>
 <sup>模块合成器解谜</sup><br>
-<sup><a href="https://github.com/swarkentin/synth-patch-hero">源码</a> · <a href="games/synth-patch-hero.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/swarkentin/synth-patch-hero">源码</a> · <a href="games/synth-patch-hero.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ikkarteam.itch.io/terraforminc"><img src="assets/thumbs/terraform-inc.jpg" alt="Terraform Inc." title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ikkarteam.itch.io/terraforminc"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Terraform Inc.&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://ikkarteam.itch.io/terraforminc">@ikkarteam</a></sup><br>
 <sup>星球改造解谜</sup><br>
-<sup><a href="games/terraform-inc.zh-CN.md">详情</a></sup>
+<sup><a href="games/terraform-inc.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 </tr>
 <tr>
@@ -1027,7 +1027,7 @@
 <b><a href="https://djm81.github.io/ancient-secrets/maestros-secret.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;大师的秘密&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/djm81/ancient-secrets/blob/main/README.md">@djm81</a></sup><br>
 <sup>历史背景点击解谜</sup><br>
-<sup><a href="https://github.com/djm81/ancient-secrets">源码</a> · <a href="games/ancient-secrets.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/djm81/ancient-secrets">源码</a> · <a href="games/ancient-secrets.zh-CN.md">详情</a> · Fable 5</sup>
 </td>
 </tr>
 <tr>
@@ -1050,7 +1050,7 @@
 <b><a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cozy Meadow：母鸡去哪儿了？&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claudeovernight.itch.io/cozy-meadow-where-did-the-hens-go">@claudeovernight</a></sup><br>
 <sup>治愈系村庄冒险</sup><br>
-<sup><a href="games/cozy-meadow-hens.zh-CN.md">详情</a></sup>
+<sup><a href="games/cozy-meadow-hens.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
 <tr>
@@ -1059,14 +1059,14 @@
 <b><a href="https://claudeovernight.itch.io/the-late-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Late Post&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://claudeovernight.itch.io/the-late-post">@claudeovernight</a></sup><br>
 <sup>送信叙事冒险</sup><br>
-<sup><a href="games/the-late-post.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-late-post.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://beeblebuzz.itch.io/squiggle"><img src="assets/thumbs/squiggle-beeblebuzz.jpg" alt="Squiggle" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://beeblebuzz.itch.io/squiggle"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Squiggle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://beeblebuzz.itch.io/squiggle">@beeblebuzz</a></sup><br>
 <sup>网格路径解谜</sup><br>
-<sup><a href="games/squiggle-beeblebuzz.zh-CN.md">详情</a></sup>
+<sup><a href="games/squiggle-beeblebuzz.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Jaka1603/best-point-and-click-game-20261206-2000"><img src="assets/thumbs/marlos-clockwork-tea-shop.jpg" alt="Marlo’s Clockwork Tea Shop" title="自行运行或构建" width="100%"></a><br>
@@ -1119,7 +1119,7 @@
 <b><a href="https://www.spawn.co/@j/orrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Orrow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://www.spawn.co/@j/orrow">@jsnnsa</a></sup><br>
 <sup>开放世界探索</sup><br>
-<sup><a href="games/orrow.zh-CN.md">详情</a></sup>
+<sup><a href="games/orrow.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1128,7 +1128,7 @@
 <b><a href="https://svprod.itch.io/thimblegrid"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thimblegrid&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://svprod.itch.io/thimblegrid">@svprod</a></sup><br>
 <sup>十字绣数织解谜</sup><br>
-<sup><a href="games/thimblegrid.zh-CN.md">详情</a></sup>
+<sup><a href="games/thimblegrid.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://prouderthings.itch.io/better-late"><img src="assets/thumbs/better-late.jpg" alt="Better Late" title="浏览器直接玩" width="100%"></a><br>
@@ -1158,7 +1158,7 @@
 <b><a href="https://sandeep-aipm.github.io/vitra/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vitra&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Sandeep-AIPM/vitra">@Sandeep-AIPM</a></sup><br>
 <sup>彩绘玻璃拼图</sup><br>
-<sup><a href="https://github.com/Sandeep-AIPM/vitra">源码</a> · <a href="games/vitra.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Sandeep-AIPM/vitra">源码</a> · <a href="games/vitra.zh-CN.md">详情</a> · Sonnet 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://jgreene510.github.io/Cozy-Island-Match/"><img src="assets/thumbs/cozy-island-match.jpg" alt="Cozy Island Match" title="浏览器直接玩" width="100%"></a><br>
@@ -1174,21 +1174,21 @@
 <b><a href="https://consult-ant.github.io/consult-ant/games/ant_theft_auto/index.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ant Theft Auto&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/consult_ant/status/2130777080589664496">@consult_ant</a></sup><br>
 <sup>俯视角蚁群任务</sup><br>
-<sup><a href="games/ant-theft-auto.zh-CN.md">详情</a></sup>
+<sup><a href="games/ant-theft-auto.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://coop.ahmedfahim.dev"><img src="assets/thumbs/under-one-pane.jpg" alt="Under One Pane" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://coop.ahmedfahim.dev"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Under One Pane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/ahmedfahim21/Under-One-Pane">@ahmedfahim21</a></sup><br>
 <sup>双人合作冒险</sup><br>
-<sup><a href="https://github.com/ahmedfahim21/Under-One-Pane">源码</a> · <a href="games/under-one-pane.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/ahmedfahim21/Under-One-Pane">源码</a> · <a href="games/under-one-pane.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/thumbs/ochrebound.jpg" alt="Ochrebound" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ochrebound.ibrahimsultan.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ochrebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Ibrahimsultan__/status/2131254505123745803">@Ibrahimsultan__</a></sup><br>
 <sup>手绘 2.5D 剧情平台跳跃</sup><br>
-<sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 </tr>
 <tr>
@@ -1197,21 +1197,21 @@
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>决策科学像素游戏</sup><br>
-<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/agrande/status/2131077790426611978">@agrande</a></sup><br>
 <sup>氛围横版游戏</sup><br>
-<sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
+<sup><a href="games/lumbre.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/theo/status/2131472985521607127">@theo</a></sup><br>
 <sup>潜艇探索</sup><br>
-<sup><a href="games/slopwater.zh-CN.md">详情</a></sup>
+<sup><a href="games/slopwater.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -1220,21 +1220,21 @@
 <b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/theo/status/2131600272317468776">@theo</a></sup><br>
 <sup>开放世界寻铃</sup><br>
-<sup><a href="games/bellmore.zh-CN.md">详情</a></sup>
+<sup><a href="games/bellmore.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BLCNYY/status/2131511491702518091">@BLCNYY</a></sup><br>
 <sup>开放世界猫咪冒险</sup><br>
-<sup><a href="games/whisker-bay.zh-CN.md">详情</a></sup>
+<sup><a href="games/whisker-bay.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
 <sup>休闲村庄探索</sup><br>
-<sup><a href="games/koharu-village.zh-CN.md">详情</a></sup>
+<sup><a href="games/koharu-village.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -1243,21 +1243,21 @@
 <b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/validatedev/status/2131542126462751098">@validatedev</a></sup><br>
 <sup>鸭子探索</sup><br>
-<sup><a href="games/duck-simulator.zh-CN.md">详情</a></sup>
+<sup><a href="games/duck-simulator.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BlendiByl/status/2131625330167402954">@BlendiByl</a></sup><br>
 <sup>行走房屋探索</sup><br>
-<sup><a href="games/the-wandering-house.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-wandering-house.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PikoCosmicPanda/status/2131619270828454092">@PikoCosmicPanda</a></sup><br>
 <sup>3D 恐怖</sup><br>
-<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a></sup>
+<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -1266,14 +1266,14 @@
 <b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/JuaneloM53/status/2131653700514882016">@JuaneloM53</a></sup><br>
 <sup>太空飞行剧情</sup><br>
-<sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
+<sup><a href="games/orbita-53.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
 <sup>后室恐怖</sup><br>
-<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1292,7 +1292,7 @@
 <b><a href="https://github.com/pvdz/corallum"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Corallum&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/pvdz/corallum/blob/main/README.md">@pvdz</a></sup><br>
 <sup>叙事增量游戏</sup><br>
-<sup><a href="https://github.com/pvdz/corallum">源码</a> · <a href="games/corallum.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/pvdz/corallum">源码</a> · <a href="games/corallum.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ograda.itch.io/mightfold"><img src="assets/thumbs/mightfold.jpg" alt="Mightfold" title="浏览器直接玩" width="100%"></a><br>
@@ -1306,7 +1306,7 @@
 <b><a href="https://rutinik.itch.io/aspectory"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aspectory: The Great Work&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://rutinik.itch.io/aspectory">@rutinik</a></sup><br>
 <sup>炼金自动化</sup><br>
-<sup><a href="games/aspectory.zh-CN.md">详情</a></sup>
+<sup><a href="games/aspectory.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
 <tr>
@@ -1338,7 +1338,7 @@
 <b><a href="https://rapidswap.itch.io/abyss-miner-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ABYSS MINER 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://rapidswap.itch.io/abyss-miner-demo">@rapidswap</a></sup><br>
 <sup>采矿自动化轻度肉鸽</sup><br>
-<sup><a href="games/abyss-miner-demo.zh-CN.md">详情</a></sup>
+<sup><a href="games/abyss-miner-demo.zh-CN.md">详情</a> · Gemini +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5641140/"><img src="assets/thumbs/default-cube-demo.jpg" alt="Default Cube 试玩版" title="Steam" width="100%"></a><br>
@@ -1364,14 +1364,14 @@
 <b><a href="https://op7418.github.io/guizang-game-skill/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雾锁山门&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/op7418/status/2120694045299327187">@op7418</a></sup><br>
 <sup>3D 剑术动作</sup><br>
-<sup><a href="https://github.com/op7418/guizang-game-skill">源码</a> · <a href="games/mist-locked-gate.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/op7418/guizang-game-skill">源码</a> · <a href="games/mist-locked-gate.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/amirmushichge/worm-rider"><img src="assets/thumbs/worm-rider.jpg" alt="Worm Rider" title="自行运行或构建" width="100%"></a><br>
 <b><a href="https://github.com/amirmushichge/worm-rider"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Worm Rider&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/amirmushichge/worm-rider/blob/main/README.md">@amirmushichge</a></sup><br>
 <sup>沙虫动作原型</sup><br>
-<sup><a href="games/worm-rider.zh-CN.md">详情</a></sup>
+<sup><a href="games/worm-rider.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kengoworks.itch.io/dawnlings"><img src="assets/thumbs/dawnlings.jpg" alt="Dawnlings" title="浏览器直接玩" width="100%"></a><br>
@@ -1394,14 +1394,14 @@
 <b><a href="https://xikhar.github.io/emberwick-demo/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/xikhar/status/2127443467651747840">@xikhar</a></sup><br>
 <sup>像素风类银河战士恶魔城</sup><br>
-<sup><a href="https://github.com/xikhar/emberwick-demo">源码</a> · <a href="games/emberwick-xikhar.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/xikhar/emberwick-demo">源码</a> · <a href="games/emberwick-xikhar.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://tetriss22.github.io/unwritten/"><img src="assets/thumbs/unwritten.jpg" alt="UNWRITTEN" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tetriss22.github.io/unwritten/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;UNWRITTEN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Tetriss112/status/2125302656616849796">@Tetriss112</a></sup><br>
 <sup>开放世界 ASCII 动作</sup><br>
-<sup><a href="https://github.com/Tetriss22/unwritten">源码</a> · <a href="games/unwritten.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Tetriss22/unwritten">源码</a> · <a href="games/unwritten.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1410,21 +1410,21 @@
 <b><a href="https://noclipepe.com/chase/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Red Clay Chase&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/noclipepe/red-clay-chase/blob/main/README.md">@noclipepe</a></sup><br>
 <sup>3D 驾驶与警车追逐</sup><br>
-<sup><a href="https://github.com/noclipepe/red-clay-chase">源码</a> · <a href="games/red-clay-chase.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/noclipepe/red-clay-chase">源码</a> · <a href="games/red-clay-chase.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/lanternfall/"><img src="assets/thumbs/lanternfall.jpg" alt="LANTERNFALL" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://loktar00.github.io/lanternfall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LANTERNFALL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/loktar00/status/2120192761542615271">@loktar00</a></sup><br>
 <sup>俯视角动作</sup><br>
-<sup><a href="https://github.com/loktar00/lanternfall">源码</a> · <a href="games/lanternfall.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/loktar00/lanternfall">源码</a> · <a href="games/lanternfall.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/thumbs/chairmageddon.jpg" alt="Chairmageddon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chairmageddon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2120568779537273263">@argofowl</a></sup><br>
 <sup>破坏沙盒</sup><br>
-<sup><a href="games/chairmageddon.zh-CN.md">详情</a></sup>
+<sup><a href="games/chairmageddon.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1433,21 +1433,21 @@
 <b><a href="https://maad-maxxing.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MAAD MAXXING&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Andrew_Blumson/status/2120599812512833557">@Andrew_Blumson</a></sup><br>
 <sup>沙漠载具动作</sup><br>
-<sup><a href="games/maad-maxxing.zh-CN.md">详情</a></sup>
+<sup><a href="games/maad-maxxing.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://shubhu121.github.io/hitdude/play/"><img src="assets/thumbs/hitofude.jpg" alt="HITOFUDE" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://shubhu121.github.io/hitdude/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HITOFUDE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/positronx_/status/2120374208043876422">@positronx_</a></sup><br>
 <sup>水墨动作</sup><br>
-<sup><a href="https://github.com/shubhu121/hitdude/tree/main/play">源码</a> · <a href="games/hitofude.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/shubhu121/hitdude/tree/main/play">源码</a> · <a href="games/hitofude.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"><img src="assets/thumbs/thunder-valley-dino-chase.jpg" alt="Thunder Valley" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thunder Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/loktar00/status/2120905457380507991">@loktar00</a></sup><br>
 <sup>恐龙追逐</sup><br>
-<sup><a href="https://github.com/loktar00/llm-test-pages/tree/main/fable52-dino-chase">源码</a> · <a href="games/thunder-valley-dino-chase.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/loktar00/llm-test-pages/tree/main/fable52-dino-chase">源码</a> · <a href="games/thunder-valley-dino-chase.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1456,21 +1456,21 @@
 <b><a href="https://the-vast-horizon.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Vast Horizon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/OdinLovis/status/2120198469755503091">@OdinLovis</a></sup><br>
 <sup>街机冲浪</sup><br>
-<sup><a href="games/the-vast-horizon.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-vast-horizon.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/brix-84"><img src="assets/thumbs/brix-84.jpg" alt="BRIX ’84" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://remix.gg/g/brix-84"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRIX ’84&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/0xChuckstock/status/2120896397839126579">@0xChuckstock</a></sup><br>
 <sup>街机打砖块</sup><br>
-<sup><a href="games/brix-84.zh-CN.md">详情</a></sup>
+<sup><a href="games/brix-84.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a"><img src="assets/thumbs/kumokiri.jpg" alt="KUMOKIRI" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KUMOKIRI&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/aniketjart/status/2121101334900617631">@aniketjart</a></sup><br>
 <sup>武士动作</sup><br>
-<sup><a href="games/kumokiri.zh-CN.md">详情</a></sup>
+<sup><a href="games/kumokiri.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1479,21 +1479,21 @@
 <b><a href="https://infall-game.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;INFALL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/AugustCastilIo/status/2121350653037756557">@AugustCastilIo</a></sup><br>
 <sup>黑洞吞噬成长</sup><br>
-<sup><a href="games/infall-black-hole.zh-CN.md">详情</a></sup>
+<sup><a href="games/infall-black-hole.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/thumbs/knock-it-off.jpg" alt="Knock It Off" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock It Off&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2121276206683410839">@argofowl</a></sup><br>
 <sup>猫咪捣乱</sup><br>
-<sup><a href="games/knock-it-off.zh-CN.md">详情</a></sup>
+<sup><a href="games/knock-it-off.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://patch.gg/play/blendi/small-magic"><img src="assets/thumbs/small-magic.jpg" alt="Small Magic" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://patch.gg/play/blendi/small-magic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Small Magic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BlendiByl/status/2121594536153718972">@BlendiByl</a></sup><br>
 <sup>可破坏法术沙盒</sup><br>
-<sup><a href="games/small-magic.zh-CN.md">详情</a></sup>
+<sup><a href="games/small-magic.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1502,21 +1502,21 @@
 <b><a href="https://mikenevermiss.github.io/midnight-grid/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Grid&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/mikenevermiss/status/2121900977959612500">@mikenevermiss</a></sup><br>
 <sup>开放城市街机驾驶</sup><br>
-<sup><a href="https://github.com/mikenevermiss/midnight-grid">源码</a> · <a href="games/midnight-grid.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/mikenevermiss/midnight-grid">源码</a> · <a href="games/midnight-grid.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://heat.pplx.app"><img src="assets/thumbs/vice-86.jpg" alt="VICE ’86" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://heat.pplx.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VICE ’86&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/AravSrinivas/status/2122338465648103676">@AravSrinivas</a></sup><br>
 <sup>开放世界驾驶</sup><br>
-<sup><a href="games/vice-86.zh-CN.md">详情</a></sup>
+<sup><a href="games/vice-86.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://market-order-city.netlify.app/"><img src="assets/thumbs/market-order.jpg" alt="Market Order" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://market-order-city.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Market Order&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/emollick/status/2123520499368263977">@emollick</a></sup><br>
 <sup>开放世界驾驶与任务</sup><br>
-<sup><a href="games/market-order.zh-CN.md">详情</a></sup>
+<sup><a href="games/market-order.zh-CN.md">详情</a> · Fable</sup>
 </td>
 </tr>
 <tr>
@@ -1525,21 +1525,21 @@
 <b><a href="https://goodstuff.pixijs.io/kuzushi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KUZUSHI&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PixiJS/status/2126137684506619982">@PixiJS</a></sup><br>
 <sup>俯视角动作</sup><br>
-<sup><a href="https://github.com/pixijs/open-games/tree/main/kuzushi">源码</a> · <a href="games/kuzushi.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/pixijs/open-games/tree/main/kuzushi">源码</a> · <a href="games/kuzushi.zh-CN.md">详情</a> · Fable +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://everest.pplx.app"><img src="assets/thumbs/8848-everest.jpg" alt="8848" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://everest.pplx.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;8848&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/AravSrinivas/status/2126731322123227495">@AravSrinivas</a></sup><br>
 <sup>登山生存</sup><br>
-<sup><a href="games/8848-everest.zh-CN.md">详情</a></sup>
+<sup><a href="games/8848-everest.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/thread-ripper"><img src="assets/thumbs/thread-ripper.jpg" alt="Thread Ripper" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://app.usecrayon.ai/play/thread-ripper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thread Ripper&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/aniketjart/status/2126597257445384288">@aniketjart</a></sup><br>
 <sup>漫画风动作 Roguelike</sup><br>
-<sup><a href="games/thread-ripper.zh-CN.md">详情</a></sup>
+<sup><a href="games/thread-ripper.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -1548,7 +1548,7 @@
 <b><a href="https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ashen Vigil&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/CapyCola/status/2123707546779451602">@CapyCola</a></sup><br>
 <sup>生存动作</sup><br>
-<sup><a href="games/ashen-vigil.zh-CN.md">详情</a></sup>
+<sup><a href="games/ashen-vigil.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://muustudios.itch.io/nix-after-hours"><img src="assets/thumbs/nix-after-hours.jpg" alt="Nix: After Hours" title="浏览器直接玩" width="100%"></a><br>
@@ -1571,7 +1571,7 @@
 <b><a href="https://zhiying-60r.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;纸影 · 赤龙&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/gkxspace/status/2128090197900611635">@gkxspace</a></sup><br>
 <sup>皮影风动作</sup><br>
-<sup><a href="games/zhiying-red-dragon.zh-CN.md">详情</a></sup>
+<sup><a href="games/zhiying-red-dragon.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://saluca.itch.io/meltdown-one-button"><img src="assets/thumbs/meltdown-one-button.jpg" alt="MELTDOWN: One Button" title="浏览器直接玩" width="100%"></a><br>
@@ -1624,14 +1624,14 @@
 <b><a href="https://trinnky.itch.io/fly-zombie-fly"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fly Zombie Fly&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://trinnky.itch.io/fly-zombie-fly">@trinnky</a></sup><br>
 <sup>布娃娃街机驾驶</sup><br>
-<sup><a href="games/fly-zombie-fly.zh-CN.md">详情</a></sup>
+<sup><a href="games/fly-zombie-fly.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://jstncg.github.io/sandy/"><img src="assets/thumbs/sandy-neon.jpg" alt="Sandy" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://jstncg.github.io/sandy/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sandy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/jstncg/sandy/blob/main/README.md">@jstncg</a></sup><br>
 <sup>精密平台动作</sup><br>
-<sup><a href="https://github.com/jstncg/sandy">源码</a> · <a href="games/sandy-neon.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/jstncg/sandy">源码</a> · <a href="games/sandy-neon.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 </tr>
 <tr>
@@ -1640,7 +1640,7 @@
 <b><a href="https://viktorkav.com.br/apoio/templo-do-veu/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Templo do Véu&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md">@viktorkav</a></sup><br>
 <sup>第三人称首领战</sup><br>
-<sup><a href="https://github.com/viktorkav/templo-do-veu">源码</a> · <a href="games/templo-do-veu.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/viktorkav/templo-do-veu">源码</a> · <a href="games/templo-do-veu.zh-CN.md">详情</a> · GPT-6.2 Astra +2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://creouts.itch.io/windmancer"><img src="assets/thumbs/windmancer.jpg" alt="Windmancer" title="浏览器直接玩" width="100%"></a><br>
@@ -1654,7 +1654,7 @@
 <b><a href="https://sundoriginstudio.itch.io/coda-mundi"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coda Mundi（2D 概念验证版）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://sundoriginstudio.itch.io/coda-mundi">@sundoriginstudio</a></sup><br>
 <sup>法术组合原型</sup><br>
-<sup><a href="games/coda-mundi.zh-CN.md">详情</a></sup>
+<sup><a href="games/coda-mundi.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 <b><a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pot-Hat Penguin: The Runaway Egg&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg">@fate</a></sup><br>
 <sup>绘本风平台跳跃</sup><br>
-<sup><a href="games/pot-hat-penguin.zh-CN.md">详情</a></sup>
+<sup><a href="games/pot-hat-penguin.zh-CN.md">详情</a> · Gemini Neon +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ancientpawz.itch.io/crystal-knight"><img src="assets/thumbs/crystal-knight.jpg" alt="Crystal Knight" title="浏览器直接玩" width="100%"></a><br>
@@ -1739,7 +1739,7 @@
 <b><a href="https://blocky-survivors.dudusotero.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Blocky Survivors&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/dudusotero/blocky-survivors/blob/main/README.md">@dudusotero</a></sup><br>
 <sup>自动攻击生存</sup><br>
-<sup><a href="https://github.com/dudusotero/blocky-survivors">源码</a> · <a href="games/blocky-survivors.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/dudusotero/blocky-survivors">源码</a> · <a href="games/blocky-survivors.zh-CN.md">详情</a> · Opus 5.5 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://goodjunghee.itch.io/cursed-arsenal"><img src="assets/thumbs/cursed-arsenal.jpg" alt="CURSED ARSENAL 试玩版" title="浏览器直接玩" width="100%"></a><br>
@@ -1762,7 +1762,7 @@
 <b><a href="https://moth-lanterns.fly.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moth&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cenetex/moth/blob/main/README.md">@cenetex</a></sup><br>
 <sup>单键街机</sup><br>
-<sup><a href="https://github.com/cenetex/moth">源码</a> · <a href="games/moth.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/cenetex/moth">源码</a> · <a href="games/moth.zh-CN.md">详情</a> · Fable 5.2 +2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://redneck.hertzmc.com/"><img src="assets/thumbs/grand-theft-tractor.jpg" alt="Grand Theft Tractor" title="浏览器直接玩" width="100%"></a><br>
@@ -1785,7 +1785,7 @@
 <b><a href="https://astra-7.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Astra — Lanka’s Gate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/anenth/status/2128367883168387453">@anenth</a></sup><br>
 <sup>神话弓箭守关</sup><br>
-<sup><a href="games/astra-lankas-gate.zh-CN.md">详情</a></sup>
+<sup><a href="games/astra-lankas-gate.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://captain-princess.itch.io/toro-plaza-de-toros"><img src="assets/thumbs/toro-plaza-de-toros.jpg" alt="TORO — Plaza de Toros" title="浏览器直接玩" width="100%"></a><br>
@@ -1801,7 +1801,7 @@
 <b><a href="https://scottlewis.dev/fun/lets-skate/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skate Runner&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/scottcents/status/2130810977390317686">@scottcents</a></sup><br>
 <sup>滑板无尽跑酷</sup><br>
-<sup><a href="games/skate-runner.zh-CN.md">详情</a></sup>
+<sup><a href="games/skate-runner.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@chucky/offpulse"><img src="assets/thumbs/offpulse.jpg" alt="OFFPULSE" title="浏览器直接玩" width="100%"></a><br>
@@ -1815,7 +1815,7 @@
 <b><a href="https://schwxitz.itch.io/not-that-one-censor-chan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Not That One, Censor-chan!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/schwxitz/status/2130827818041053597">@schwxitz</a></sup><br>
 <sup>单键反应游戏</sup><br>
-<sup><a href="games/not-that-one-censor-chan.zh-CN.md">详情</a></sup>
+<sup><a href="games/not-that-one-censor-chan.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 </tr>
 <tr>
@@ -1824,21 +1824,21 @@
 <b><a href="https://cyber-steel.ai.studio/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CYBER-STEEL: Robot Rebellion&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/LyalinDotCom/status/2130384421673123843">@LyalinDotCom</a></sup><br>
 <sup>像素横版射击</sup><br>
-<sup><a href="games/cyber-steel.zh-CN.md">详情</a></sup>
+<sup><a href="games/cyber-steel.zh-CN.md">详情</a> · Gemini 4 Neon</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://abhishekraok.github.io/bhasma/"><img src="assets/thumbs/bhasma.jpg" alt="Bhasma" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://abhishekraok.github.io/bhasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bhasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/abhishekraok/bhasma">@abhishekraok</a></sup><br>
 <sup>魂类动作</sup><br>
-<sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/abhishekraok/bhasma">源码</a> · <a href="games/bhasma.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://bandits-gold-rush.vercel.app/"><img src="assets/thumbs/bandits-gold-rush.jpg" alt="Bandit’s Gold Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://bandits-gold-rush.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bandit’s Gold Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Nyxera0x/status/2130979149359485061">@Nyxera0x</a></sup><br>
 <sup>矿车冲刺</sup><br>
-<sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a></sup>
+<sup><a href="games/bandits-gold-rush.zh-CN.md">详情</a> · MiniMax M4</sup>
 </td>
 </tr>
 <tr>
@@ -1847,7 +1847,7 @@
 <b><a href="https://darangonaut.github.io/miasma/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miasma&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/darangonaut/miasma">@darangonaut</a></sup><br>
 <sup>木刻版画风黑暗平台跳跃</sup><br>
-<sup><a href="https://github.com/darangonaut/miasma">源码</a> · <a href="games/miasma.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/darangonaut/miasma">源码</a> · <a href="games/miasma.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://chaos-kiosk.vercel.app"><img src="assets/thumbs/chaos-kiosk.jpg" alt="Chaos Kiosk" title="浏览器直接玩" width="100%"></a><br>
@@ -1861,7 +1861,7 @@
 <b><a href="https://play-emberwick.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberwick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kenyondigital/status/2131204881717305526">@kenyondigital</a></sup><br>
 <sup>哥特横版动作</sup><br>
-<sup><a href="games/emberwick.zh-CN.md">详情</a></sup>
+<sup><a href="games/emberwick.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -1870,7 +1870,7 @@
 <b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;月蝕トーキョー&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/shim0114/eclipse-tokyo">@shim0114</a></sup><br>
 <sup>3D 剑戟动作</sup><br>
-<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
@@ -1884,7 +1884,7 @@
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/junchengyan/status/2130607786925117822">@junchengyan</a></sup><br>
 <sup>3D 物理破坏</sup><br>
-<sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
+<sup><a href="games/brick-siege.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -1893,14 +1893,14 @@
 <b><a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aftershock&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a></sup><br>
 <sup>破坏沙盒</sup><br>
-<sup><a href="games/aftershock.zh-CN.md">详情</a></sup>
+<sup><a href="games/aftershock.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131558789879136442">@_nilni</a></sup><br>
 <sup>太鼓节奏</sup><br>
-<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a></sup>
+<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1919,14 +1919,14 @@
 <b><a href="https://antgames.ai/play/warship-workshop/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;WARSHIP WORKSHOP（战舰工坊）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://antgames-ai.itch.io/warship-workshop">@antgames-ai</a></sup><br>
 <sup>舰船建造自动对战</sup><br>
-<sup><a href="games/warship-workshop.zh-CN.md">详情</a></sup>
+<sup><a href="games/warship-workshop.zh-CN.md">详情</a> · Opus +4</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/cinderwatch/"><img src="assets/thumbs/cinderwatch.jpg" alt="Cinderwatch" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/cinderwatch/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cinderwatch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/cinderwatch/commit/03112d211706fd35893f497dd2cfdf86e8a57668">@kevintngo</a></sup><br>
 <sup>等距视角塔防</sup><br>
-<sup><a href="https://github.com/kevintngo/cinderwatch">源码</a> · <a href="games/cinderwatch.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/cinderwatch">源码</a> · <a href="games/cinderwatch.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cryptoman-ship-it.github.io/kaltfront/"><img src="assets/thumbs/kaltfront.jpg" alt="Kaltfront" title="浏览器直接玩" width="100%"></a><br>
@@ -1942,21 +1942,21 @@
 <b><a href="https://www.aigameshare.com/games/animal-card-battle-game?play=1&amp;mode=fullscreen"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Thimble Knights&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2120435983032447382">@_nilni</a></sup><br>
 <sup>实时卡牌对战</sup><br>
-<sup><a href="games/thimble-knights.zh-CN.md">详情</a></sup>
+<sup><a href="games/thimble-knights.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://nisen0808-web.github.io/xiyou-td-play/"><img src="assets/thumbs/xiyou-x.jpg" alt="西游 X" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://nisen0808-web.github.io/xiyou-td-play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;西游 X&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PhyrexNi/status/2122602578978709908">@PhyrexNi</a></sup><br>
 <sup>塔防</sup><br>
-<sup><a href="games/xiyou-x.zh-CN.md">详情</a></sup>
+<sup><a href="games/xiyou-x.zh-CN.md">详情</a> · GPT-6 Astra Ultra +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ageofepochs.com"><img src="assets/thumbs/age-of-epochs.jpg" alt="Age of Epochs" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ageofepochs.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Age of Epochs&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/sokrypton/status/2126919540638691352">@sokrypton</a></sup><br>
 <sup>策略</sup><br>
-<sup><a href="games/age-of-epochs.zh-CN.md">详情</a></sup>
+<sup><a href="games/age-of-epochs.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -1979,7 +1979,7 @@
 <b><a href="https://kevintngo.github.io/last-lantern/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Lantern&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2128480691809890782">@kevin_t_ngo</a></sup><br>
 <sup>塔防</sup><br>
-<sup><a href="games/the-last-lantern.zh-CN.md">详情</a></sup>
+<sup><a href="games/the-last-lantern.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -2002,7 +2002,7 @@
 <b><a href="https://enr-beck.github.io/quadrant-reign/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Quadrant Reign&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/enr-beck/quadrant-reign">@enr-beck</a></sup><br>
 <sup>按回合时钟推进的太空帝国策略</sup><br>
-<sup><a href="https://github.com/enr-beck/quadrant-reign">源码</a> · <a href="games/quadrant-reign.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/enr-beck/quadrant-reign">源码</a> · <a href="games/quadrant-reign.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -2011,7 +2011,7 @@
 <b><a href="https://lukerdev.itch.io/emberduel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberduel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://lukerdev.itch.io/emberduel">@lukerdev</a></sup><br>
 <sup>回合制战术对决</sup><br>
-<sup><a href="games/emberduel.zh-CN.md">详情</a></sup>
+<sup><a href="games/emberduel.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://pyniiepushinp.itch.io/night-haul"><img src="assets/thumbs/night-haul.jpg" alt="Night Haul" title="浏览器直接玩" width="100%"></a><br>
@@ -2025,7 +2025,7 @@
 <b><a href="https://reefworks.itch.io/atoll-rising"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Atoll Rising&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://reefworks.itch.io/atoll-rising">@reefworks</a></sup><br>
 <sup>球形地图即时战略</sup><br>
-<sup><a href="games/atoll-rising.zh-CN.md">详情</a></sup>
+<sup><a href="games/atoll-rising.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
 <tr>
@@ -2041,14 +2041,14 @@
 <b><a href="https://santiago-pan.github.io/lanefall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lanefall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/santiago-pan/lanefall/blob/main/README.md">@santiago-pan</a></sup><br>
 <sup>回合制太空 4X</sup><br>
-<sup><a href="https://github.com/santiago-pan/lanefall">源码</a> · <a href="games/lanefall.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/santiago-pan/lanefall">源码</a> · <a href="games/lanefall.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Ancap08/tarpit">@Ancap08</a></sup><br>
 <sup>塔防</sup><br>
-<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -2077,21 +2077,21 @@
 <b><a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Uno com Escada&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/viktorkav/uno-com-escada/blob/main/README.md">@viktorkav</a></sup><br>
 <sup>赛道竞速</sup><br>
-<sup><a href="https://github.com/viktorkav/uno-com-escada">源码</a> · <a href="games/uno-com-escada.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/viktorkav/uno-com-escada">源码</a> · <a href="games/uno-com-escada.zh-CN.md">详情</a> · Fable 5.2 +2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://turbo-tails.vercel.app"><img src="assets/thumbs/turbo-tails.jpg" alt="Turbo Tails" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://turbo-tails.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Turbo Tails&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/petergyang/status/2119901658394358005">@petergyang</a></sup><br>
 <sup>卡丁车竞速</sup><br>
-<sup><a href="games/turbo-tails.zh-CN.md">详情</a></sup>
+<sup><a href="games/turbo-tails.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://noclipepe.com/rug/"><img src="assets/thumbs/rug-racers.jpg" alt="Rug Racers" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://noclipepe.com/rug/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rug Racers&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/noclipepe/status/2119728047754547326">@noclipepe</a></sup><br>
 <sup>玩具车竞速</sup><br>
-<sup><a href="games/rug-racers.zh-CN.md">详情</a></sup>
+<sup><a href="games/rug-racers.zh-CN.md">详情</a> · GPT-6.2 Sol +1</sup>
 </td>
 </tr>
 <tr>
@@ -2100,21 +2100,21 @@
 <b><a href="https://remix.gg/g/banana-mine-rush"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Banana Mine Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/0xChuckstock/status/2120125184606658728">@0xChuckstock</a></sup><br>
 <sup>卡丁车竞速</sup><br>
-<sup><a href="games/banana-mine-rush.zh-CN.md">详情</a></sup>
+<sup><a href="games/banana-mine-rush.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.nightclub-driftspeed.xyz/"><img src="assets/thumbs/nightclub-drift-speed.jpg" alt="NightClub: Drift &amp; Speed" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.nightclub-driftspeed.xyz/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;NightClub: Drift &amp; Speed&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Story91_/status/2121016763190059194">@Story91_</a></sup><br>
 <sup>漂移竞速</sup><br>
-<sup><a href="games/nightclub-drift-speed.zh-CN.md">详情</a></sup>
+<sup><a href="games/nightclub-drift-speed.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/solstice-racing/"><img src="assets/thumbs/kestrel-head-solstice.jpg" alt="Kestrel Head — Solstice" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://samg-coder.github.io/solstice-racing/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kestrel Head — Solstice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/SamGCoder/status/2120044542087070066">@SamGCoder</a></sup><br>
 <sup>赛道计时</sup><br>
-<sup><a href="https://github.com/SamG-Coder/solstice-racing">源码</a> · <a href="games/kestrel-head-solstice.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/SamG-Coder/solstice-racing">源码</a> · <a href="games/kestrel-head-solstice.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 </tr>
 <tr>
@@ -2123,21 +2123,21 @@
 <b><a href="https://satyam-fp.github.io/race/v2/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tachyon Sprint&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_satyam_ai/status/2123787482747764918">@_satyam_ai</a></sup><br>
 <sup>WebGPU 赛道竞速</sup><br>
-<sup><a href="games/tachyon-sprint.zh-CN.md">详情</a></sup>
+<sup><a href="games/tachyon-sprint.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://turbo-stack-nine.vercel.app"><img src="assets/thumbs/turbo-stack.jpg" alt="Turbo Stack" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://turbo-stack-nine.vercel.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Turbo Stack&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/blueemi99/status/2124207899501101247">@blueemi99</a></sup><br>
 <sup>街机赛道竞速</sup><br>
-<sup><a href="games/turbo-stack.zh-CN.md">详情</a></sup>
+<sup><a href="games/turbo-stack.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@smallzero/small-zero-racing-evolved"><img src="assets/thumbs/small-zero-racing-evolved.jpg" alt="Small Zero: Racing Evolved" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@smallzero/small-zero-racing-evolved"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Small Zero: Racing Evolved&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Smallzero/status/2127217486542340235">@Smallzero</a></sup><br>
 <sup>第一人称驾驶</sup><br>
-<sup><a href="games/small-zero-racing-evolved.zh-CN.md">详情</a></sup>
+<sup><a href="games/small-zero-racing-evolved.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -2146,21 +2146,21 @@
 <b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowdrift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/ExponentLabs_/status/2127326828301894088">@ExponentLabs_</a></sup><br>
 <sup>漂移计时</sup><br>
-<sup><a href="games/snowdrift.zh-CN.md">详情</a></sup>
+<sup><a href="games/snowdrift.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="assets/thumbs/roost-dirt-bike-racing.jpg" alt="Roost" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roost&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/tejas3732/status/2120091513657139549">@tejas3732</a></sup><br>
 <sup>越野摩托竞速</sup><br>
-<sup><a href="games/roost-dirt-bike-racing.zh-CN.md">详情</a></sup>
+<sup><a href="games/roost-dirt-bike-racing.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL"><img src="assets/thumbs/midnight-pass.jpg" alt="Midnight Pass" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Pass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/andreysuperior/status/2120666660130746458">@andreysuperior</a></sup><br>
 <sup>山路漂移竞速</sup><br>
-<sup><a href="games/midnight-pass.zh-CN.md">详情</a></sup>
+<sup><a href="games/midnight-pass.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -2169,14 +2169,14 @@
 <b><a href="https://moh4696.github.io/monsoon-rally/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Monsoon Rally&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/exploraX_/status/2128583593773473993">@exploraX_</a></sup><br>
 <sup>碎石拉力计时赛</sup><br>
-<sup><a href="games/monsoon-rally.zh-CN.md">详情</a></sup>
+<sup><a href="games/monsoon-rally.zh-CN.md">详情</a> · MiniMax M4</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://compo.tv/w/fast-fable?theater"><img src="assets/thumbs/fast-fable.jpg" alt="Fast &amp; Fable" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://compo.tv/w/fast-fable?theater"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fast &amp; Fable&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://news.ycombinator.com/item?id=50713782">@FableSalt</a></sup><br>
 <sup>街机生涯竞速</sup><br>
-<sup><a href="games/fast-fable.zh-CN.md">详情</a></sup>
+<sup><a href="games/fast-fable.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://playproracer.com/"><img src="assets/thumbs/pro-racer-26.jpg" alt="Pro Racer 26" title="浏览器直接玩" width="100%"></a><br>
@@ -2215,14 +2215,14 @@
 <b><a href="https://antodippo.com/g-race/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;G-Race&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/antodippo/g-race">@antodippo</a></sup><br>
 <sup>俯视角方程式赛车</sup><br>
-<sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/thami_tsa/status/2131589720597807214">@thami_tsa</a></sup><br>
 <sup>小巴出租车驾驶</sup><br>
-<sup><a href="games/jozi-rush.zh-CN.md">详情</a></sup>
+<sup><a href="games/jozi-rush.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2241,21 +2241,21 @@
 <b><a href="https://kevintngo.github.io/procedural-rpg/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Brushwild&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/procedural-rpg/commit/964559232eb45b7a07300b2c27f1533c7e57f325">@kevintngo</a></sup><br>
 <sup>程序化开放世界动作 RPG</sup><br>
-<sup><a href="https://github.com/kevintngo/procedural-rpg">源码</a> · <a href="games/brushwild.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/procedural-rpg">源码</a> · <a href="games/brushwild.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://unsung-vale.vercel.app/"><img src="assets/thumbs/unsung-vale.jpg" alt="Unsung Vale" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://unsung-vale.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Unsung Vale&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/LexnLin/status/2121253191748669705">@LexnLin</a></sup><br>
 <sup>第三人称奇幻角色扮演</sup><br>
-<sup><a href="https://github.com/Leonxlnx/unsung-vale">源码</a> · <a href="games/unsung-vale.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/Leonxlnx/unsung-vale">源码</a> · <a href="games/unsung-vale.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/voidlight/"><img src="assets/thumbs/voidlight-depths.jpg" alt="Voidlight Depths" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/voidlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Voidlight Depths&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2125982976483975534">@kevin_t_ngo</a></sup><br>
 <sup>太空地牢探索</sup><br>
-<sup><a href="https://github.com/kevintngo/voidlight">源码</a> · <a href="games/voidlight-depths.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/voidlight">源码</a> · <a href="games/voidlight-depths.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -2264,21 +2264,21 @@
 <b><a href="https://kevintngo.github.io/lumenwake/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumenwake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2126132754849120655">@kevin_t_ngo</a></sup><br>
 <sup>浮空岛动作角色扮演</sup><br>
-<sup><a href="https://github.com/kevintngo/lumenwake">源码</a> · <a href="games/lumenwake.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/lumenwake">源码</a> · <a href="games/lumenwake.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://showcase.wildshard.io/zone/showcase/"><img src="assets/thumbs/cratefall.jpg" alt="CRATEFALL" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://showcase.wildshard.io/zone/showcase/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CRATEFALL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Raynos/status/2126017168613466409">@Raynos</a></sup><br>
 <sup>网页多人角色扮演</sup><br>
-<sup><a href="games/cratefall.zh-CN.md">详情</a></sup>
+<sup><a href="games/cratefall.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/thumbs/serpents-sun.jpg" alt="Serpent’s Sun" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.spawn.co/@izkimar/serpent-s-sun"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Serpent’s Sun&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Izkimar/status/2127835103841681724">@Izkimar</a></sup><br>
 <sup>开放世界多人角色扮演</sup><br>
-<sup><a href="games/serpents-sun.zh-CN.md">详情</a></sup>
+<sup><a href="games/serpents-sun.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 </tr>
 <tr>
@@ -2287,21 +2287,21 @@
 <b><a href="https://lumenfall-game.higgsfield.app/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VOWLORN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/higgsfield_ai/status/2119997122896601269">@higgsfield_ai</a></sup><br>
 <sup>黑暗奇幻动作角色扮演</sup><br>
-<sup><a href="games/vowlorn.zh-CN.md">详情</a></sup>
+<sup><a href="games/vowlorn.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.playreelbound.com/"><img src="assets/thumbs/reelbound.jpg" alt="Reelbound" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.playreelbound.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Reelbound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2128354817794064456">@kevin_t_ngo</a></sup><br>
 <sup>动作角色扮演</sup><br>
-<sup><a href="games/reelbound.zh-CN.md">详情</a></sup>
+<sup><a href="games/reelbound.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://last-stand.cc/"><img src="assets/thumbs/last-stand-victor.jpg" alt="Last Stand" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://last-stand.cc/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stand&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/VictorZakharov/last-stand/blob/main/README.md">@VictorZakharov</a></sup><br>
 <sup>合作波次生存 ARPG</sup><br>
-<sup><a href="https://github.com/VictorZakharov/last-stand">源码</a> · <a href="games/last-stand-victor.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/VictorZakharov/last-stand">源码</a> · <a href="games/last-stand-victor.zh-CN.md">详情</a> · Fable 5.2 +2</sup>
 </td>
 </tr>
 <tr>
@@ -2310,7 +2310,7 @@
 <b><a href="https://leerondal.itch.io/morlume"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Morlume 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://leerondal.itch.io/morlume">@leerondal</a></sup><br>
 <sup>回合制地下城远征</sup><br>
-<sup><a href="games/morlume.zh-CN.md">详情</a></sup>
+<sup><a href="games/morlume.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/thumbs/aetherbound-demo.jpg" alt="Aetherbound 试玩版" title="浏览器直接玩" width="100%"></a><br>
@@ -2333,21 +2333,21 @@
 <b><a href="https://acerisdigitalfoundry.itch.io/gloamdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gloamdown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://acerisdigitalfoundry.itch.io/gloamdown">@acerisdigitalfoundry</a></sup><br>
 <sup>第一人称地牢探索</sup><br>
-<sup><a href="games/gloamdown.zh-CN.md">详情</a></sup>
+<sup><a href="games/gloamdown.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/ashgate/"><img src="assets/thumbs/ashgate.jpg" alt="Ashgate" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/ashgate/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ashgate&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/kevintngo/ashgate/blob/main/README.md">@kevintngo</a></sup><br>
 <sup>科幻回合制 RPG</sup><br>
-<sup><a href="https://github.com/kevintngo/ashgate">源码</a> · <a href="games/ashgate.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/kevintngo/ashgate">源码</a> · <a href="games/ashgate.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
 <sup>像素动作角色扮演</sup><br>
-<sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
+<sup><a href="games/moonpaws.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
@@ -2356,7 +2356,7 @@
 <b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
 <sup>像素动作 RPG</sup><br>
-<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a></sup>
+<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -2376,14 +2376,14 @@
 <b><a href="https://wavedash.com/games/rooftop-rally"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rooftop Rally&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/chongdashu/status/2120154573356793883">@chongdashu</a></sup><br>
 <sup>匹克球单打</sup><br>
-<sup><a href="games/rooftop-rally.zh-CN.md">详情</a></sup>
+<sup><a href="games/rooftop-rally.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://fallline-9zo.pages.dev"><img src="assets/thumbs/fall-line-mtb.jpg" alt="Fall Line" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://fallline-9zo.pages.dev"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Fall Line&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/BananaOfMercy/status/2123037856398733438">@BananaOfMercy</a></sup><br>
 <sup>山地车速降</sup><br>
-<sup><a href="games/fall-line-mtb.zh-CN.md">详情</a></sup>
+<sup><a href="games/fall-line-mtb.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2402,14 +2402,14 @@
 <b><a href="https://fighting-game-ignition.saito-931.workers.dev"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;IGNITION&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/s_shigel/status/2120895161890914336">@s_shigel</a></sup><br>
 <sup>格斗</sup><br>
-<sup><a href="games/ignition-fighter.zh-CN.md">详情</a></sup>
+<sup><a href="games/ignition-fighter.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="assets/thumbs/courtyard-kings.jpg" alt="Courtyard Kings" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Courtyard Kings&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/promodenstudio/status/2120085977079107788">@promodenstudio</a></sup><br>
 <sup>双人格斗</sup><br>
-<sup><a href="games/courtyard-kings.zh-CN.md">详情</a></sup>
+<sup><a href="games/courtyard-kings.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/PpZw592JnzFeZ6cXVxdqiE"><img src="assets/thumbs/last-car.jpg" alt="Last Car" title="浏览器直接玩" width="100%"></a><br>
@@ -2425,14 +2425,14 @@
 <b><a href="https://arturitu.github.io/jesolo-hajime/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jesolo Hajime&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/arturitu/status/2130957853485625742">@arturitu</a></sup><br>
 <sup>空手道小游戏</sup><br>
-<sup><a href="games/jesolo-hajime.zh-CN.md">详情</a></sup>
+<sup><a href="games/jesolo-hajime.zh-CN.md">详情</a> · Gemini Neon</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/thumbs/shadow-qi.jpg" alt="Shadow ✕ Qi" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cn-eveer.github.io/shadow-qi/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shadow ✕ Qi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/cn-eveer/shadow-qi">@cn-eveer</a></sup><br>
 <sup>2D 格斗</sup><br>
-<sup><a href="https://github.com/cn-eveer/shadow-qi">源码</a> · <a href="games/shadow-qi.zh-CN.md">详情</a></sup>
+<sup><a href="https://github.com/cn-eveer/shadow-qi">源码</a> · <a href="games/shadow-qi.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -2460,7 +2460,7 @@
 
 ## 收录说明
 
-收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。273 款里有 251 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。273 款里有 251 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，卡片末尾写出主要开发模型，详情页列出全部。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 

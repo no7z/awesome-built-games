@@ -14,7 +14,7 @@
 
 **AI 使用**: 作者仓库中首个可玩原型的提交署名里有 Claude Opus 5.5 作为合作者。[出处](https://github.com/swarkentin/synth-patch-hero/commit/a345e2b6bbb531a2acfa0aaf0d1c3af4a756a283)
 
-**开发模型**: Claude Opus 5.5
+**开发模型**: Opus 5.5
 
 **收录**: 2026-12-04
 

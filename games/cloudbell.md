@@ -20,7 +20,7 @@ Run a floating hotel over twelve flights, giving each animal guest the cabin the
 
 **AI use**: The creator’s X post says the hotel simulation game was made with GPT 6.3 Astra.
 
-**Development models**: GPT 6.3 Astra
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-12
 

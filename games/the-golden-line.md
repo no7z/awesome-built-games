@@ -14,7 +14,7 @@ Ride a steam train through fields, lakes and villages from golden hour to dusk. 
 
 **AI use**: The creator's X post says the game was made with Claude Code and the Claude Sonnet Next model, and the README also names Claude Sonnet Next.
 
-**Development models**: Claude Sonnet Next
+**Development models**: Sonnet Next
 
 **Added**: 2026-12-02
 
