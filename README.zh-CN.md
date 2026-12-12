@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>273</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>282</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 34 · <a href="#genre-adventure">冒险与解谜</a> 68 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 71 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 16 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 32 · <a href="#genre-simulation">模拟游戏</a> 35 · <a href="#genre-adventure">冒险与解谜</a> 68 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 74 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 3 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -54,6 +54,29 @@
 <sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/thumbs/mannequin-mayhem.jpg" alt="Mannequin Mayhem: Neon Edition" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mannequin Mayhem: Neon Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/rkandle/mannequin-mayhem">@rkandle</a></sup><br>
+<sup>霓虹商场第一人称射击</sup><br>
+<sup><a href="https://github.com/rkandle/mannequin-mayhem">源码</a> · <a href="games/mannequin-mayhem.zh-CN.md">详情</a> · Grok</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://carnivalcrackshot.xyz"><img src="assets/thumbs/carnival-crackshot.jpg" alt="Carnival Crackshot" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://carnivalcrackshot.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carnival Crackshot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/makersworkbench/carnival-crackshot">@makersworkbench</a></sup><br>
+<sup>3D 游乐场射击摊</sup><br>
+<sup><a href="https://github.com/makersworkbench/carnival-crackshot">源码</a> · <a href="games/carnival-crackshot.zh-CN.md">详情</a> · Opus 5.5 +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/thumbs/arcwake-breakwater.jpg" alt="ARCWAKE / BREAKWATER" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ARCWAKE / BREAKWATER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hinata877889737/status/2131683801059438799">@hinata877889737</a></sup><br>
+<sup>无人机群第一人称射击</sup><br>
+<sup><a href="games/arcwake-breakwater.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
@@ -77,14 +100,21 @@
 <sup><a href="games/sunwind.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://miguelaponte.xyz/yakei"><img src="assets/thumbs/yakei.jpg" alt="Yakei — Shinjuku, 2099" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://miguelaponte.xyz/yakei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yakei — Shinjuku, 2099&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/okaymiguel/status/2131650568322179490">@okaymiguel</a></sup><br>
+<sup>低保真氛围探索</sup><br>
+<sup><a href="games/yakei.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>决策科学像素游戏</sup><br>
 <sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,6 +129,8 @@
 <sup>潜艇探索</sup><br>
 <sup><a href="games/slopwater.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/bellmore/"><img src="assets/thumbs/bellmore.jpg" alt="Bellmore" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -106,8 +138,6 @@
 <sup>开放世界寻铃</sup><br>
 <sup><a href="games/bellmore.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +152,8 @@
 <sup>休闲村庄探索</sup><br>
 <sup><a href="games/koharu-village.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ducksphere.com/game/duck-simulator"><img src="assets/thumbs/duck-simulator.jpg" alt="Duck Simulator" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -129,8 +161,6 @@
 <sup>鸭子探索</sup><br>
 <sup><a href="games/duck-simulator.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -145,6 +175,8 @@
 <sup>3D 恐怖</sup><br>
 <sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://juanelo.com.mx/"><img src="assets/thumbs/orbita-53.jpg" alt="Órbita 53" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -152,8 +184,6 @@
 <sup>太空飞行剧情</sup><br>
 <sup><a href="games/orbita-53.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -168,6 +198,8 @@
 <sup>3D 剑戟动作</sup><br>
 <sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217 · 雨の峠&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -175,8 +207,6 @@
 <sup>第一人称雨夜动作</sup><br>
 <sup><a href="https://github.com/art-vish/route-217">源码</a> · <a href="games/route-217.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -191,6 +221,8 @@
 <sup>破坏沙盒</sup><br>
 <sup><a href="games/aftershock.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -198,8 +230,29 @@
 <sup>太鼓节奏</sup><br>
 <sup><a href="games/mochi-matsuri.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/thumbs/knight-kitten.jpg" alt="Knight Kitten" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knight Kitten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kalasoo/status/2131305223067193754">@kalasoo</a></sup><br>
+<sup>像素风平台动作</sup><br>
+<sup><a href="games/knight-kitten.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/thumbs/bone-corridor.jpg" alt="Bone Corridor" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bone Corridor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/0xInsiderf5/status/2131101042951778492">@0xInsiderf5</a></sup><br>
+<sup>3D 地牢动作</sup><br>
+<sup><a href="games/bone-corridor.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
+<sup>3D Boss 战</sup><br>
+<sup><a href="games/duskward.zh-CN.md">详情</a> · GPT Astra 6.3</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -214,6 +267,8 @@
 <sup>奇幻卡牌对战</sup><br>
 <sup><a href="games/summoner-black-knight-princess.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -221,8 +276,6 @@
 <sup>小巴出租车驾驶</sup><br>
 <sup><a href="games/jozi-rush.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -237,6 +290,22 @@
 <sup>像素动作 RPG</sup><br>
 <sup><a href="games/emberfall-hollow.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/thumbs/when-the-mountain-calls.jpg" alt="When the Mountain Calls" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;When the Mountain Calls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/foraiag/when-the-mountain-calls">@foraiag</a></sup><br>
+<sup>ASCII 字符地牢</sup><br>
+<sup><a href="https://github.com/foraiag/when-the-mountain-calls">源码</a> · <a href="games/when-the-mountain-calls.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.easygolf3d.com/"><img src="assets/thumbs/easygolf3d.jpg" alt="EasyGolf3D" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.easygolf3d.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EasyGolf3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/teovito/status/2131663447129829818">@teovito</a></sup><br>
+<sup>3D 网页高尔夫</sup><br>
+<sup><a href="games/easygolf3d.zh-CN.md">详情</a> · Astra +2</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -245,7 +314,7 @@
 
 ## 射击游戏
 
-29 款游戏
+32 款游戏
 
 <table>
 <tr>
@@ -470,6 +539,29 @@
 <sup>双摇杆波次射击</sup><br>
 <sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/thumbs/mannequin-mayhem.jpg" alt="Mannequin Mayhem: Neon Edition" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mannequin Mayhem: Neon Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/rkandle/mannequin-mayhem">@rkandle</a></sup><br>
+<sup>霓虹商场第一人称射击</sup><br>
+<sup><a href="https://github.com/rkandle/mannequin-mayhem">源码</a> · <a href="games/mannequin-mayhem.zh-CN.md">详情</a> · Grok</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://carnivalcrackshot.xyz"><img src="assets/thumbs/carnival-crackshot.jpg" alt="Carnival Crackshot" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://carnivalcrackshot.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carnival Crackshot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/makersworkbench/carnival-crackshot">@makersworkbench</a></sup><br>
+<sup>3D 游乐场射击摊</sup><br>
+<sup><a href="https://github.com/makersworkbench/carnival-crackshot">源码</a> · <a href="games/carnival-crackshot.zh-CN.md">详情</a> · Opus 5.5 +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/thumbs/arcwake-breakwater.jpg" alt="ARCWAKE / BREAKWATER" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ARCWAKE / BREAKWATER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hinata877889737/status/2131683801059438799">@hinata877889737</a></sup><br>
+<sup>无人机群第一人称射击</sup><br>
+<sup><a href="games/arcwake-breakwater.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -478,7 +570,7 @@
 
 ## 模拟游戏
 
-34 款游戏
+35 款游戏
 
 <table>
 <tr>
@@ -742,7 +834,13 @@
 <sup>开放世界骑行</sup><br>
 <sup><a href="games/sunwind.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://miguelaponte.xyz/yakei"><img src="assets/thumbs/yakei.jpg" alt="Yakei — Shinjuku, 2099" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://miguelaponte.xyz/yakei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yakei — Shinjuku, 2099&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/okaymiguel/status/2131650568322179490">@okaymiguel</a></sup><br>
+<sup>低保真氛围探索</sup><br>
+<sup><a href="games/yakei.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1355,7 +1453,7 @@
 
 ## 动作游戏
 
-71 款游戏
+74 款游戏
 
 <table>
 <tr>
@@ -1902,6 +2000,29 @@
 <sup>太鼓节奏</sup><br>
 <sup><a href="games/mochi-matsuri.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/thumbs/knight-kitten.jpg" alt="Knight Kitten" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knight Kitten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kalasoo/status/2131305223067193754">@kalasoo</a></sup><br>
+<sup>像素风平台动作</sup><br>
+<sup><a href="games/knight-kitten.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/thumbs/bone-corridor.jpg" alt="Bone Corridor" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bone Corridor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/0xInsiderf5/status/2131101042951778492">@0xInsiderf5</a></sup><br>
+<sup>3D 地牢动作</sup><br>
+<sup><a href="games/bone-corridor.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
+<sup>3D Boss 战</sup><br>
+<sup><a href="games/duskward.zh-CN.md">详情</a> · GPT Astra 6.3</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2232,7 +2353,7 @@
 
 ## 角色扮演游戏
 
-16 款游戏
+17 款游戏
 
 <table>
 <tr>
@@ -2358,7 +2479,13 @@
 <sup>像素动作 RPG</sup><br>
 <sup><a href="games/emberfall-hollow.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/thumbs/when-the-mountain-calls.jpg" alt="When the Mountain Calls" title="自行运行或构建" width="100%"></a><br>
+<b><a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;When the Mountain Calls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/foraiag/when-the-mountain-calls">@foraiag</a></sup><br>
+<sup>ASCII 字符地牢</sup><br>
+<sup><a href="https://github.com/foraiag/when-the-mountain-calls">源码</a> · <a href="games/when-the-mountain-calls.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2367,7 +2494,7 @@
 
 ## 体育游戏
 
-2 款游戏
+3 款游戏
 
 <table>
 <tr>
@@ -2385,7 +2512,13 @@
 <sup>山地车速降</sup><br>
 <sup><a href="games/fall-line-mtb.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://www.easygolf3d.com/"><img src="assets/thumbs/easygolf3d.jpg" alt="EasyGolf3D" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.easygolf3d.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EasyGolf3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/teovito/status/2131663447129829818">@teovito</a></sup><br>
+<sup>3D 网页高尔夫</sup><br>
+<sup><a href="games/easygolf3d.zh-CN.md">详情</a> · Astra +2</sup>
+</td>
 </tr>
 </table>
 
@@ -2460,7 +2593,7 @@
 
 ## 收录说明
 
-收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。273 款里有 251 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，卡片末尾写出主要开发模型，详情页列出全部。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。282 款里有 259 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，卡片末尾写出主要开发模型，详情页列出全部。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 

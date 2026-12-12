@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>273</b> games · <b>11</b> genres</p>
+<p align="center"><b>282</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 34 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 68 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 71 · <a href="#genre-strategy">Strategy</a> 19 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 16 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 32 · <a href="#genre-simulation">Simulation</a> 35 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 68 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 74 · <a href="#genre-strategy">Strategy</a> 19 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -54,6 +54,29 @@
 <sup><a href="games/halo-of-a-thousand-moths.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/thumbs/mannequin-mayhem.jpg" alt="Mannequin Mayhem: Neon Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mannequin Mayhem: Neon Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/rkandle/mannequin-mayhem">@rkandle</a></sup><br>
+<sup>Neon mall FPS</sup><br>
+<sup><a href="https://github.com/rkandle/mannequin-mayhem">Source</a> · <a href="games/mannequin-mayhem.md">Details</a> · Grok</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://carnivalcrackshot.xyz"><img src="assets/thumbs/carnival-crackshot.jpg" alt="Carnival Crackshot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://carnivalcrackshot.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carnival Crackshot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/makersworkbench/carnival-crackshot">@makersworkbench</a></sup><br>
+<sup>3D carnival shooting gallery</sup><br>
+<sup><a href="https://github.com/makersworkbench/carnival-crackshot">Source</a> · <a href="games/carnival-crackshot.md">Details</a> · Opus 5.5 +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/thumbs/arcwake-breakwater.jpg" alt="ARCWAKE / BREAKWATER" title="Play in browser" width="100%"></a><br>
+<b><a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ARCWAKE / BREAKWATER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hinata877889737/status/2131683801059438799">@hinata877889737</a></sup><br>
+<sup>Drone-swarm FPS</sup><br>
+<sup><a href="games/arcwake-breakwater.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
@@ -77,14 +100,21 @@
 <sup><a href="games/sunwind.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://miguelaponte.xyz/yakei"><img src="assets/thumbs/yakei.jpg" alt="Yakei — Shinjuku, 2099" title="Play in browser" width="100%"></a><br>
+<b><a href="https://miguelaponte.xyz/yakei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yakei — Shinjuku, 2099&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/okaymiguel/status/2131650568322179490">@okaymiguel</a></sup><br>
+<sup>Lo-fi ambience exploration</sup><br>
+<sup><a href="games/yakei.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="Play in browser" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>Decision-science pixel game</sup><br>
 <sup><a href="https://github.com/AugieBarr/driftlight">Source</a> · <a href="games/driftlight.md">Details</a> · Fable 5.2</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,6 +129,8 @@
 <sup>Submarine exploration</sup><br>
 <sup><a href="games/slopwater.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/bellmore/"><img src="assets/thumbs/bellmore.jpg" alt="Bellmore" title="Play in browser" width="100%"></a><br>
 <b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -106,8 +138,6 @@
 <sup>Open-world bell hunt</sup><br>
 <sup><a href="games/bellmore.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="Play in browser" width="100%"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +152,8 @@
 <sup>Cozy village exploration</sup><br>
 <sup><a href="games/koharu-village.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ducksphere.com/game/duck-simulator"><img src="assets/thumbs/duck-simulator.jpg" alt="Duck Simulator" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -129,8 +161,6 @@
 <sup>Duck exploration</sup><br>
 <sup><a href="games/duck-simulator.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="Play in browser" width="100%"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -145,6 +175,8 @@
 <sup>3D horror</sup><br>
 <sup><a href="games/again-the-pelican-test.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://juanelo.com.mx/"><img src="assets/thumbs/orbita-53.jpg" alt="Órbita 53" title="Play in browser" width="100%"></a><br>
 <b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -152,8 +184,6 @@
 <sup>Space flight story</sup><br>
 <sup><a href="games/orbita-53.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -168,6 +198,8 @@
 <sup>3D sword action</sup><br>
 <sup><a href="https://github.com/shim0114/eclipse-tokyo">Source</a> · <a href="games/eclipse-tokyo.md">Details</a> · Fable 5.2</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217" title="Play in browser" width="100%"></a><br>
 <b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -175,8 +207,6 @@
 <sup>First-person rain action</sup><br>
 <sup><a href="https://github.com/art-vish/route-217">Source</a> · <a href="games/route-217.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="Play in browser" width="100%"></a><br>
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -191,6 +221,8 @@
 <sup>Destruction sandbox</sup><br>
 <sup><a href="games/aftershock.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -198,8 +230,29 @@
 <sup>Taiko rhythm</sup><br>
 <sup><a href="games/mochi-matsuri.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/thumbs/knight-kitten.jpg" alt="Knight Kitten" title="Play in browser" width="100%"></a><br>
+<b><a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knight Kitten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kalasoo/status/2131305223067193754">@kalasoo</a></sup><br>
+<sup>Pixel-art platformer</sup><br>
+<sup><a href="games/knight-kitten.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/thumbs/bone-corridor.jpg" alt="Bone Corridor" title="Play in browser" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bone Corridor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/0xInsiderf5/status/2131101042951778492">@0xInsiderf5</a></sup><br>
+<sup>3D dungeon brawler</sup><br>
+<sup><a href="games/bone-corridor.md">Details</a> · Opus 5.5</sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="Play in browser" width="100%"></a><br>
+<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
+<sup>3D boss fight</sup><br>
+<sup><a href="games/duskward.md">Details</a> · GPT Astra 6.3</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -214,6 +267,8 @@
 <sup>Fantasy card battle</sup><br>
 <sup><a href="games/summoner-black-knight-princess.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="Play in browser" width="100%"></a><br>
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -221,8 +276,6 @@
 <sup>Minibus taxi driving</sup><br>
 <sup><a href="games/jozi-rush.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="Play in browser" width="100%"></a><br>
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -237,6 +290,22 @@
 <sup>Pixel-art action RPG</sup><br>
 <sup><a href="games/emberfall-hollow.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/thumbs/when-the-mountain-calls.jpg" alt="When the Mountain Calls" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;When the Mountain Calls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/foraiag/when-the-mountain-calls">@foraiag</a></sup><br>
+<sup>ASCII roguelike</sup><br>
+<sup><a href="https://github.com/foraiag/when-the-mountain-calls">Source</a> · <a href="games/when-the-mountain-calls.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.easygolf3d.com/"><img src="assets/thumbs/easygolf3d.jpg" alt="EasyGolf3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.easygolf3d.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EasyGolf3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/teovito/status/2131663447129829818">@teovito</a></sup><br>
+<sup>3D browser golf</sup><br>
+<sup><a href="games/easygolf3d.md">Details</a> · Astra +2</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -245,7 +314,7 @@
 
 ## Shooters
 
-29 games
+32 games
 
 <table>
 <tr>
@@ -470,6 +539,29 @@
 <sup>Twin-stick wave shooter</sup><br>
 <sup><a href="games/halo-of-a-thousand-moths.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/thumbs/mannequin-mayhem.jpg" alt="Mannequin Mayhem: Neon Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rkandle.github.io/mannequin-mayhem/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mannequin Mayhem: Neon Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/rkandle/mannequin-mayhem">@rkandle</a></sup><br>
+<sup>Neon mall FPS</sup><br>
+<sup><a href="https://github.com/rkandle/mannequin-mayhem">Source</a> · <a href="games/mannequin-mayhem.md">Details</a> · Grok</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://carnivalcrackshot.xyz"><img src="assets/thumbs/carnival-crackshot.jpg" alt="Carnival Crackshot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://carnivalcrackshot.xyz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carnival Crackshot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/makersworkbench/carnival-crackshot">@makersworkbench</a></sup><br>
+<sup>3D carnival shooting gallery</sup><br>
+<sup><a href="https://github.com/makersworkbench/carnival-crackshot">Source</a> · <a href="games/carnival-crackshot.md">Details</a> · Opus 5.5 +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/thumbs/arcwake-breakwater.jpg" alt="ARCWAKE / BREAKWATER" title="Play in browser" width="100%"></a><br>
+<b><a href="https://arcwake-breakwater.hinata2490.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ARCWAKE / BREAKWATER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hinata877889737/status/2131683801059438799">@hinata877889737</a></sup><br>
+<sup>Drone-swarm FPS</sup><br>
+<sup><a href="games/arcwake-breakwater.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -478,7 +570,7 @@
 
 ## Simulation
 
-34 games
+35 games
 
 <table>
 <tr>
@@ -742,7 +834,13 @@
 <sup>Open-world cycling</sup><br>
 <sup><a href="games/sunwind.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://miguelaponte.xyz/yakei"><img src="assets/thumbs/yakei.jpg" alt="Yakei — Shinjuku, 2099" title="Play in browser" width="100%"></a><br>
+<b><a href="https://miguelaponte.xyz/yakei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yakei — Shinjuku, 2099&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/okaymiguel/status/2131650568322179490">@okaymiguel</a></sup><br>
+<sup>Lo-fi ambience exploration</sup><br>
+<sup><a href="games/yakei.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1355,7 +1453,7 @@
 
 ## Action
 
-71 games
+74 games
 
 <table>
 <tr>
@@ -1902,6 +2000,29 @@
 <sup>Taiko rhythm</sup><br>
 <sup><a href="games/mochi-matsuri.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/thumbs/knight-kitten.jpg" alt="Knight Kitten" title="Play in browser" width="100%"></a><br>
+<b><a href="https://mopan.ai/play/2df6a3e5-3504-49c8-a473-a78e5a7cb057"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knight Kitten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kalasoo/status/2131305223067193754">@kalasoo</a></sup><br>
+<sup>Pixel-art platformer</sup><br>
+<sup><a href="games/knight-kitten.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/thumbs/bone-corridor.jpg" alt="Bone Corridor" title="Play in browser" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/Pm4o59HNT7n7EHvicZDemg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bone Corridor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/0xInsiderf5/status/2131101042951778492">@0xInsiderf5</a></sup><br>
+<sup>3D dungeon brawler</sup><br>
+<sup><a href="games/bone-corridor.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="Play in browser" width="100%"></a><br>
+<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
+<sup>3D boss fight</sup><br>
+<sup><a href="games/duskward.md">Details</a> · GPT Astra 6.3</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2232,7 +2353,7 @@
 
 ## Role-playing
 
-16 games
+17 games
 
 <table>
 <tr>
@@ -2358,7 +2479,13 @@
 <sup>Pixel-art action RPG</sup><br>
 <sup><a href="games/emberfall-hollow.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/thumbs/when-the-mountain-calls.jpg" alt="When the Mountain Calls" title="Run or build yourself" width="100%"></a><br>
+<b><a href="https://github.com/foraiag/when-the-mountain-calls"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;When the Mountain Calls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/foraiag/when-the-mountain-calls">@foraiag</a></sup><br>
+<sup>ASCII roguelike</sup><br>
+<sup><a href="https://github.com/foraiag/when-the-mountain-calls">Source</a> · <a href="games/when-the-mountain-calls.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2367,7 +2494,7 @@
 
 ## Sports
 
-2 games
+3 games
 
 <table>
 <tr>
@@ -2385,7 +2512,13 @@
 <sup>Downhill mountain biking</sup><br>
 <sup><a href="games/fall-line-mtb.md">Details</a> · Fable 5.2</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://www.easygolf3d.com/"><img src="assets/thumbs/easygolf3d.jpg" alt="EasyGolf3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.easygolf3d.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EasyGolf3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/teovito/status/2131663447129829818">@teovito</a></sup><br>
+<sup>3D browser golf</sup><br>
+<sup><a href="games/easygolf3d.md">Details</a> · Astra +2</sup>
+</td>
 </tr>
 </table>
 
@@ -2460,7 +2593,7 @@
 
 ## About this list
 
-New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 251 of the 273 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the card shows the main model that built the game and the game’s page lists them all.
+New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 259 of the 282 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the card shows the main model that built the game and the game’s page lists them all.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 
