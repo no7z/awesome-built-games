@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>270</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>273</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 33 · <a href="#genre-adventure">冒险与解谜</a> 67 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 71 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 15 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 34 · <a href="#genre-adventure">冒险与解谜</a> 68 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 71 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 16 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -70,12 +70,21 @@
 <sup><a href="games/skywick.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/thumbs/sunwind.jpg" alt="Sunwind" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
+<sup>开放世界骑行</sup><br>
+<sup><a href="games/sunwind.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>决策科学像素游戏</sup><br>
 <sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,8 +92,6 @@
 <sup>氛围横版游戏</sup><br>
 <sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,6 +106,8 @@
 <sup>开放世界寻铃</sup><br>
 <sup><a href="games/bellmore.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -106,8 +115,6 @@
 <sup>开放世界猫咪冒险</sup><br>
 <sup><a href="games/whisker-bay.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +129,8 @@
 <sup>鸭子探索</sup><br>
 <sup><a href="games/duck-simulator.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -129,8 +138,6 @@
 <sup>行走房屋探索</sup><br>
 <sup><a href="games/the-wandering-house.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -145,6 +152,15 @@
 <sup>太空飞行剧情</sup><br>
 <sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
+<sup>后室恐怖</sup><br>
+<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="月蝕トーキョー" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;月蝕トーキョー&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -152,8 +168,6 @@
 <sup>3D 剑戟动作</sup><br>
 <sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217 · 雨の峠&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -161,6 +175,8 @@
 <sup>第一人称雨夜动作</sup><br>
 <sup><a href="https://github.com/art-vish/route-217">源码</a> · <a href="games/route-217.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -175,8 +191,6 @@
 <sup>破坏沙盒</sup><br>
 <sup><a href="games/aftershock.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -184,6 +198,8 @@
 <sup>太鼓节奏</sup><br>
 <sup><a href="games/mochi-matsuri.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -198,8 +214,6 @@
 <sup>奇幻卡牌对战</sup><br>
 <sup><a href="games/summoner-black-knight-princess.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -207,12 +221,21 @@
 <sup>小巴出租车驾驶</sup><br>
 <sup><a href="games/jozi-rush.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
 <sup>像素动作角色扮演</sup><br>
 <sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/thumbs/emberfall-hollow.jpg" alt="Emberfall: The Hollow Below" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
+<sup>像素动作 RPG</sup><br>
+<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -455,7 +478,7 @@
 
 ## 模拟游戏
 
-33 款游戏
+34 款游戏
 
 <table>
 <tr>
@@ -711,13 +734,24 @@
 <sup><a href="games/skywick.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/thumbs/sunwind.jpg" alt="Sunwind" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
+<sup>开放世界骑行</sup><br>
+<sup><a href="games/sunwind.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## 冒险与解谜
 
-67 款游戏
+68 款游戏
 
 <table>
 <tr>
@@ -1234,7 +1268,13 @@
 <sup>太空飞行剧情</sup><br>
 <sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
+<sup>后室恐怖</sup><br>
+<sup><a href="https://github.com/kevintngo/stay-tuned">源码</a> · <a href="games/stay-tuned.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2192,7 +2232,7 @@
 
 ## 角色扮演游戏
 
-15 款游戏
+16 款游戏
 
 <table>
 <tr>
@@ -2310,6 +2350,17 @@
 <sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/thumbs/emberfall-hollow.jpg" alt="Emberfall: The Hollow Below" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
+<sup>像素动作 RPG</sup><br>
+<sup><a href="games/emberfall-hollow.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-sports"></a>
@@ -2409,7 +2460,7 @@
 
 ## 收录说明
 
-收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。270 款里有 248 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。273 款里有 251 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 

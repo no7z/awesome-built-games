@@ -20,7 +20,7 @@ Answer a distress call and fly a Roadster through seven story chapters to recove
 
 **Players**: Single-player
 
-**AI use**: The creator’s X post says he built the browser game with GPT-6.3 Astra.
+**AI use**: The creator’s X post says they built the browser game with GPT-6.3 Astra.
 
 **Development models**: GPT-6.3 Astra
 

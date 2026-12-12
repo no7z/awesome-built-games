@@ -18,7 +18,7 @@ Explore a world where nearly everything, even the clouds, is a bell. Track down 
 
 **Players**: Single-player
 
-**AI use**: The creator’s X post says he asked GPT-6.3 Astra for a game about bells and kept asking for more bells every hour.
+**AI use**: The creator’s X post says they asked GPT-6.3 Astra for a game about bells and kept asking for more bells every hour.
 
 **Development models**: GPT-6.3 Astra
 

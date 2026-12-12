@@ -18,7 +18,7 @@ Steer a small sub through a dark alien sea, reading sonar pings to find the way.
 
 **Players**: Single-player
 
-**AI use**: The creator’s X post says GPT-6.3 Astra made Slopwater after his earlier game Fishslop proved too easy for it.
+**AI use**: The creator’s X post says GPT-6.3 Astra made Slopwater after their earlier game Fishslop proved too easy for it.
 
 **Development models**: GPT-6.3 Astra
 
