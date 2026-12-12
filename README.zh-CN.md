@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>244</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>255</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 24 · <a href="#genre-simulation">模拟游戏</a> 31 · <a href="#genre-adventure">冒险与解谜</a> 57 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 66 · <a href="#genre-strategy">策略游戏</a> 17 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 14 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 26 · <a href="#genre-simulation">模拟游戏</a> 32 · <a href="#genre-adventure">冒险与解谜</a> 59 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 69 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 15 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -14,13 +14,100 @@
 
 ## 今日更新（2026-12-12）
 
-今天暂无新游戏。
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://redsid5.github.io/last-circle/"><img src="assets/thumbs/last-circle.jpg" alt="Last Circle" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://redsid5.github.io/last-circle/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Circle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/redsid5/last-circle">@redsid5</a></sup><br>
+<sup>俯视角大逃杀</sup><br>
+<sup><a href="https://github.com/redsid5/last-circle">源码</a> · <a href="games/last-circle.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rattleboom.com/"><img src="assets/thumbs/rattle-boom.jpg" alt="Rattle Boom" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rattleboom.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rattle Boom&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cushmachine/rattle-boom">@cushmachine</a></sup><br>
+<sup>零重力竞技射击</sup><br>
+<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
+<sup>旅馆经营</sup><br>
+<sup><a href="games/cloudbell.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
+<sup>决策科学像素游戏</sup><br>
+<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/agrande/status/2131077790426611978">@agrande</a></sup><br>
+<sup>氛围横版游戏</sup><br>
+<sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="月蝕トーキョー" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;月蝕トーキョー&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/shim0114/eclipse-tokyo">@shim0114</a></sup><br>
+<sup>3D 剑戟动作</sup><br>
+<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217 · 雨の峠&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/art-vish/route-217">@art-vish</a></sup><br>
+<sup>第一人称雨夜动作</sup><br>
+<sup><a href="https://github.com/art-vish/route-217">源码</a> · <a href="games/route-217.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/junchengyan/status/2130607786925117822">@junchengyan</a></sup><br>
+<sup>3D 物理破坏</sup><br>
+<sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ancap08/tarpit">@Ancap08</a></sup><br>
+<sup>塔防</sup><br>
+<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/thumbs/summoner-black-knight-princess.jpg" alt="伝説の召喚士と黒騎士姫の物語" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;伝説の召喚士と黒騎士姫の物語&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/k0z____/status/2131531982157038035">@k0z____</a></sup><br>
+<sup>奇幻卡牌对战</sup><br>
+<sup><a href="games/summoner-black-knight-princess.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
+<sup>像素动作角色扮演</sup><br>
+<sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
 
 <a id="genre-shooting"></a>
 
 ## 射击游戏
 
-24 款游戏
+26 款游戏
 
 <table>
 <tr>
@@ -207,13 +294,30 @@
 <sup><a href="https://github.com/janole/starwake">源码</a> · <a href="games/starwake.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://redsid5.github.io/last-circle/"><img src="assets/thumbs/last-circle.jpg" alt="Last Circle" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://redsid5.github.io/last-circle/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Circle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/redsid5/last-circle">@redsid5</a></sup><br>
+<sup>俯视角大逃杀</sup><br>
+<sup><a href="https://github.com/redsid5/last-circle">源码</a> · <a href="games/last-circle.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rattleboom.com/"><img src="assets/thumbs/rattle-boom.jpg" alt="Rattle Boom" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rattleboom.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rattle Boom&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cushmachine/rattle-boom">@cushmachine</a></sup><br>
+<sup>零重力竞技射击</sup><br>
+<sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## 模拟游戏
 
-31 款游戏
+32 款游戏
 
 <table>
 <tr>
@@ -454,7 +558,13 @@
 <sup>钓鱼模拟</sup><br>
 <sup><a href="games/misty-lake.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
+<sup>旅馆经营</sup><br>
+<sup><a href="games/cloudbell.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -463,7 +573,7 @@
 
 ## 冒险与解谜
 
-57 款游戏
+59 款游戏
 
 <table>
 <tr>
@@ -903,6 +1013,23 @@
 <sup><a href="https://github.com/xIBBAx/ochrebound">源码</a> · <a href="games/ochrebound.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
+<sup>决策科学像素游戏</sup><br>
+<sup><a href="https://github.com/AugieBarr/driftlight">源码</a> · <a href="games/driftlight.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/agrande/status/2131077790426611978">@agrande</a></sup><br>
+<sup>氛围横版游戏</sup><br>
+<sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -981,7 +1108,7 @@
 
 ## 动作游戏
 
-66 款游戏
+69 款游戏
 
 <table>
 <tr>
@@ -1490,13 +1617,36 @@
 <sup><a href="games/emberwick.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="月蝕トーキョー" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;月蝕トーキョー&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/shim0114/eclipse-tokyo">@shim0114</a></sup><br>
+<sup>3D 剑戟动作</sup><br>
+<sup><a href="https://github.com/shim0114/eclipse-tokyo">源码</a> · <a href="games/eclipse-tokyo.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217 · 雨の峠" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217 · 雨の峠&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/art-vish/route-217">@art-vish</a></sup><br>
+<sup>第一人称雨夜动作</sup><br>
+<sup><a href="https://github.com/art-vish/route-217">源码</a> · <a href="games/route-217.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/junchengyan/status/2130607786925117822">@junchengyan</a></sup><br>
+<sup>3D 物理破坏</sup><br>
+<sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
 
 ## 策略游戏
 
-17 款游戏
+19 款游戏
 
 <table>
 <tr>
@@ -1629,6 +1779,23 @@
 <sup>回合制太空 4X</sup><br>
 <sup><a href="https://github.com/santiago-pan/lanefall">源码</a> · <a href="games/lanefall.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Ancap08/tarpit">@Ancap08</a></sup><br>
+<sup>塔防</sup><br>
+<sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/thumbs/summoner-black-knight-princess.jpg" alt="伝説の召喚士と黒騎士姫の物語" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;伝説の召喚士と黒騎士姫の物語&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/k0z____/status/2131531982157038035">@k0z____</a></sup><br>
+<sup>奇幻卡牌对战</sup><br>
+<sup><a href="games/summoner-black-knight-princess.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1795,7 +1962,7 @@
 
 ## 角色扮演游戏
 
-14 款游戏
+15 款游戏
 
 <table>
 <tr>
@@ -1905,7 +2072,13 @@
 <sup>科幻回合制 RPG</sup><br>
 <sup><a href="https://github.com/kevintngo/ashgate">源码</a> · <a href="games/ashgate.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
+<sup>像素动作角色扮演</sup><br>
+<sup><a href="games/moonpaws.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2006,7 +2179,7 @@
 
 ## 收录说明
 
-收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。244 款里有 222 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。255 款里有 233 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 
