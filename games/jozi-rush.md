@@ -18,7 +18,7 @@ Pick up fares in a minibus taxi and race twelve rival drivers to the next passen
 
 **Players**: Single-player
 
-**AI use**: The creator’s X post says he asked GPT-6.3 Astra to build the South African taxi game.
+**AI use**: The creator’s X post says they asked GPT-6.3 Astra to build the South African taxi game.
 
 **Development models**: GPT-6.3 Astra
 

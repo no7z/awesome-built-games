@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>270</b> games · <b>11</b> genres</p>
+<p align="center"><b>273</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 33 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 67 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 71 · <a href="#genre-strategy">Strategy</a> 19 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 15 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 29 · <a href="#genre-simulation">Simulation</a> 34 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 68 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 71 · <a href="#genre-strategy">Strategy</a> 19 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 16 · <a href="#genre-sports">Sports</a> 2 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -70,12 +70,21 @@
 <sup><a href="games/skywick.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/thumbs/sunwind.jpg" alt="Sunwind" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
+<sup>Open-world cycling</sup><br>
+<sup><a href="games/sunwind.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="Play in browser" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/AugieBarr/driftlight">@AugieBarr</a></sup><br>
 <sup>Decision-science pixel game</sup><br>
 <sup><a href="https://github.com/AugieBarr/driftlight">Source</a> · <a href="games/driftlight.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lumbre-game.vercel.app/"><img src="assets/thumbs/lumbre.jpg" alt="Lumbre" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lumbre-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumbre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,8 +92,6 @@
 <sup>Atmospheric side-scroller</sup><br>
 <sup><a href="games/lumbre.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="Play in browser" width="100%"></a><br>
 <b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,6 +106,8 @@
 <sup>Open-world bell hunt</sup><br>
 <sup><a href="games/bellmore.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="Play in browser" width="100%"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -106,8 +115,6 @@
 <sup>Open-world cat adventure</sup><br>
 <sup><a href="games/whisker-bay.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="Play in browser" width="100%"></a><br>
 <b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +129,8 @@
 <sup>Duck exploration</sup><br>
 <sup><a href="games/duck-simulator.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="Play in browser" width="100%"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -129,8 +138,6 @@
 <sup>Walking house exploration</sup><br>
 <sup><a href="games/the-wandering-house.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="Play in browser" width="100%"></a><br>
 <b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -145,6 +152,15 @@
 <sup>Space flight story</sup><br>
 <sup><a href="games/orbita-53.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
+<sup>Backrooms horror</sup><br>
+<sup><a href="https://github.com/kevintngo/stay-tuned">Source</a> · <a href="games/stay-tuned.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="Eclipse Tokyo" title="Play in browser" width="100%"></a><br>
 <b><a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eclipse Tokyo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -152,8 +168,6 @@
 <sup>3D sword action</sup><br>
 <sup><a href="https://github.com/shim0114/eclipse-tokyo">Source</a> · <a href="games/eclipse-tokyo.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/thumbs/route-217.jpg" alt="Route 217" title="Play in browser" width="100%"></a><br>
 <b><a href="https://art-vish.github.io/route-217/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Route 217&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -161,6 +175,8 @@
 <sup>First-person rain action</sup><br>
 <sup><a href="https://github.com/art-vish/route-217">Source</a> · <a href="games/route-217.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://meshy.land/s/DBSgC7"><img src="assets/thumbs/brick-siege.jpg" alt="BRICK SIEGE" title="Play in browser" width="100%"></a><br>
 <b><a href="https://meshy.land/s/DBSgC7"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BRICK SIEGE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -175,8 +191,6 @@
 <sup>Destruction sandbox</sup><br>
 <sup><a href="games/aftershock.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="Play in browser" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -184,6 +198,8 @@
 <sup>Taiko rhythm</sup><br>
 <sup><a href="games/mochi-matsuri.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -198,8 +214,6 @@
 <sup>Fantasy card battle</sup><br>
 <sup><a href="games/summoner-black-knight-princess.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="Play in browser" width="100%"></a><br>
 <b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -207,12 +221,21 @@
 <sup>Minibus taxi driving</sup><br>
 <sup><a href="games/jozi-rush.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="Play in browser" width="100%"></a><br>
 <b><a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Moonpaws&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/alina_aalx/status/2131531872941355413">@alina_aalx</a></sup><br>
 <sup>Pixel-art action RPG</sup><br>
 <sup><a href="games/moonpaws.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/thumbs/emberfall-hollow.jpg" alt="Emberfall: The Hollow Below" title="Play in browser" width="100%"></a><br>
+<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
+<sup>Pixel-art action RPG</sup><br>
+<sup><a href="games/emberfall-hollow.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -455,7 +478,7 @@
 
 ## Simulation
 
-33 games
+34 games
 
 <table>
 <tr>
@@ -711,13 +734,24 @@
 <sup><a href="games/skywick.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/thumbs/sunwind.jpg" alt="Sunwind" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131553197080576035">@TokenGremlin</a></sup><br>
+<sup>Open-world cycling</sup><br>
+<sup><a href="games/sunwind.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## Adventure & puzzles
 
-67 games
+68 games
 
 <table>
 <tr>
@@ -1234,7 +1268,13 @@
 <sup>Space flight story</sup><br>
 <sup><a href="games/orbita-53.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/thumbs/stay-tuned.jpg" alt="Stay Tuned" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/stay-tuned/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stay Tuned&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">@kevin_t_ngo</a></sup><br>
+<sup>Backrooms horror</sup><br>
+<sup><a href="https://github.com/kevintngo/stay-tuned">Source</a> · <a href="games/stay-tuned.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2192,7 +2232,7 @@
 
 ## Role-playing
 
-15 games
+16 games
 
 <table>
 <tr>
@@ -2310,6 +2350,17 @@
 <sup><a href="games/moonpaws.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/thumbs/emberfall-hollow.jpg" alt="Emberfall: The Hollow Below" title="Play in browser" width="100%"></a><br>
+<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Emberfall: The Hollow Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131495034520297508">@Dimillian</a></sup><br>
+<sup>Pixel-art action RPG</sup><br>
+<sup><a href="games/emberfall-hollow.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-sports"></a>
@@ -2409,7 +2460,7 @@
 
 ## About this list
 
-New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 248 of the 270 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the game’s page lists them.
+New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 251 of the 273 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the game’s page lists them.
 
 Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
 
