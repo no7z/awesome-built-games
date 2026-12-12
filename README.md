@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>282</b> games · <b>11</b> genres</p>
+<p align="center"><b>293</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 32 · <a href="#genre-simulation">Simulation</a> 35 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 68 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 74 · <a href="#genre-strategy">Strategy</a> 19 · <a href="#genre-racing">Racing</a> 20 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 5 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 34 · <a href="#genre-simulation">Simulation</a> 39 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 69 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 75 · <a href="#genre-strategy">Strategy</a> 20 · <a href="#genre-racing">Racing</a> 21 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 6 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -14,13 +14,100 @@
 
 ## Today’s additions (2026-12-13)
 
-No new games yet today.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://1956.litbase.hu/"><img src="assets/thumbs/corvin-56.jpg" alt="Corvin ’56" title="Play in browser" width="100%"></a><br>
+<b><a href="https://1956.litbase.hu/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Corvin ’56&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/bella_artur/status/2131719671632306414">@bella_artur</a></sup><br>
+<sup>First-person wave survival</sup><br>
+<sup><a href="games/corvin-56.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://riftfall-pi.vercel.app/"><img src="assets/thumbs/riftfall.jpg" alt="RIFTFALL — The Last Beacon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://riftfall-pi.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RIFTFALL — The Last Beacon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Lummox_eth/status/2131767529282376074">@Lummox_eth</a></sup><br>
+<sup>Sci-fi wave shooter</sup><br>
+<sup><a href="games/riftfall.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://starknightt.github.io/jeep-pass/"><img src="assets/thumbs/jeep-pass.jpg" alt="Jeep Pass" title="Play in browser" width="100%"></a><br>
+<b><a href="https://starknightt.github.io/jeep-pass/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jeep Pass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/prasenx/status/2131745326801498354">@prasenx</a></sup><br>
+<sup>3D driving</sup><br>
+<sup><a href="https://github.com/StarKnightt/jeep-pass">Source</a> · <a href="games/jeep-pass.md">Details</a> · GPT-6.3 Astra +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bubbbly.com/games/konbini.html"><img src="assets/thumbs/konbini.jpg" alt="Konbini" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bubbbly.com/games/konbini.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Konbini&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ann_nnng/status/2131697001763148184">@ann_nnng</a></sup><br>
+<sup>Cozy 3D shop walk</sup><br>
+<sup><a href="games/konbini.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/thumbs/metro-paris.jpg" alt="Métro Paris" title="Play in browser" width="100%"></a><br>
+<b><a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Métro Paris&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131480908460957867">@Dimillian</a></sup><br>
+<sup>Train simulator</sup><br>
+<sup><a href="games/metro-paris.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="Play in browser" width="100%"></a><br>
+<b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/nateliason/status/2131740942574973122">@nateliason</a></sup><br>
+<sup>Ski resort tycoon</sup><br>
+<sup><a href="games/summit-valley.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/thumbs/afterlight-piscine.jpg" alt="Afterlight · Piscine des Ormes" title="Play in browser" width="100%"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterlight · Piscine des Ormes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/vyrichol_dev/status/2131838927736873229">@vyrichol_dev</a></sup><br>
+<sup>3D exploration</sup><br>
+<sup><a href="games/afterlight-piscine.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/thumbs/keyboard-skies.jpg" alt="Keyboard Skies" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Keyboard Skies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">@kevin_t_ngo</a></sup><br>
+<sup>3D platform runner</sup><br>
+<sup><a href="https://github.com/kevintngo/keyboard-skies">Source</a> · <a href="games/keyboard-skies.md">Details</a> · Astra 6.3</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/thumbs/japan-municipalities.jpg" alt="Japan Municipality Conquest" title="Play in browser" width="100%"></a><br>
+<b><a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Japan Municipality Conquest&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/PRRDcqZDGb93218/status/2131704825230610757">@PRRDcqZDGb93218</a></sup><br>
+<sup>Map strategy simulation</sup><br>
+<sup><a href="games/japan-municipalities.md">Details</a> · Claude +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://afterburn-racing.vercel.app/"><img src="assets/thumbs/afterburn-racing.jpg" alt="Afterburn" title="Play in browser" width="100%"></a><br>
+<b><a href="https://afterburn-racing.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterburn&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/akshdeeps_001/status/2131787642203451597">@akshdeeps_001</a></sup><br>
+<sup>Rocket car racing</sup><br>
+<sup><a href="games/afterburn-racing.md">Details</a> · Astra 6.3</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cxkki.github.io/pusula-arena/"><img src="assets/thumbs/pusula-arena.jpg" alt="Pusula Arena" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cxkki.github.io/pusula-arena/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pusula Arena&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md">@cxkki</a></sup><br>
+<sup>3D pirate brawler</sup><br>
+<sup><a href="https://github.com/cxkki/pusula-arena">Source</a> · <a href="games/pusula-arena.md">Details</a> · GPT-6</sup>
+</td>
+<td width="33%"></td>
+</tr>
+</table>
 
 <a id="genre-shooting"></a>
 
 ## Shooters
 
-32 games
+34 games
 
 <table>
 <tr>
@@ -268,6 +355,23 @@ No new games yet today.
 <sup>Drone-swarm FPS</sup><br>
 <sup><a href="games/arcwake-breakwater.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://1956.litbase.hu/"><img src="assets/thumbs/corvin-56.jpg" alt="Corvin ’56" title="Play in browser" width="100%"></a><br>
+<b><a href="https://1956.litbase.hu/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Corvin ’56&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/bella_artur/status/2131719671632306414">@bella_artur</a></sup><br>
+<sup>First-person wave survival</sup><br>
+<sup><a href="games/corvin-56.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://riftfall-pi.vercel.app/"><img src="assets/thumbs/riftfall.jpg" alt="RIFTFALL — The Last Beacon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://riftfall-pi.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;RIFTFALL — The Last Beacon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Lummox_eth/status/2131767529282376074">@Lummox_eth</a></sup><br>
+<sup>Sci-fi wave shooter</sup><br>
+<sup><a href="games/riftfall.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -276,7 +380,7 @@ No new games yet today.
 
 ## Simulation
 
-35 games
+39 games
 
 <table>
 <tr>
@@ -547,7 +651,36 @@ No new games yet today.
 <sup>Lo-fi ambience exploration</sup><br>
 <sup><a href="games/yakei.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://starknightt.github.io/jeep-pass/"><img src="assets/thumbs/jeep-pass.jpg" alt="Jeep Pass" title="Play in browser" width="100%"></a><br>
+<b><a href="https://starknightt.github.io/jeep-pass/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jeep Pass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/prasenx/status/2131745326801498354">@prasenx</a></sup><br>
+<sup>3D driving</sup><br>
+<sup><a href="https://github.com/StarKnightt/jeep-pass">Source</a> · <a href="games/jeep-pass.md">Details</a> · GPT-6.3 Astra +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bubbbly.com/games/konbini.html"><img src="assets/thumbs/konbini.jpg" alt="Konbini" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bubbbly.com/games/konbini.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Konbini&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ann_nnng/status/2131697001763148184">@ann_nnng</a></sup><br>
+<sup>Cozy 3D shop walk</sup><br>
+<sup><a href="games/konbini.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/thumbs/metro-paris.jpg" alt="Métro Paris" title="Play in browser" width="100%"></a><br>
+<b><a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Métro Paris&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Dimillian/status/2131480908460957867">@Dimillian</a></sup><br>
+<sup>Train simulator</sup><br>
+<sup><a href="games/metro-paris.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="Play in browser" width="100%"></a><br>
+<b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/nateliason/status/2131740942574973122">@nateliason</a></sup><br>
+<sup>Ski resort tycoon</sup><br>
+<sup><a href="games/summit-valley.md">Details</a> · Astra 6.3</sup>
+</td>
 </tr>
 </table>
 
@@ -555,7 +688,7 @@ No new games yet today.
 
 ## Adventure & puzzles
 
-68 games
+69 games
 
 <table>
 <tr>
@@ -1079,7 +1212,13 @@ No new games yet today.
 <sup>Backrooms horror</sup><br>
 <sup><a href="https://github.com/kevintngo/stay-tuned">Source</a> · <a href="games/stay-tuned.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/thumbs/afterlight-piscine.jpg" alt="Afterlight · Piscine des Ormes" title="Play in browser" width="100%"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterlight · Piscine des Ormes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/vyrichol_dev/status/2131838927736873229">@vyrichol_dev</a></sup><br>
+<sup>3D exploration</sup><br>
+<sup><a href="games/afterlight-piscine.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -1159,7 +1298,7 @@ No new games yet today.
 
 ## Action
 
-74 games
+75 games
 
 <table>
 <tr>
@@ -1729,7 +1868,13 @@ No new games yet today.
 <sup>3D boss fight</sup><br>
 <sup><a href="games/duskward.md">Details</a> · GPT Astra 6.3</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/thumbs/keyboard-skies.jpg" alt="Keyboard Skies" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Keyboard Skies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">@kevin_t_ngo</a></sup><br>
+<sup>3D platform runner</sup><br>
+<sup><a href="https://github.com/kevintngo/keyboard-skies">Source</a> · <a href="games/keyboard-skies.md">Details</a> · Astra 6.3</sup>
+</td>
 </tr>
 </table>
 
@@ -1737,7 +1882,7 @@ No new games yet today.
 
 ## Strategy
 
-19 games
+20 games
 
 <table>
 <tr>
@@ -1886,7 +2031,13 @@ No new games yet today.
 <sup>Fantasy card battle</sup><br>
 <sup><a href="games/summoner-black-knight-princess.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/thumbs/japan-municipalities.jpg" alt="Japan Municipality Conquest" title="Play in browser" width="100%"></a><br>
+<b><a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Japan Municipality Conquest&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/PRRDcqZDGb93218/status/2131704825230610757">@PRRDcqZDGb93218</a></sup><br>
+<sup>Map strategy simulation</sup><br>
+<sup><a href="games/japan-municipalities.md">Details</a> · Claude +1</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1895,7 +2046,7 @@ No new games yet today.
 
 ## Racing
 
-20 games
+21 games
 
 <table>
 <tr>
@@ -2051,7 +2202,13 @@ No new games yet today.
 <sup>Minibus taxi driving</sup><br>
 <sup><a href="games/jozi-rush.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://afterburn-racing.vercel.app/"><img src="assets/thumbs/afterburn-racing.jpg" alt="Afterburn" title="Play in browser" width="100%"></a><br>
+<b><a href="https://afterburn-racing.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterburn&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/akshdeeps_001/status/2131787642203451597">@akshdeeps_001</a></sup><br>
+<sup>Rocket car racing</sup><br>
+<sup><a href="games/afterburn-racing.md">Details</a> · Astra 6.3</sup>
+</td>
 </tr>
 </table>
 
@@ -2232,7 +2389,7 @@ No new games yet today.
 
 ## Fighting
 
-5 games
+6 games
 
 <table>
 <tr>
@@ -2273,7 +2430,13 @@ No new games yet today.
 <sup>2D fighting game</sup><br>
 <sup><a href="https://github.com/cn-eveer/shadow-qi">Source</a> · <a href="games/shadow-qi.md">Details</a> · Fable 5.2 +1</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cxkki.github.io/pusula-arena/"><img src="assets/thumbs/pusula-arena.jpg" alt="Pusula Arena" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cxkki.github.io/pusula-arena/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pusula Arena&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/cxkki/pusula-arena/blob/main/MAKING-OF.md">@cxkki</a></sup><br>
+<sup>3D pirate brawler</sup><br>
+<sup><a href="https://github.com/cxkki/pusula-arena">Source</a> · <a href="games/pusula-arena.md">Details</a> · GPT-6</sup>
+</td>
 </tr>
 </table>
 
