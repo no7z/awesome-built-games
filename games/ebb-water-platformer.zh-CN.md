@@ -8,7 +8,7 @@
 
 扮演小小的水生角色，通过融化、结冰和变形穿越手工设计的平台关卡。
 
-**作者**: [@jonesiller (Tesana)](https://x.com/Rubzem/status/2124142554371502140)
+**作者**: [@Rubzem](https://x.com/Rubzem/status/2124142554371502140)
 
 **启动方式**: 打开 Tesana 作品页并选择 Play。页面列有手柄支持。
 

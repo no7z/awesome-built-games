@@ -691,7 +691,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="assets/thumbs/ebb-water-platformer.jpg" alt="EBB" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tesana.com/game/ebb"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EBB&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Rubzem/status/2124142554371502140">@jonesiller</a></sup><br>
+<sup>by <a href="https://x.com/Rubzem/status/2124142554371502140">@Rubzem</a></sup><br>
 <sup>物理解谜平台跳跃</sup><br>
 <sup><a href="games/ebb-water-platformer.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
@@ -714,7 +714,7 @@
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="assets/thumbs/getting-there.jpg" alt="Getting There" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tesana.com/game/getting-there"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Getting There&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Rubzem/status/2127489547328233732">@jonesiller</a></sup><br>
+<sup>by <a href="https://x.com/Rubzem/status/2127489547328233732">@Rubzem</a></sup><br>
 <sup>绘本风旅程</sup><br>
 <sup><a href="games/getting-there.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
