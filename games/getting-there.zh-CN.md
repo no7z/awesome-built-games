@@ -8,7 +8,7 @@
 
 跟着孩子和小狗 Moss 踏上漫长的回家路，搭乘独木舟、火车、热气球和双翼飞机。
 
-**作者**: [@jonesiller (Tesana)](https://x.com/Rubzem/status/2127489547328233732)
+**作者**: [@Rubzem](https://x.com/Rubzem/status/2127489547328233732)
 
 **启动方式**: 打开 Tesana 游戏页并选择 Play。
 

@@ -691,7 +691,7 @@ No new games yet today.
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/ebb"><img src="assets/thumbs/ebb-water-platformer.jpg" alt="EBB" title="Play in browser" width="100%"></a><br>
 <b><a href="https://tesana.com/game/ebb"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;EBB&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Rubzem/status/2124142554371502140">@jonesiller</a></sup><br>
+<sup>by <a href="https://x.com/Rubzem/status/2124142554371502140">@Rubzem</a></sup><br>
 <sup>Physics puzzle platforming</sup><br>
 <sup><a href="games/ebb-water-platformer.md">Details</a> · Fable 5.2</sup>
 </td>
@@ -714,7 +714,7 @@ No new games yet today.
 <td width="33%" valign="top">
 <a href="https://tesana.com/game/getting-there"><img src="assets/thumbs/getting-there.jpg" alt="Getting There" title="Play in browser" width="100%"></a><br>
 <b><a href="https://tesana.com/game/getting-there"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Getting There&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Rubzem/status/2127489547328233732">@jonesiller</a></sup><br>
+<sup>by <a href="https://x.com/Rubzem/status/2127489547328233732">@Rubzem</a></sup><br>
 <sup>Storybook journey</sup><br>
 <sup><a href="games/getting-there.md">Details</a> · Fable 5.2</sup>
 </td>

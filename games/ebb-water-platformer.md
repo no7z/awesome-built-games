@@ -8,7 +8,7 @@
 
 Melt, freeze or change form as a small water creature to navigate handcrafted platforming worlds.
 
-**Creator**: [@jonesiller (Tesana)](https://x.com/Rubzem/status/2124142554371502140)
+**Creator**: [@Rubzem](https://x.com/Rubzem/status/2124142554371502140)
 
 **Run**: Open the Tesana project page and select Play. The page lists controller support.
 

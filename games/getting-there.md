@@ -8,7 +8,7 @@
 
 Follow a child and a dog named Moss on a long journey home by canoe, train, balloon and biplane.
 
-**Creator**: [@jonesiller (Tesana)](https://x.com/Rubzem/status/2127489547328233732)
+**Creator**: [@Rubzem](https://x.com/Rubzem/status/2127489547328233732)
 
 **Run**: Open the Tesana game page and select Play.
 
