@@ -2593,16 +2593,14 @@
 
 ## About this list
 
-New original games and playable prototypes made with AI, mostly by solo developers and small teams, including commercial and closed-source releases. A game is listed only when its creator, the game’s own page or the platform it was built on says AI was used to make it, or when the creator’s commits credit an AI co-author. How a game was really made can’t be checked from outside; what was disclosed can. 259 of the 282 games play right in the browser; the rest are on Steam, are downloads, or are projects you run or build yourself. Every entry is checked against its creator, its play, store, download or source link, and a real image of the game. Clones, fan remakes and ports of older games are not listed as original games. When a creator has named the AI models they used, the card shows the main model that built the game and the game’s page lists them all.
+Original games and playable prototypes whose AI use is publicly disclosed, each checked against its creator, its link and a real image of the game. A card ends with the main AI model when the creator named one.
 
-Games marked “Download” and “Run or build yourself” have not been downloaded, run or security-checked by this list. Get them only from the creator’s official links and decide for yourself whether to trust them.
+Games marked “Download” and “Run or build yourself” haven’t been checked by this list; get them only from the creator’s official links.
 
 ## Contribute
 
-To suggest a game, [open an issue](https://github.com/no7z/awesome-built-games/issues/new) with its official play, store, download or source link, the creator, and where a real image of the game comes from. The README and the pages in games/ are generated from the list’s data, so direct edits to them are overwritten; please don’t send pull requests for them. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-If you made a game listed here and want it removed, or something about it is wrong, [open an issue](https://github.com/no7z/awesome-built-games/issues/new) and we will remove or correct it.
+To suggest a game, or to ask for a removal or correction, [open an issue](https://github.com/no7z/awesome-built-games/issues/new). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-The list’s original descriptions, translations and arrangement: [CC BY 4.0](LICENSE). Games, screenshots, trademarks and linked projects retain their own rights; see [NOTICE.md](NOTICE.md).
+Original content of this list: [CC BY 4.0](LICENSE). Games, screenshots and trademarks belong to their owners; see [NOTICE.md](NOTICE.md).
