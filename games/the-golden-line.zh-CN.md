@@ -14,7 +14,7 @@
 
 **AI 使用**: 作者在 X 帖子里说用 Claude Code 和 Claude Sonnet Next 制作，README 也写明了该模型。
 
-**开发模型**: Claude Sonnet Next
+**开发模型**: Sonnet Next
 
 **收录**: 2026-12-02
 

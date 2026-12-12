@@ -14,7 +14,7 @@ Defend lanes with Journey to the West characters. The single-player test release
 
 **AI use**: The creator's X post describes a first attempt with Grok Bot, repairs in ChatGPT with GPT6 Astra Ultra, and a deliverable finished with Claude Fable 5.2.
 
-**Development models**: GPT6 Astra Ultra, Fable 5.2
+**Development models**: GPT-6 Astra Ultra, Fable 5.2
 
 **Added**: 2026-12-02
 

@@ -14,7 +14,7 @@
 
 **AI 使用**: Ant Games 称团队指导并审核了 AI 参与制作的代码、游戏文字、舰船模型、图片和音乐。音效由游戏代码合成。
 
-**开发模型**: Claude、GPT、Gemini、Hunyuan3D 2.1、gpt-image-2.6、Opus、Neon
+**开发模型**: Opus、Gemini Neon、Claude、GPT、Gemini、Hunyuan3D 2.1、gpt-image-2.6
 
 **收录**: 2026-11-30
 

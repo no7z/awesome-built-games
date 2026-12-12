@@ -14,7 +14,7 @@ Build a spacecraft from individual parts, set its tactics and watch it fight for
 
 **AI use**: Ant Games says it directed and reviewed AI work on the code, game text, ship models, images and music. The game synthesizes sound effects in code.
 
-**Development models**: Claude, GPT, Gemini, Hunyuan3D 2.1, gpt-image-2.6, Opus, Neon
+**Development models**: Opus, Gemini Neon, Claude, GPT, Gemini, Hunyuan3D 2.1, gpt-image-2.6
 
 **Added**: 2026-11-30
 
