@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>255</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>270</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 26 · <a href="#genre-simulation">模拟游戏</a> 32 · <a href="#genre-adventure">冒险与解谜</a> 59 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 69 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 19 · <a href="#genre-role-playing">角色扮演游戏</a> 15 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 29 · <a href="#genre-simulation">模拟游戏</a> 33 · <a href="#genre-adventure">冒险与解谜</a> 67 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 71 · <a href="#genre-strategy">策略游戏</a> 19 · <a href="#genre-racing">竞速游戏</a> 20 · <a href="#genre-role-playing">角色扮演游戏</a> 15 · <a href="#genre-sports">体育游戏</a> 2 · <a href="#genre-fighting">格斗游戏</a> 5 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,6 +31,29 @@
 <sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/thumbs/black-rain-requiem.jpg" alt="BLACK RAIN: Requiem" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BLACK RAIN: Requiem&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131546330287784256">@TokenGremlin</a></sup><br>
+<sup>丧尸波次射击</sup><br>
+<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@25th/back-door"><img src="assets/thumbs/back-door.jpg" alt="Back Door" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.spawn.co/@25th/back-door"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Back Door&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/25THPRMR/status/2131526072986460421">@25THPRMR</a></sup><br>
+<sup>丧尸竞技场射击</sup><br>
+<sup><a href="games/back-door.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/thumbs/halo-of-a-thousand-moths.jpg" alt="Halo of a Thousand Moths" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo of a Thousand Moths&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lcmjmc/status/2131521655407051008">@lcmjmc</a></sup><br>
+<sup>双摇杆波次射击</sup><br>
+<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/thumbs/cloudbell.jpg" alt="Cloudbell: Airship Hotel Tycoon" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://www.aigameshare.com/games/cloudbell-airship-hotel-tycoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cloudbell: Airship Hotel Tycoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/_nilni/status/2131557691806126152">@_nilni</a></sup><br>
@@ -39,6 +62,13 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/thumbs/skywick.jpg" alt="Skywick" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skywick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lcmjmc/status/2131522563998146913">@lcmjmc</a></sup><br>
+<sup>灯笼飞行</sup><br>
+<sup><a href="games/skywick.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://augiebarr.github.io/driftlight/"><img src="assets/thumbs/driftlight.jpg" alt="Driftlight" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://augiebarr.github.io/driftlight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -52,6 +82,68 @@
 <sup>by <a href="https://x.com/agrande/status/2131077790426611978">@agrande</a></sup><br>
 <sup>氛围横版游戏</sup><br>
 <sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/theo/status/2131472985521607127">@theo</a></sup><br>
+<sup>潜艇探索</sup><br>
+<sup><a href="games/slopwater.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://games.tslop.org/bellmore/"><img src="assets/thumbs/bellmore.jpg" alt="Bellmore" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/theo/status/2131600272317468776">@theo</a></sup><br>
+<sup>开放世界寻铃</sup><br>
+<sup><a href="games/bellmore.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/BLCNYY/status/2131511491702518091">@BLCNYY</a></sup><br>
+<sup>开放世界猫咪冒险</sup><br>
+<sup><a href="games/whisker-bay.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
+<sup>休闲村庄探索</sup><br>
+<sup><a href="games/koharu-village.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://ducksphere.com/game/duck-simulator"><img src="assets/thumbs/duck-simulator.jpg" alt="Duck Simulator" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/validatedev/status/2131542126462751098">@validatedev</a></sup><br>
+<sup>鸭子探索</sup><br>
+<sup><a href="games/duck-simulator.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/BlendiByl/status/2131625330167402954">@BlendiByl</a></sup><br>
+<sup>行走房屋探索</sup><br>
+<sup><a href="games/the-wandering-house.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/PikoCosmicPanda/status/2131619270828454092">@PikoCosmicPanda</a></sup><br>
+<sup>3D 恐怖</sup><br>
+<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://juanelo.com.mx/"><img src="assets/thumbs/orbita-53.jpg" alt="Órbita 53" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JuaneloM53/status/2131653700514882016">@JuaneloM53</a></sup><br>
+<sup>太空飞行剧情</sup><br>
+<sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL"><img src="assets/thumbs/eclipse-tokyo.jpg" alt="月蝕トーキョー" title="浏览器直接玩" width="100%"></a><br>
@@ -77,20 +169,43 @@
 <sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/thumbs/aftershock.jpg" alt="Aftershock" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aftershock&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a></sup><br>
+<sup>破坏沙盒</sup><br>
+<sup><a href="games/aftershock.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_nilni/status/2131558789879136442">@_nilni</a></sup><br>
+<sup>太鼓节奏</sup><br>
+<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://ancap08.github.io/tarpit/"><img src="assets/thumbs/tarpit.jpg" alt="Tarpit" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ancap08.github.io/tarpit/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarpit&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/Ancap08/tarpit">@Ancap08</a></sup><br>
 <sup>塔防</sup><br>
 <sup><a href="https://github.com/Ancap08/tarpit">源码</a> · <a href="games/tarpit.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/thumbs/summoner-black-knight-princess.jpg" alt="伝説の召喚士と黒騎士姫の物語" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ozakikazuyuki.com/games/summoner-black-knight-princess/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;伝説の召喚士と黒騎士姫の物語&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/k0z____/status/2131531982157038035">@k0z____</a></sup><br>
 <sup>奇幻卡牌对战</sup><br>
 <sup><a href="games/summoner-black-knight-princess.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thami_tsa/status/2131589720597807214">@thami_tsa</a></sup><br>
+<sup>小巴出租车驾驶</sup><br>
+<sup><a href="games/jozi-rush.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="assets/thumbs/moonpaws.jpg" alt="Moonpaws" title="浏览器直接玩" width="100%"></a><br>
@@ -107,7 +222,7 @@
 
 ## 射击游戏
 
-26 款游戏
+29 款游戏
 
 <table>
 <tr>
@@ -309,6 +424,29 @@
 <sup>零重力竞技射击</sup><br>
 <sup><a href="https://github.com/cushmachine/rattle-boom">源码</a> · <a href="games/rattle-boom.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/thumbs/black-rain-requiem.jpg" alt="BLACK RAIN: Requiem" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;BLACK RAIN: Requiem&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TokenGremlin/status/2131546330287784256">@TokenGremlin</a></sup><br>
+<sup>丧尸波次射击</sup><br>
+<sup><a href="games/black-rain-requiem.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@25th/back-door"><img src="assets/thumbs/back-door.jpg" alt="Back Door" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.spawn.co/@25th/back-door"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Back Door&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/25THPRMR/status/2131526072986460421">@25THPRMR</a></sup><br>
+<sup>丧尸竞技场射击</sup><br>
+<sup><a href="games/back-door.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/thumbs/halo-of-a-thousand-moths.jpg" alt="Halo of a Thousand Moths" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wicklight-play.vercel.app/lab/moths/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Halo of a Thousand Moths&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lcmjmc/status/2131521655407051008">@lcmjmc</a></sup><br>
+<sup>双摇杆波次射击</sup><br>
+<sup><a href="games/halo-of-a-thousand-moths.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -317,7 +455,7 @@
 
 ## 模拟游戏
 
-32 款游戏
+33 款游戏
 
 <table>
 <tr>
@@ -565,7 +703,13 @@
 <sup>旅馆经营</sup><br>
 <sup><a href="games/cloudbell.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/thumbs/skywick.jpg" alt="Skywick" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wicklight-play.vercel.app/lab/skywick/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skywick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lcmjmc/status/2131522563998146913">@lcmjmc</a></sup><br>
+<sup>灯笼飞行</sup><br>
+<sup><a href="games/skywick.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -573,7 +717,7 @@
 
 ## 冒险与解谜
 
-59 款游戏
+67 款游戏
 
 <table>
 <tr>
@@ -1028,6 +1172,69 @@
 <sup>氛围横版游戏</sup><br>
 <sup><a href="games/lumbre.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://games.tslop.org/slopwater/"><img src="assets/thumbs/slopwater.jpg" alt="Slopwater" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.tslop.org/slopwater/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slopwater&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/theo/status/2131472985521607127">@theo</a></sup><br>
+<sup>潜艇探索</sup><br>
+<sup><a href="games/slopwater.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.tslop.org/bellmore/"><img src="assets/thumbs/bellmore.jpg" alt="Bellmore" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.tslop.org/bellmore/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bellmore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/theo/status/2131600272317468776">@theo</a></sup><br>
+<sup>开放世界寻铃</sup><br>
+<sup><a href="games/bellmore.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/thumbs/whisker-bay.jpg" alt="Whisker Bay" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://play.blcnyy.dev/whisker-bay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Whisker Bay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/BLCNYY/status/2131511491702518091">@BLCNYY</a></sup><br>
+<sup>开放世界猫咪冒险</sup><br>
+<sup><a href="games/whisker-bay.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
+<sup>休闲村庄探索</sup><br>
+<sup><a href="games/koharu-village.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ducksphere.com/game/duck-simulator"><img src="assets/thumbs/duck-simulator.jpg" alt="Duck Simulator" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ducksphere.com/game/duck-simulator"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duck Simulator&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/validatedev/status/2131542126462751098">@validatedev</a></sup><br>
+<sup>鸭子探索</sup><br>
+<sup><a href="games/duck-simulator.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/thumbs/the-wandering-house.jpg" alt="The Wandering House" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://patch.gg/blendi/the-wandering-house"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Wandering House&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/BlendiByl/status/2131625330167402954">@BlendiByl</a></sup><br>
+<sup>行走房屋探索</sup><br>
+<sup><a href="games/the-wandering-house.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://again-the-pelican-test.vercel.app/"><img src="assets/thumbs/again-the-pelican-test.jpg" alt="AGAIN. The Pelican Test" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://again-the-pelican-test.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AGAIN. The Pelican Test&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/PikoCosmicPanda/status/2131619270828454092">@PikoCosmicPanda</a></sup><br>
+<sup>3D 恐怖</sup><br>
+<sup><a href="games/again-the-pelican-test.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://juanelo.com.mx/"><img src="assets/thumbs/orbita-53.jpg" alt="Órbita 53" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://juanelo.com.mx/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Órbita 53&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JuaneloM53/status/2131653700514882016">@JuaneloM53</a></sup><br>
+<sup>太空飞行剧情</sup><br>
+<sup><a href="games/orbita-53.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1108,7 +1315,7 @@
 
 ## 动作游戏
 
-69 款游戏
+71 款游戏
 
 <table>
 <tr>
@@ -1640,6 +1847,23 @@
 <sup><a href="games/brick-siege.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/thumbs/aftershock.jpg" alt="Aftershock" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aftershock&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/mattshumer_/status/2131474253505573013">@mattshumer_</a></sup><br>
+<sup>破坏沙盒</sup><br>
+<sup><a href="games/aftershock.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/thumbs/mochi-matsuri.jpg" alt="Mochi Matsuri" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.aigameshare.com/games/mochi-matsuri-taiko-rhythm-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mochi Matsuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_nilni/status/2131558789879136442">@_nilni</a></sup><br>
+<sup>太鼓节奏</sup><br>
+<sup><a href="games/mochi-matsuri.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
@@ -1804,7 +2028,7 @@
 
 ## 竞速游戏
 
-19 款游戏
+20 款游戏
 
 <table>
 <tr>
@@ -1953,7 +2177,13 @@
 <sup>俯视角方程式赛车</sup><br>
 <sup><a href="https://github.com/antodippo/g-race">源码</a> · <a href="games/g-race.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/thumbs/jozi-rush.jpg" alt="Jozi Rush" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jozi-rush-by-thami.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jozi Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thami_tsa/status/2131589720597807214">@thami_tsa</a></sup><br>
+<sup>小巴出租车驾驶</sup><br>
+<sup><a href="games/jozi-rush.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2179,7 +2409,7 @@
 
 ## 收录说明
 
-收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。255 款里有 233 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
+收录用 AI 开发的原创新游戏和可玩原型，大多出自个人和小团队，商业和闭源作品也收。只有作者、游戏页面或所用的开发平台公开说明用了 AI，或作者仓库的提交署名里有 AI 合作者，才会收录。一款游戏实际是怎么做出来的，外人无从核实，能核实的是公开的说明。270 款里有 248 款点开就能在浏览器里玩，其余在 Steam 上，或需要下载、自行运行或构建。每款都核对过作者、试玩／商店／下载或源码入口，以及真实的游戏画面。克隆、同人重制和旧作移植不作为原创游戏收录。作者说明了所用 AI 模型的，详情页会写出。
 
 标为“需下载”和“自行运行或构建”的游戏，本合集没有下载、运行或做过安全检查。请只从作者的官方链接获取，自行判断是否可信。
 
