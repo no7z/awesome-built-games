@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>293</b> games · <b>11</b> genres</p>
+<p align="center"><b>302</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 34 · <a href="#genre-simulation">Simulation</a> 39 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 69 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 75 · <a href="#genre-strategy">Strategy</a> 20 · <a href="#genre-racing">Racing</a> 21 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 6 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 35 · <a href="#genre-simulation">Simulation</a> 39 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 72 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 79 · <a href="#genre-strategy">Strategy</a> 20 · <a href="#genre-racing">Racing</a> 22 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 3 · <a href="#genre-fighting">Fighting</a> 6 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,14 +31,21 @@
 <sup><a href="games/riftfall.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://bloodswarm-8.gallantaloha16.chatgpt.site/"><img src="assets/thumbs/bloodswarm.jpg" alt="Bloodswarm — Outpost 07" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bloodswarm-8.gallantaloha16.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bloodswarm — Outpost 07&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/YuriKushch/status/2131879749312262429">@YuriKushch</a></sup><br>
+<sup>3D horde shooter</sup><br>
+<sup><a href="games/bloodswarm.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass/"><img src="assets/thumbs/jeep-pass.jpg" alt="Jeep Pass" title="Play in browser" width="100%"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jeep Pass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/prasenx/status/2131745326801498354">@prasenx</a></sup><br>
 <sup>3D driving</sup><br>
 <sup><a href="https://github.com/StarKnightt/jeep-pass">Source</a> · <a href="games/jeep-pass.md">Details</a> · GPT-6.3 Astra +1</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="assets/thumbs/konbini.jpg" alt="Konbini" title="Play in browser" width="100%"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Konbini&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,6 +60,8 @@
 <sup>Train simulator</sup><br>
 <sup><a href="games/metro-paris.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="Play in browser" width="100%"></a><br>
 <b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,8 +69,6 @@
 <sup>Ski resort tycoon</sup><br>
 <sup><a href="games/summit-valley.md">Details</a> · Astra 6.3</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/thumbs/afterlight-piscine.jpg" alt="Afterlight · Piscine des Ormes" title="Play in browser" width="100%"></a><br>
 <b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterlight · Piscine des Ormes&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -70,11 +77,66 @@
 <sup><a href="games/afterlight-piscine.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/thumbs/islands-sunward.jpg" alt="Islands" title="Play in browser" width="100%"></a><br>
+<b><a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Islands&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/SamJB1234/status/2131868746948165796">@SamJB1234</a></sup><br>
+<sup>3D sailing and island exploration</sup><br>
+<sup><a href="games/islands-sunward.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hampi.geekylax.store/"><img src="assets/thumbs/hampi-1520.jpg" alt="Hampi 1520 · The Vittala Bazaar" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hampi.geekylax.store/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hampi 1520 · The Vittala Bazaar&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/geekylax/status/2131871722077138976">@geekylax</a></sup><br>
+<sup>Historical hidden-object exploration</sup><br>
+<sup><a href="games/hampi-1520.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dannyhand.us/lettersphere/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dannyhand.us/lettersphere/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/dannyhand/Lettersphere">@dannyhand</a></sup><br>
+<sup>Word crossword puzzle</sup><br>
+<sup><a href="https://github.com/dannyhand/Lettersphere">Source</a> · <a href="games/lettersphere.md">Details</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/thumbs/keyboard-skies.jpg" alt="Keyboard Skies" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Keyboard Skies&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">@kevin_t_ngo</a></sup><br>
 <sup>3D platform runner</sup><br>
 <sup><a href="https://github.com/kevintngo/keyboard-skies">Source</a> · <a href="games/keyboard-skies.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://keyfloow.netlify.app/"><img src="assets/thumbs/keyflow.jpg" alt="KEYFLOW" title="Play in browser" width="100%"></a><br>
+<b><a href="https://keyfloow.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KEYFLOW&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hassanhorbane/status/2131917626687336501">@hassanhorbane</a></sup><br>
+<sup>Typing arcade</sup><br>
+<sup><a href="games/keyflow.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://hiloki.ai/fall/"><img src="assets/thumbs/hiloki-fall.jpg" alt="Universal Fall" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hiloki.ai/fall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Universal Fall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lokichris2046/status/2131917015191560285">@lokichris2046</a></sup><br>
+<sup>Black hole arcade</sup><br>
+<sup><a href="games/hiloki-fall.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://umbraverde-iii.up.railway.app/"><img src="assets/thumbs/eldra.jpg" alt="ELDRA" title="Play in browser" width="100%"></a><br>
+<b><a href="https://umbraverde-iii.up.railway.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ELDRA&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/wetbaes/status/2131921273370366258">@wetbaes</a></sup><br>
+<sup>Lane defense action</sup><br>
+<sup><a href="games/eldra.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skbenni.github.io/pixel-fight/"><img src="assets/thumbs/pixel-fighter.jpg" alt="Pixel Fighter" title="Play in browser" width="100%"></a><br>
+<b><a href="https://skbenni.github.io/pixel-fight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pixel Fighter&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/skbenni/pixel-fight">@skbenni</a></sup><br>
+<sup>Pixel-art melee wave fighter</sup><br>
+<sup><a href="https://github.com/skbenni/pixel-fight">Source</a> · <a href="games/pixel-fighter.md">Details</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/thumbs/japan-municipalities.jpg" alt="Japan Municipality Conquest" title="Play in browser" width="100%"></a><br>
@@ -83,14 +145,21 @@
 <sup>Map strategy simulation</sup><br>
 <sup><a href="games/japan-municipalities.md">Details</a> · Claude +1</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://afterburn-racing.vercel.app/"><img src="assets/thumbs/afterburn-racing.jpg" alt="Afterburn" title="Play in browser" width="100%"></a><br>
 <b><a href="https://afterburn-racing.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterburn&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/akshdeeps_001/status/2131787642203451597">@akshdeeps_001</a></sup><br>
 <sup>Rocket car racing</sup><br>
 <sup><a href="games/afterburn-racing.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/thumbs/iron-run.jpg" alt="Iron Run" title="Play in browser" width="100%"></a><br>
+<b><a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Iron Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thami_tsa/status/2131886829842681861">@thami_tsa</a></sup><br>
+<sup>Multiplayer combat racing</sup><br>
+<sup><a href="games/iron-run.md">Details</a> · ChatGPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cxkki.github.io/pusula-arena/"><img src="assets/thumbs/pusula-arena.jpg" alt="Pusula Arena" title="Play in browser" width="100%"></a><br>
@@ -107,7 +176,7 @@
 
 ## Shooters
 
-34 games
+35 games
 
 <table>
 <tr>
@@ -371,7 +440,13 @@
 <sup>Sci-fi wave shooter</sup><br>
 <sup><a href="games/riftfall.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://bloodswarm-8.gallantaloha16.chatgpt.site/"><img src="assets/thumbs/bloodswarm.jpg" alt="Bloodswarm — Outpost 07" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bloodswarm-8.gallantaloha16.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bloodswarm — Outpost 07&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/YuriKushch/status/2131879749312262429">@YuriKushch</a></sup><br>
+<sup>3D horde shooter</sup><br>
+<sup><a href="games/bloodswarm.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -688,7 +763,7 @@
 
 ## Adventure & puzzles
 
-69 games
+72 games
 
 <table>
 <tr>
@@ -1220,6 +1295,29 @@
 <sup><a href="games/afterlight-piscine.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/thumbs/islands-sunward.jpg" alt="Islands" title="Play in browser" width="100%"></a><br>
+<b><a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Islands&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/SamJB1234/status/2131868746948165796">@SamJB1234</a></sup><br>
+<sup>3D sailing and island exploration</sup><br>
+<sup><a href="games/islands-sunward.md">Details</a> · Astra 6.3</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://hampi.geekylax.store/"><img src="assets/thumbs/hampi-1520.jpg" alt="Hampi 1520 · The Vittala Bazaar" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hampi.geekylax.store/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hampi 1520 · The Vittala Bazaar&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/geekylax/status/2131871722077138976">@geekylax</a></sup><br>
+<sup>Historical hidden-object exploration</sup><br>
+<sup><a href="games/hampi-1520.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dannyhand.us/lettersphere/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dannyhand.us/lettersphere/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/dannyhand/Lettersphere">@dannyhand</a></sup><br>
+<sup>Word crossword puzzle</sup><br>
+<sup><a href="https://github.com/dannyhand/Lettersphere">Source</a> · <a href="games/lettersphere.md">Details</a> · Claude</sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1298,7 +1396,7 @@
 
 ## Action
 
-75 games
+79 games
 
 <table>
 <tr>
@@ -1876,6 +1974,40 @@
 <sup><a href="https://github.com/kevintngo/keyboard-skies">Source</a> · <a href="games/keyboard-skies.md">Details</a> · Astra 6.3</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://keyfloow.netlify.app/"><img src="assets/thumbs/keyflow.jpg" alt="KEYFLOW" title="Play in browser" width="100%"></a><br>
+<b><a href="https://keyfloow.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KEYFLOW&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/hassanhorbane/status/2131917626687336501">@hassanhorbane</a></sup><br>
+<sup>Typing arcade</sup><br>
+<sup><a href="games/keyflow.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://hiloki.ai/fall/"><img src="assets/thumbs/hiloki-fall.jpg" alt="Universal Fall" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hiloki.ai/fall/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Universal Fall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lokichris2046/status/2131917015191560285">@lokichris2046</a></sup><br>
+<sup>Black hole arcade</sup><br>
+<sup><a href="games/hiloki-fall.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://umbraverde-iii.up.railway.app/"><img src="assets/thumbs/eldra.jpg" alt="ELDRA" title="Play in browser" width="100%"></a><br>
+<b><a href="https://umbraverde-iii.up.railway.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ELDRA&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/wetbaes/status/2131921273370366258">@wetbaes</a></sup><br>
+<sup>Lane defense action</sup><br>
+<sup><a href="games/eldra.md">Details</a> · Astra 6.3</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skbenni.github.io/pixel-fight/"><img src="assets/thumbs/pixel-fighter.jpg" alt="Pixel Fighter" title="Play in browser" width="100%"></a><br>
+<b><a href="https://skbenni.github.io/pixel-fight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pixel Fighter&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/skbenni/pixel-fight">@skbenni</a></sup><br>
+<sup>Pixel-art melee wave fighter</sup><br>
+<sup><a href="https://github.com/skbenni/pixel-fight">Source</a> · <a href="games/pixel-fighter.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
@@ -2046,7 +2178,7 @@
 
 ## Racing
 
-21 games
+22 games
 
 <table>
 <tr>
@@ -2209,6 +2341,17 @@
 <sup>Rocket car racing</sup><br>
 <sup><a href="games/afterburn-racing.md">Details</a> · Astra 6.3</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/thumbs/iron-run.jpg" alt="Iron Run" title="Play in browser" width="100%"></a><br>
+<b><a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Iron Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thami_tsa/status/2131886829842681861">@thami_tsa</a></sup><br>
+<sup>Multiplayer combat racing</sup><br>
+<sup><a href="games/iron-run.md">Details</a> · ChatGPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
