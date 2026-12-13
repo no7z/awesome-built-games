@@ -22,7 +22,7 @@ Sprint across mechanical keyboard keys, jump over chocolate and clear 15 floatin
 
 **AI use**: The creator’s X post says they used fal and Astra 6.3 to make the game.
 
-**Development models**: Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 

@@ -26,7 +26,7 @@
 
 **AI 使用**: 作者 README 写明 AI 结对编程用的是 ChatGPT Codex（Astra 6.2）和 Claude Code（Opus 5.5），游乐场场景和道具用 Blender 建模。
 
-**开发模型**: Opus 5.5、Astra 6.2、Sonnet 5.5
+**开发模型**: Opus 5.5、GPT-6.2 Astra、Sonnet 5.5
 
 **收录**: 2026-12-12
 

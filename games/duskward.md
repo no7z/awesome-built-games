@@ -24,7 +24,7 @@ Face the Cinder Warden one on one in a ring of fire and stone. Mix basic slashes
 
 **AI use**: The creator’s X post says GPT Astra 6.3 rebuilt the combat, effects, camera work and music of their earlier Three.js boss fight.
 
-**Development models**: GPT Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-12
 

@@ -24,7 +24,7 @@ Pick one of 12 armoured vehicles and race on 11 tracks across 15 events, trading
 
 **AI use**: The creator’s X post says they built the multiplayer racer with ChatGPT-6.3 Astra and Three.js in about three hours.
 
-**Development models**: ChatGPT-6.3 Astra
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 

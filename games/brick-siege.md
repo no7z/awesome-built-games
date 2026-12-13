@@ -22,7 +22,7 @@ Aim a slingshot, catapult or cannon at brick fortresses and bring them down unti
 
 **AI use**: The creator’s X post says Claude Fable 5.2 and OpenAI 6 Astra wrote the code and features on the Meshy Agent platform, with procedurally generated level art.
 
-**Development models**: Fable 5.2, GPT 6 Astra
+**Development models**: Fable 5.2, GPT-6 Astra
 
 **Added**: 2026-12-12
 

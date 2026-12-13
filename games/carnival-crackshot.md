@@ -26,7 +26,7 @@ Walk the midway with WASD, step up to the Mallard Lake Gallery and shoot ducks r
 
 **AI use**: The creator’s README names ChatGPT Codex (Astra 6.2) and Claude Code (Opus 5.5) as AI pair programmers; the 3D midway and props were modeled in Blender.
 
-**Development models**: Opus 5.5, Astra 6.2, Sonnet 5.5
+**Development models**: Opus 5.5, GPT-6.2 Astra, Sonnet 5.5
 
 **Added**: 2026-12-12
 

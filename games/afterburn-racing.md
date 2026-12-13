@@ -22,7 +22,7 @@ Race against five rivals on five courses, boosting off ramps and flipping throug
 
 **AI use**: The creator’s X post says Astra 6.3 built the game in Codex in 31 minutes.
 
-**Development models**: Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 
