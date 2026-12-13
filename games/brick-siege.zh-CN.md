@@ -22,7 +22,7 @@
 
 **AI 使用**: 作者在 X 帖子里说代码和功能由 Claude Fable 5.2 和 OpenAI 6 Astra 编写，在 Meshy Agent 平台上制作，关卡美术为程序生成。
 
-**开发模型**: Fable 5.2、GPT 6 Astra
+**开发模型**: Fable 5.2、GPT-6 Astra
 
 **收录**: 2026-12-12
 

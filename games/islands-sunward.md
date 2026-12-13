@@ -26,7 +26,7 @@ Walk a low-poly beach, then take the helm of a small sailboat and head out over 
 
 **AI use**: The creator’s X post says they built the island exploration game from scratch in 12 hours with Astra 6.3 and three.js.
 
-**Development models**: Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 

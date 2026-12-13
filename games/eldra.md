@@ -24,7 +24,7 @@ Hold the wall of a sacred forest as enemies push down four paths. Two modes let 
 
 **AI use**: The creator’s X post says Astra 6.3 made the game from scratch over 12 hours of iterations, including its physics engine.
 
-**Development models**: Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 

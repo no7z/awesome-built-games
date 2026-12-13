@@ -22,7 +22,7 @@ Lay out ski runs and lifts across a mountain, then watch individual skiers, each
 
 **AI use**: The creator’s X post says they asked Astra 6.3 to make a tycoon game and it produced Summit Valley.
 
-**Development models**: Astra 6.3
+**Development models**: GPT-6.3 Astra
 
 **Added**: 2026-12-13
 
