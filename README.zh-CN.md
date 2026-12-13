@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>302</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>311</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 35 · <a href="#genre-simulation">模拟游戏</a> 39 · <a href="#genre-adventure">冒险与解谜</a> 72 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 79 · <a href="#genre-strategy">策略游戏</a> 20 · <a href="#genre-racing">竞速游戏</a> 22 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 3 · <a href="#genre-fighting">格斗游戏</a> 6 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 37 · <a href="#genre-simulation">模拟游戏</a> 41 · <a href="#genre-adventure">冒险与解谜</a> 74 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 80 · <a href="#genre-strategy">策略游戏</a> 21 · <a href="#genre-racing">竞速游戏</a> 23 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 3 · <a href="#genre-fighting">格斗游戏</a> 6 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -40,12 +40,28 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://dead-orbit-kepler-9.squat.chatgpt.site"><img src="assets/thumbs/dead-orbit-kepler-9.jpg" alt="DEAD ORBIT • Kepler-9" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dead-orbit-kepler-9.squat.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DEAD ORBIT • Kepler-9&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_jaike_/status/2131950154513096873">@_jaike_</a></sup><br>
+<sup>波次生存射击</sup><br>
+<sup><a href="games/dead-orbit-kepler-9.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomlee2013.github.io/last-train-0317/"><img src="assets/thumbs/last-train-0317.jpg" alt="尸潮 · 最后一班地铁" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://tomlee2013.github.io/last-train-0317/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尸潮 · 最后一班地铁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lixf888/status/2132047471564206338">@lixf888</a></sup><br>
+<sup>第一人称丧尸生存射击</sup><br>
+<sup><a href="games/last-train-0317.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass/"><img src="assets/thumbs/jeep-pass.jpg" alt="Jeep Pass" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jeep Pass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/prasenx/status/2131745326801498354">@prasenx</a></sup><br>
 <sup>3D 驾驶</sup><br>
 <sup><a href="https://github.com/StarKnightt/jeep-pass">源码</a> · <a href="games/jeep-pass.zh-CN.md">详情</a> · GPT-6.3 Astra +1</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="assets/thumbs/konbini.jpg" alt="Konbini" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Konbini&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,14 +76,28 @@
 <sup>列车模拟</sup><br>
 <sup><a href="games/metro-paris.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/nateliason/status/2131740942574973122">@nateliason</a></sup><br>
 <sup>滑雪场经营</sup><br>
 <sup><a href="games/summit-valley.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://johnsontamiwt.github.io/pelican-hk/"><img src="assets/thumbs/pelican-round-hong-kong.jpg" alt="塘鵝環遊香港" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://johnsontamiwt.github.io/pelican-hk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塘鵝環遊香港&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TamJohn20765624/status/2131986449931338227">@TamJohn20765624</a></sup><br>
+<sup>3D 骑行观光</sup><br>
+<sup><a href="games/pelican-round-hong-kong.zh-CN.md">详情</a> · Opus</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://riptide-freedive.zhanshi-wang.chatgpt.site/"><img src="assets/thumbs/riptide-freedive.jpg" alt="Riptide" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://riptide-freedive.zhanshi-wang.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Riptide&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/zswang24/status/2131552384514204114">@zswang24</a></sup><br>
+<sup>自由潜水探索</sup><br>
+<sup><a href="games/riptide-freedive.zh-CN.md">详情</a> · astra 6.3</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/thumbs/afterlight-piscine.jpg" alt="Afterlight · Piscine des Ormes" title="浏览器直接玩" width="100%"></a><br>
@@ -76,6 +106,8 @@
 <sup>3D 探索</sup><br>
 <sup><a href="games/afterlight-piscine.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/thumbs/islands-sunward.jpg" alt="Islands" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://islands-sunward.samjb.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Islands&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,8 +115,6 @@
 <sup>3D 航海与海岛探索</sup><br>
 <sup><a href="games/islands-sunward.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hampi.geekylax.store/"><img src="assets/thumbs/hampi-1520.jpg" alt="Hampi 1520 · The Vittala Bazaar" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://hampi.geekylax.store/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hampi 1520 · The Vittala Bazaar&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -98,6 +128,22 @@
 <sup>by <a href="https://github.com/dannyhand/Lettersphere">@dannyhand</a></sup><br>
 <sup>填字拼词</sup><br>
 <sup><a href="https://github.com/dannyhand/Lettersphere">源码</a> · <a href="games/lettersphere.zh-CN.md">详情</a> · Claude</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.jschoeny.com/sunbreak"><img src="assets/thumbs/sunbreak.jpg" alt="Sunbreak" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.jschoeny.com/sunbreak"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunbreak&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JaredSchoeny/status/2131956935729856928">@JaredSchoeny</a></sup><br>
+<sup>每日卡牌算术谜题</sup><br>
+<sup><a href="games/sunbreak.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nuromirzak.github.io/find-the-usb/"><img src="assets/thumbs/find-the-usb.jpg" alt="Find the USB Before the Demo" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nuromirzak.github.io/find-the-usb/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Find the USB Before the Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/nuromirzak/find-the-usb">@nuromirzak</a></sup><br>
+<sup>第一人称 3D 推理</sup><br>
+<sup><a href="https://github.com/nuromirzak/find-the-usb">源码</a> · <a href="games/find-the-usb.zh-CN.md">详情</a> · gpt-6.3-astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/keyboard-skies/"><img src="assets/thumbs/keyboard-skies.jpg" alt="Keyboard Skies" title="浏览器直接玩" width="100%"></a><br>
@@ -139,11 +185,27 @@
 <sup><a href="https://github.com/skbenni/pixel-fight">源码</a> · <a href="games/pixel-fighter.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://skyweave.cmwsoftware.workers.dev/"><img src="assets/thumbs/skyweave.jpg" alt="Skyweave" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://skyweave.cmwsoftware.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skyweave&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ChrisWormall/status/2132037393645511046">@ChrisWormall</a></sup><br>
+<sup>单键双龙飞行</sup><br>
+<sup><a href="games/skyweave.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/thumbs/japan-municipalities.jpg" alt="全国市町村征服ゲーム" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://geography-japancities.github.io/japan-game-road-1896/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;全国市町村征服ゲーム&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/PRRDcqZDGb93218/status/2131704825230610757">@PRRDcqZDGb93218</a></sup><br>
 <sup>地图战略模拟</sup><br>
 <sup><a href="games/japan-municipalities.zh-CN.md">详情</a> · Claude +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wildfold.l-cundric.chatgpt.site"><img src="assets/thumbs/wildfold.jpg" alt="Wildfold" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wildfold.l-cundric.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wildfold&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/larsencc/status/2131986026944163879">@larsencc</a></sup><br>
+<sup>地块堆叠风景谜题</sup><br>
+<sup><a href="games/wildfold.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://afterburn-racing.vercel.app/"><img src="assets/thumbs/afterburn-racing.jpg" alt="Afterburn" title="浏览器直接玩" width="100%"></a><br>
@@ -152,14 +214,21 @@
 <sup>火箭赛车</sup><br>
 <sup><a href="games/afterburn-racing.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/thumbs/iron-run.jpg" alt="Iron Run" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://iron-run-motorsport.thami.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Iron Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/thami_tsa/status/2131886829842681861">@thami_tsa</a></sup><br>
 <sup>多人对战赛车</sup><br>
 <sup><a href="games/iron-run.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://linha-de-mare-arcade.hycept.chatgpt.site"><img src="assets/thumbs/nitro-shift-world-tour.jpg" alt="Nitro Shift — World Tour" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://linha-de-mare-arcade.hycept.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nitro Shift — World Tour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/HyCe/status/2132043067167322511">@HyCe</a></sup><br>
+<sup>街机街道赛车</sup><br>
+<sup><a href="games/nitro-shift-world-tour.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cxkki.github.io/pusula-arena/"><img src="assets/thumbs/pusula-arena.jpg" alt="Pusula Arena" title="浏览器直接玩" width="100%"></a><br>
@@ -176,7 +245,7 @@
 
 ## 射击游戏
 
-35 款游戏
+37 款游戏
 
 <table>
 <tr>
@@ -447,6 +516,23 @@
 <sup>3D 尸潮射击</sup><br>
 <sup><a href="games/bloodswarm.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dead-orbit-kepler-9.squat.chatgpt.site"><img src="assets/thumbs/dead-orbit-kepler-9.jpg" alt="DEAD ORBIT • Kepler-9" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dead-orbit-kepler-9.squat.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DEAD ORBIT • Kepler-9&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/_jaike_/status/2131950154513096873">@_jaike_</a></sup><br>
+<sup>波次生存射击</sup><br>
+<sup><a href="games/dead-orbit-kepler-9.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tomlee2013.github.io/last-train-0317/"><img src="assets/thumbs/last-train-0317.jpg" alt="尸潮 · 最后一班地铁" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://tomlee2013.github.io/last-train-0317/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尸潮 · 最后一班地铁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lixf888/status/2132047471564206338">@lixf888</a></sup><br>
+<sup>第一人称丧尸生存射击</sup><br>
+<sup><a href="games/last-train-0317.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -455,7 +541,7 @@
 
 ## 模拟游戏
 
-39 款游戏
+41 款游戏
 
 <table>
 <tr>
@@ -757,13 +843,30 @@
 <sup><a href="games/summit-valley.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://johnsontamiwt.github.io/pelican-hk/"><img src="assets/thumbs/pelican-round-hong-kong.jpg" alt="塘鵝環遊香港" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://johnsontamiwt.github.io/pelican-hk/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塘鵝環遊香港&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TamJohn20765624/status/2131986449931338227">@TamJohn20765624</a></sup><br>
+<sup>3D 骑行观光</sup><br>
+<sup><a href="games/pelican-round-hong-kong.zh-CN.md">详情</a> · Opus</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://riptide-freedive.zhanshi-wang.chatgpt.site/"><img src="assets/thumbs/riptide-freedive.jpg" alt="Riptide" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://riptide-freedive.zhanshi-wang.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Riptide&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/zswang24/status/2131552384514204114">@zswang24</a></sup><br>
+<sup>自由潜水探索</sup><br>
+<sup><a href="games/riptide-freedive.zh-CN.md">详情</a> · astra 6.3</sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## 冒险与解谜
 
-72 款游戏
+74 款游戏
 
 <table>
 <tr>
@@ -1318,6 +1421,23 @@
 <sup><a href="https://github.com/dannyhand/Lettersphere">源码</a> · <a href="games/lettersphere.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.jschoeny.com/sunbreak"><img src="assets/thumbs/sunbreak.jpg" alt="Sunbreak" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.jschoeny.com/sunbreak"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sunbreak&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JaredSchoeny/status/2131956935729856928">@JaredSchoeny</a></sup><br>
+<sup>每日卡牌算术谜题</sup><br>
+<sup><a href="games/sunbreak.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nuromirzak.github.io/find-the-usb/"><img src="assets/thumbs/find-the-usb.jpg" alt="Find the USB Before the Demo" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nuromirzak.github.io/find-the-usb/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Find the USB Before the Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/nuromirzak/find-the-usb">@nuromirzak</a></sup><br>
+<sup>第一人称 3D 推理</sup><br>
+<sup><a href="https://github.com/nuromirzak/find-the-usb">源码</a> · <a href="games/find-the-usb.zh-CN.md">详情</a> · gpt-6.3-astra</sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1396,7 +1516,7 @@
 
 ## 动作游戏
 
-79 款游戏
+80 款游戏
 
 <table>
 <tr>
@@ -2005,7 +2125,13 @@
 <sup>像素近战闯关</sup><br>
 <sup><a href="https://github.com/skbenni/pixel-fight">源码</a> · <a href="games/pixel-fighter.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://skyweave.cmwsoftware.workers.dev/"><img src="assets/thumbs/skyweave.jpg" alt="Skyweave" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://skyweave.cmwsoftware.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Skyweave&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ChrisWormall/status/2132037393645511046">@ChrisWormall</a></sup><br>
+<sup>单键双龙飞行</sup><br>
+<sup><a href="games/skyweave.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2014,7 +2140,7 @@
 
 ## 策略游戏
 
-20 款游戏
+21 款游戏
 
 <table>
 <tr>
@@ -2170,7 +2296,13 @@
 <sup>地图战略模拟</sup><br>
 <sup><a href="games/japan-municipalities.zh-CN.md">详情</a> · Claude +1</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://wildfold.l-cundric.chatgpt.site"><img src="assets/thumbs/wildfold.jpg" alt="Wildfold" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wildfold.l-cundric.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wildfold&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/larsencc/status/2131986026944163879">@larsencc</a></sup><br>
+<sup>地块堆叠风景谜题</sup><br>
+<sup><a href="games/wildfold.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -2178,7 +2310,7 @@
 
 ## 竞速游戏
 
-22 款游戏
+23 款游戏
 
 <table>
 <tr>
@@ -2350,7 +2482,13 @@
 <sup>多人对战赛车</sup><br>
 <sup><a href="games/iron-run.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://linha-de-mare-arcade.hycept.chatgpt.site"><img src="assets/thumbs/nitro-shift-world-tour.jpg" alt="Nitro Shift — World Tour" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://linha-de-mare-arcade.hycept.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nitro Shift — World Tour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/HyCe/status/2132043067167322511">@HyCe</a></sup><br>
+<sup>街机街道赛车</sup><br>
+<sup><a href="games/nitro-shift-world-tour.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
