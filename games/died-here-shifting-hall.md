@@ -1,0 +1,33 @@
+# Died Here: The Shifting Hall
+
+[English](died-here-shifting-hall.md) | [简体中文](died-here-shifting-hall.zh-CN.md)
+
+[← All games](../README.md) · Action
+
+<img src="../assets/screenshots/died-here-shifting-hall.jpg" alt="Died Here: The Shifting Hall" width="760">
+
+Cross a haunted hall three times while the floor moves and your ghost keeps jumping where the gaps used to be.
+
+Run right across a one-screen haunted hall and jump the gaps, three crossings in a row. Each time the floor rearranges, while a ghost replays your previous run and leaps exactly where the old holes were, tempting you to follow it in; each hall also hides an optional star.
+
+**Creator**: [Quang Trung Nguyen (trungpro5398)](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
+
+**Run**: Open the web challenge in a desktop or phone browser.
+
+**Controls**: Keyboard, touch · Playable on phones
+
+**Status**: Full release
+
+**Price**: Free
+
+**Players**: Single-player
+
+**AI use**: The developer’s submission, written by Codex on the developer’s behalf, says Codex wrote most of the JavaScript, including the ghost replay; the art comes from the developer’s iOS game.
+
+**Added**: 2026-12-14
+
+[Play](https://diedhere-ak6.pages.dev/play)
+
+---
+
+Games, screenshots, trademarks and linked projects retain their own rights; see [NOTICE.md](../NOTICE.md).
