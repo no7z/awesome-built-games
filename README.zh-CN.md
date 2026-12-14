@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>325</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>336</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 40 · <a href="#genre-simulation">模拟游戏</a> 43 · <a href="#genre-adventure">冒险与解谜</a> 77 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 83 · <a href="#genre-strategy">策略游戏</a> 22 · <a href="#genre-racing">竞速游戏</a> 23 · <a href="#genre-role-playing">角色扮演游戏</a> 17 · <a href="#genre-sports">体育游戏</a> 5 · <a href="#genre-fighting">格斗游戏</a> 6 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 41 · <a href="#genre-simulation">模拟游戏</a> 44 · <a href="#genre-adventure">冒险与解谜</a> 81 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 84 · <a href="#genre-strategy">策略游戏</a> 22 · <a href="#genre-racing">竞速游戏</a> 25 · <a href="#genre-role-playing">角色扮演游戏</a> 18 · <a href="#genre-sports">体育游戏</a> 5 · <a href="#genre-fighting">格斗游戏</a> 7 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -40,6 +40,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/thumbs/hamburger-hill.jpg" alt="Hamburger Hill" title="需下载" width="100%"></a><br>
+<b><a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hamburger Hill&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://weswaregames.itch.io/hamburger-hill">@weswaregames</a></sup><br>
+<sup>带战役地图的复古军事射击</sup><br>
+<sup><a href="games/hamburger-hill.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://changfeng-guizang.op7418.chatgpt.site/"><img src="assets/thumbs/longwind.jpg" alt="长风 · 云海飞行" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://changfeng-guizang.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;长风 · 云海飞行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/op7418/status/2132077646934888751">@op7418</a></sup><br>
@@ -53,6 +60,15 @@
 <sup>神话飞行模拟</sup><br>
 <sup><a href="games/asgard-sunwing.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/thumbs/dear-santa-again.jpg" alt="Dear Santa, Again" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dear Santa, Again&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Mahavishnu-g/dear-Santa-again">@Mahavishnu-g</a></sup><br>
+<sup>道德抉择桌面游戏</sup><br>
+<sup><a href="https://github.com/Mahavishnu-g/dear-Santa-again">源码</a> · <a href="games/dear-santa-again.zh-CN.md">详情</a> · Claude</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://lahore1675.com/"><img src="assets/thumbs/lahore-1675.jpg" alt="Explore 1675 Lahore" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://lahore1675.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Explore 1675 Lahore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,8 +76,6 @@
 <sup>3D 历史城市探索</sup><br>
 <sup><a href="games/lahore-1675.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hoshizuri.pages.dev/"><img src="assets/thumbs/hoshizuri.jpg" alt="星釣り" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://hoshizuri.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星釣り&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,12 +83,44 @@
 <sup>像素风钓鱼收集</sup><br>
 <sup><a href="games/hoshizuri.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tourmaline-longma-9c697c.netlify.app/"><img src="assets/thumbs/midnight-library.jpg" alt="真夜中の古図書館" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://tourmaline-longma-9c697c.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;真夜中の古図書館&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Yuu_game0412/status/2132078535976386800">@Yuu_game0412</a></sup><br>
 <sup>2D 密室解谜冒险</sup><br>
 <sup><a href="games/midnight-library.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://consuljt.github.io/AI-game/"><img src="assets/thumbs/dai-xin-shang-xiang.jpg" alt="带薪上香" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://consuljt.github.io/AI-game/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;带薪上香&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ConsulJT/AI-game">@ConsulJT</a></sup><br>
+<sup>3D 寺庙探索</sup><br>
+<sup><a href="https://github.com/ConsulJT/AI-game">源码</a> · <a href="games/dai-xin-shang-xiang.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/thumbs/lelan-des-etoiles.jpg" alt="L’Élan des Étoiles — The Christmas Starlight" title="需下载" width="100%"></a><br>
+<b><a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;L’Élan des Étoiles — The Christmas Starlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight">@unilabe-fr</a></sup><br>
+<sup>温馨圣诞平台跳跃</sup><br>
+<sup><a href="games/lelan-des-etoiles.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.algobear.ai/veyra"><img src="assets/thumbs/veyra-singing-isles.jpg" alt="Veyra: The Singing Isles" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.algobear.ai/veyra"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Veyra: The Singing Isles&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/rahilbhansali/status/2132383217286013312">@rahilbhansali</a></sup><br>
+<sup>骑龙飞行探索</sup><br>
+<sup><a href="games/veyra-singing-isles.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/thumbs/kowloon-1989.jpg" alt="九龍寨城" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九龍寨城&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">@VIBEQUIRKLABS</a></sup><br>
+<sup>第一人称恐怖</sup><br>
+<sup><a href="https://github.com/Nailai-AI-DLL/kowloon">源码</a> · <a href="games/kowloon-1989.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ralf1108.github.io/CouchFight/"><img src="assets/thumbs/couchfight.jpg" alt="CouchFight" title="浏览器直接玩" width="100%"></a><br>
@@ -100,14 +146,44 @@
 <sup><a href="games/died-here-shifting-hall.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/tomastech_/status/2132379825801441613">@tomastech_</a></sup><br>
+<sup>圣诞飞行街机</sup><br>
+<sup><a href="https://github.com/tomastech/starlight-sleigh">源码</a> · <a href="games/starlight-sleigh.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://playsigilborn.com/"><img src="assets/thumbs/sigilborn.jpg" alt="Sigilborn" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://playsigilborn.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sigilborn&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Espenopdahl/status/2132232972279636121">@Espenopdahl</a></sup><br>
 <sup>3D 自走棋</sup><br>
 <sup><a href="games/sigilborn.zh-CN.md">详情</a> · Gemini 4 Neon</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/thumbs/midnight-shift.jpg" alt="Midnight Shift" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Shift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/zhenzhenliu-propel/midnight-shift">@zhenzhenliu-propel</a></sup><br>
+<sup>夜间街道竞速与漂移</sup><br>
+<sup><a href="https://github.com/zhenzhenliu-propel/midnight-shift">源码</a> · <a href="games/midnight-shift.zh-CN.md">详情</a> · GPT-6.2 Astra +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://roadsterflygame.com"><img src="assets/thumbs/roadster-fly.jpg" alt="Roadster Fly" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://roadsterflygame.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roadster Fly&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ajaymaurya18329/status/2132297089791283255">@ajaymaurya18329</a></sup><br>
+<sup>汽车特技</sup><br>
+<sup><a href="games/roadster-fly.zh-CN.md">详情</a> · Claude</sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/thumbs/yohon-bound-souls.jpg" alt="妖魂 Yohon" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;妖魂 Yohon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup">@ugiomin31-ops</a></sup><br>
+<sup>横版武侠网络角色扮演</sup><br>
+<sup><a href="games/yohon-bound-souls.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://8bitgentleman.github.io/powderline/"><img src="assets/thumbs/powderline.jpg" alt="Powderline" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://8bitgentleman.github.io/powderline/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Powderline&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +198,16 @@
 <sup>3D 街头篮球</sup><br>
 <sup><a href="games/shotmaker.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/thumbs/rexblade.jpg" alt="Rexblade" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rexblade&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/gadi_neelesh/status/2132376770200645834">@gadi_neelesh</a></sup><br>
+<sup>持剑对决霸王龙</sup><br>
+<sup><a href="games/rexblade.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -130,7 +216,7 @@
 
 ## 射击游戏
 
-40 款游戏
+41 款游戏
 
 <table>
 <tr>
@@ -440,7 +526,13 @@
 <sup>第三人称竞技场射击</sup><br>
 <sup><a href="games/obelisk-arena.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/thumbs/hamburger-hill.jpg" alt="Hamburger Hill" title="需下载" width="100%"></a><br>
+<b><a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hamburger Hill&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://weswaregames.itch.io/hamburger-hill">@weswaregames</a></sup><br>
+<sup>带战役地图的复古军事射击</sup><br>
+<sup><a href="games/hamburger-hill.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -449,7 +541,7 @@
 
 ## 模拟游戏
 
-43 款游戏
+44 款游戏
 
 <table>
 <tr>
@@ -782,7 +874,13 @@
 <sup>神话飞行模拟</sup><br>
 <sup><a href="games/asgard-sunwing.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/thumbs/dear-santa-again.jpg" alt="Dear Santa, Again" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dear Santa, Again&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Mahavishnu-g/dear-Santa-again">@Mahavishnu-g</a></sup><br>
+<sup>道德抉择桌面游戏</sup><br>
+<sup><a href="https://github.com/Mahavishnu-g/dear-Santa-again">源码</a> · <a href="games/dear-santa-again.zh-CN.md">详情</a> · Claude</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -791,7 +889,7 @@
 
 ## 冒险与解谜
 
-77 款游戏
+81 款游戏
 
 <table>
 <tr>
@@ -1384,7 +1482,36 @@
 <sup>2D 密室解谜冒险</sup><br>
 <sup><a href="games/midnight-library.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://consuljt.github.io/AI-game/"><img src="assets/thumbs/dai-xin-shang-xiang.jpg" alt="带薪上香" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://consuljt.github.io/AI-game/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;带薪上香&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ConsulJT/AI-game">@ConsulJT</a></sup><br>
+<sup>3D 寺庙探索</sup><br>
+<sup><a href="https://github.com/ConsulJT/AI-game">源码</a> · <a href="games/dai-xin-shang-xiang.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/thumbs/lelan-des-etoiles.jpg" alt="L’Élan des Étoiles — The Christmas Starlight" title="需下载" width="100%"></a><br>
+<b><a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;L’Élan des Étoiles — The Christmas Starlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight">@unilabe-fr</a></sup><br>
+<sup>温馨圣诞平台跳跃</sup><br>
+<sup><a href="games/lelan-des-etoiles.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://games.algobear.ai/veyra"><img src="assets/thumbs/veyra-singing-isles.jpg" alt="Veyra: The Singing Isles" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.algobear.ai/veyra"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Veyra: The Singing Isles&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/rahilbhansali/status/2132383217286013312">@rahilbhansali</a></sup><br>
+<sup>骑龙飞行探索</sup><br>
+<sup><a href="games/veyra-singing-isles.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/thumbs/kowloon-1989.jpg" alt="九龍寨城" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九龍寨城&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">@VIBEQUIRKLABS</a></sup><br>
+<sup>第一人称恐怖</sup><br>
+<sup><a href="https://github.com/Nailai-AI-DLL/kowloon">源码</a> · <a href="games/kowloon-1989.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -1464,7 +1591,7 @@
 
 ## 动作游戏
 
-83 款游戏
+84 款游戏
 
 <table>
 <tr>
@@ -2103,7 +2230,13 @@
 <sup>整蛊平台跳跃挑战</sup><br>
 <sup><a href="games/died-here-shifting-hall.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/tomastech_/status/2132379825801441613">@tomastech_</a></sup><br>
+<sup>圣诞飞行街机</sup><br>
+<sup><a href="https://github.com/tomastech/starlight-sleigh">源码</a> · <a href="games/starlight-sleigh.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -2292,7 +2425,7 @@
 
 ## 竞速游戏
 
-23 款游戏
+25 款游戏
 
 <table>
 <tr>
@@ -2471,6 +2604,23 @@
 <sup>街机街道赛车</sup><br>
 <sup><a href="games/nitro-shift-world-tour.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/thumbs/midnight-shift.jpg" alt="Midnight Shift" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Shift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/zhenzhenliu-propel/midnight-shift">@zhenzhenliu-propel</a></sup><br>
+<sup>夜间街道竞速与漂移</sup><br>
+<sup><a href="https://github.com/zhenzhenliu-propel/midnight-shift">源码</a> · <a href="games/midnight-shift.zh-CN.md">详情</a> · GPT-6.2 Astra +2</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://roadsterflygame.com"><img src="assets/thumbs/roadster-fly.jpg" alt="Roadster Fly" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://roadsterflygame.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roadster Fly&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ajaymaurya18329/status/2132297089791283255">@ajaymaurya18329</a></sup><br>
+<sup>汽车特技</sup><br>
+<sup><a href="games/roadster-fly.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2479,7 +2629,7 @@
 
 ## 角色扮演游戏
 
-17 款游戏
+18 款游戏
 
 <table>
 <tr>
@@ -2612,7 +2762,13 @@
 <sup>ASCII 字符地牢</sup><br>
 <sup><a href="https://github.com/foraiag/when-the-mountain-calls">源码</a> · <a href="games/when-the-mountain-calls.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/thumbs/yohon-bound-souls.jpg" alt="妖魂 Yohon" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;妖魂 Yohon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup">@ugiomin31-ops</a></sup><br>
+<sup>横版武侠网络角色扮演</sup><br>
+<sup><a href="games/yohon-bound-souls.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2669,7 +2825,7 @@
 
 ## 格斗游戏
 
-6 款游戏
+7 款游戏
 
 <table>
 <tr>
@@ -2717,6 +2873,17 @@
 <sup>3D 海盗格斗</sup><br>
 <sup><a href="https://github.com/cxkki/pusula-arena">源码</a> · <a href="games/pusula-arena.zh-CN.md">详情</a> · GPT-6</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/thumbs/rexblade.jpg" alt="Rexblade" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rexblade&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/gadi_neelesh/status/2132376770200645834">@gadi_neelesh</a></sup><br>
+<sup>持剑对决霸王龙</sup><br>
+<sup><a href="games/rexblade.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
