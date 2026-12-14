@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>325</b> games · <b>11</b> genres</p>
+<p align="center"><b>336</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 40 · <a href="#genre-simulation">Simulation</a> 43 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 77 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 83 · <a href="#genre-strategy">Strategy</a> 22 · <a href="#genre-racing">Racing</a> 23 · <a href="#genre-role-playing">Role-playing</a> 17 · <a href="#genre-sports">Sports</a> 5 · <a href="#genre-fighting">Fighting</a> 6 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 41 · <a href="#genre-simulation">Simulation</a> 44 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 81 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 84 · <a href="#genre-strategy">Strategy</a> 22 · <a href="#genre-racing">Racing</a> 25 · <a href="#genre-role-playing">Role-playing</a> 18 · <a href="#genre-sports">Sports</a> 5 · <a href="#genre-fighting">Fighting</a> 7 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -40,6 +40,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/thumbs/hamburger-hill.jpg" alt="Hamburger Hill" title="Download" width="100%"></a><br>
+<b><a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hamburger Hill&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://weswaregames.itch.io/hamburger-hill">@weswaregames</a></sup><br>
+<sup>Retro military FPS with campaign map</sup><br>
+<sup><a href="games/hamburger-hill.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://changfeng-guizang.op7418.chatgpt.site/"><img src="assets/thumbs/longwind.jpg" alt="Longwind" title="Play in browser" width="100%"></a><br>
 <b><a href="https://changfeng-guizang.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Longwind&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/op7418/status/2132077646934888751">@op7418</a></sup><br>
@@ -53,6 +60,15 @@
 <sup>Mythic flying sim</sup><br>
 <sup><a href="games/asgard-sunwing.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/thumbs/dear-santa-again.jpg" alt="Dear Santa, Again" title="Play in browser" width="100%"></a><br>
+<b><a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dear Santa, Again&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Mahavishnu-g/dear-Santa-again">@Mahavishnu-g</a></sup><br>
+<sup>Moral desk game</sup><br>
+<sup><a href="https://github.com/Mahavishnu-g/dear-Santa-again">Source</a> · <a href="games/dear-santa-again.md">Details</a> · Claude</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://lahore1675.com/"><img src="assets/thumbs/lahore-1675.jpg" alt="Explore 1675 Lahore" title="Play in browser" width="100%"></a><br>
 <b><a href="https://lahore1675.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Explore 1675 Lahore&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,8 +76,6 @@
 <sup>3D historical exploration</sup><br>
 <sup><a href="games/lahore-1675.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hoshizuri.pages.dev/"><img src="assets/thumbs/hoshizuri.jpg" alt="Hoshizuri" title="Play in browser" width="100%"></a><br>
 <b><a href="https://hoshizuri.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hoshizuri&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,12 +83,44 @@
 <sup>Pixel-art fishing collection</sup><br>
 <sup><a href="games/hoshizuri.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tourmaline-longma-9c697c.netlify.app/"><img src="assets/thumbs/midnight-library.jpg" alt="Midnight Library" title="Play in browser" width="100%"></a><br>
 <b><a href="https://tourmaline-longma-9c697c.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Library&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Yuu_game0412/status/2132078535976386800">@Yuu_game0412</a></sup><br>
 <sup>2D escape adventure</sup><br>
 <sup><a href="games/midnight-library.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://consuljt.github.io/AI-game/"><img src="assets/thumbs/dai-xin-shang-xiang.jpg" alt="Paid Incense Break" title="Play in browser" width="100%"></a><br>
+<b><a href="https://consuljt.github.io/AI-game/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paid Incense Break&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ConsulJT/AI-game">@ConsulJT</a></sup><br>
+<sup>3D temple exploration</sup><br>
+<sup><a href="https://github.com/ConsulJT/AI-game">Source</a> · <a href="games/dai-xin-shang-xiang.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/thumbs/lelan-des-etoiles.jpg" alt="L’Élan des Étoiles — The Christmas Starlight" title="Download" width="100%"></a><br>
+<b><a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;L’Élan des Étoiles — The Christmas Starlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight">@unilabe-fr</a></sup><br>
+<sup>Cozy Christmas platformer</sup><br>
+<sup><a href="games/lelan-des-etoiles.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://games.algobear.ai/veyra"><img src="assets/thumbs/veyra-singing-isles.jpg" alt="Veyra: The Singing Isles" title="Play in browser" width="100%"></a><br>
+<b><a href="https://games.algobear.ai/veyra"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Veyra: The Singing Isles&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/rahilbhansali/status/2132383217286013312">@rahilbhansali</a></sup><br>
+<sup>Dragon flight exploration</sup><br>
+<sup><a href="games/veyra-singing-isles.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/thumbs/kowloon-1989.jpg" alt="KOWLOON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KOWLOON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">@VIBEQUIRKLABS</a></sup><br>
+<sup>First-person horror</sup><br>
+<sup><a href="https://github.com/Nailai-AI-DLL/kowloon">Source</a> · <a href="games/kowloon-1989.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://ralf1108.github.io/CouchFight/"><img src="assets/thumbs/couchfight.jpg" alt="CouchFight" title="Play in browser" width="100%"></a><br>
@@ -100,14 +146,44 @@
 <sup><a href="games/died-here-shifting-hall.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/tomastech_/status/2132379825801441613">@tomastech_</a></sup><br>
+<sup>Christmas flying arcade</sup><br>
+<sup><a href="https://github.com/tomastech/starlight-sleigh">Source</a> · <a href="games/starlight-sleigh.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://playsigilborn.com/"><img src="assets/thumbs/sigilborn.jpg" alt="Sigilborn" title="Play in browser" width="100%"></a><br>
 <b><a href="https://playsigilborn.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sigilborn&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/Espenopdahl/status/2132232972279636121">@Espenopdahl</a></sup><br>
 <sup>3D auto-battler</sup><br>
 <sup><a href="games/sigilborn.md">Details</a> · Gemini 4 Neon</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/thumbs/midnight-shift.jpg" alt="Midnight Shift" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Shift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/zhenzhenliu-propel/midnight-shift">@zhenzhenliu-propel</a></sup><br>
+<sup>Night street racing and drifting</sup><br>
+<sup><a href="https://github.com/zhenzhenliu-propel/midnight-shift">Source</a> · <a href="games/midnight-shift.md">Details</a> · GPT-6.2 Astra +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://roadsterflygame.com"><img src="assets/thumbs/roadster-fly.jpg" alt="Roadster Fly" title="Play in browser" width="100%"></a><br>
+<b><a href="https://roadsterflygame.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roadster Fly&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ajaymaurya18329/status/2132297089791283255">@ajaymaurya18329</a></sup><br>
+<sup>Car stunt game</sup><br>
+<sup><a href="games/roadster-fly.md">Details</a> · Claude</sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/thumbs/yohon-bound-souls.jpg" alt="Yohon: Bound Souls" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yohon: Bound Souls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup">@ugiomin31-ops</a></sup><br>
+<sup>Side-scrolling wuxia online RPG</sup><br>
+<sup><a href="games/yohon-bound-souls.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://8bitgentleman.github.io/powderline/"><img src="assets/thumbs/powderline.jpg" alt="Powderline" title="Play in browser" width="100%"></a><br>
 <b><a href="https://8bitgentleman.github.io/powderline/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Powderline&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -122,6 +198,16 @@
 <sup>3D streetball</sup><br>
 <sup><a href="games/shotmaker.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/thumbs/rexblade.jpg" alt="Rexblade" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rexblade&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/gadi_neelesh/status/2132376770200645834">@gadi_neelesh</a></sup><br>
+<sup>Sword duel against a T. rex</sup><br>
+<sup><a href="games/rexblade.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -130,7 +216,7 @@
 
 ## Shooters
 
-40 games
+41 games
 
 <table>
 <tr>
@@ -440,7 +526,13 @@
 <sup>Third-person arena shooter</sup><br>
 <sup><a href="games/obelisk-arena.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/thumbs/hamburger-hill.jpg" alt="Hamburger Hill" title="Download" width="100%"></a><br>
+<b><a href="https://weswaregames.itch.io/hamburger-hill"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hamburger Hill&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://weswaregames.itch.io/hamburger-hill">@weswaregames</a></sup><br>
+<sup>Retro military FPS with campaign map</sup><br>
+<sup><a href="games/hamburger-hill.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -449,7 +541,7 @@
 
 ## Simulation
 
-43 games
+44 games
 
 <table>
 <tr>
@@ -782,7 +874,13 @@
 <sup>Mythic flying sim</sup><br>
 <sup><a href="games/asgard-sunwing.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/thumbs/dear-santa-again.jpg" alt="Dear Santa, Again" title="Play in browser" width="100%"></a><br>
+<b><a href="https://mahavishnu-g.github.io/dear-Santa-again/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dear Santa, Again&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Mahavishnu-g/dear-Santa-again">@Mahavishnu-g</a></sup><br>
+<sup>Moral desk game</sup><br>
+<sup><a href="https://github.com/Mahavishnu-g/dear-Santa-again">Source</a> · <a href="games/dear-santa-again.md">Details</a> · Claude</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -791,7 +889,7 @@
 
 ## Adventure & puzzles
 
-77 games
+81 games
 
 <table>
 <tr>
@@ -1384,7 +1482,36 @@
 <sup>2D escape adventure</sup><br>
 <sup><a href="games/midnight-library.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://consuljt.github.io/AI-game/"><img src="assets/thumbs/dai-xin-shang-xiang.jpg" alt="Paid Incense Break" title="Play in browser" width="100%"></a><br>
+<b><a href="https://consuljt.github.io/AI-game/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paid Incense Break&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ConsulJT/AI-game">@ConsulJT</a></sup><br>
+<sup>3D temple exploration</sup><br>
+<sup><a href="https://github.com/ConsulJT/AI-game">Source</a> · <a href="games/dai-xin-shang-xiang.md">Details</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/thumbs/lelan-des-etoiles.jpg" alt="L’Élan des Étoiles — The Christmas Starlight" title="Download" width="100%"></a><br>
+<b><a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;L’Élan des Étoiles — The Christmas Starlight&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://unilabe-fr.itch.io/llan-des-toiles-the-christmas-starlight">@unilabe-fr</a></sup><br>
+<sup>Cozy Christmas platformer</sup><br>
+<sup><a href="games/lelan-des-etoiles.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://games.algobear.ai/veyra"><img src="assets/thumbs/veyra-singing-isles.jpg" alt="Veyra: The Singing Isles" title="Play in browser" width="100%"></a><br>
+<b><a href="https://games.algobear.ai/veyra"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Veyra: The Singing Isles&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/rahilbhansali/status/2132383217286013312">@rahilbhansali</a></sup><br>
+<sup>Dragon flight exploration</sup><br>
+<sup><a href="games/veyra-singing-isles.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/thumbs/kowloon-1989.jpg" alt="KOWLOON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nailai-ai-dll.github.io/kowloon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KOWLOON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">@VIBEQUIRKLABS</a></sup><br>
+<sup>First-person horror</sup><br>
+<sup><a href="https://github.com/Nailai-AI-DLL/kowloon">Source</a> · <a href="games/kowloon-1989.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -1464,7 +1591,7 @@
 
 ## Action
 
-83 games
+84 games
 
 <table>
 <tr>
@@ -2103,7 +2230,13 @@
 <sup>Troll platformer challenge</sup><br>
 <sup><a href="games/died-here-shifting-hall.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/tomastech_/status/2132379825801441613">@tomastech_</a></sup><br>
+<sup>Christmas flying arcade</sup><br>
+<sup><a href="https://github.com/tomastech/starlight-sleigh">Source</a> · <a href="games/starlight-sleigh.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -2292,7 +2425,7 @@
 
 ## Racing
 
-23 games
+25 games
 
 <table>
 <tr>
@@ -2471,6 +2604,23 @@
 <sup>Arcade street racing</sup><br>
 <sup><a href="games/nitro-shift-world-tour.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/thumbs/midnight-shift.jpg" alt="Midnight Shift" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhenzhenliu-propel.github.io/midnight-shift/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Shift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/zhenzhenliu-propel/midnight-shift">@zhenzhenliu-propel</a></sup><br>
+<sup>Night street racing and drifting</sup><br>
+<sup><a href="https://github.com/zhenzhenliu-propel/midnight-shift">Source</a> · <a href="games/midnight-shift.md">Details</a> · GPT-6.2 Astra +2</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://roadsterflygame.com"><img src="assets/thumbs/roadster-fly.jpg" alt="Roadster Fly" title="Play in browser" width="100%"></a><br>
+<b><a href="https://roadsterflygame.com"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roadster Fly&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ajaymaurya18329/status/2132297089791283255">@ajaymaurya18329</a></sup><br>
+<sup>Car stunt game</sup><br>
+<sup><a href="games/roadster-fly.md">Details</a> · Claude</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2479,7 +2629,7 @@
 
 ## Role-playing
 
-17 games
+18 games
 
 <table>
 <tr>
@@ -2612,7 +2762,13 @@
 <sup>ASCII roguelike</sup><br>
 <sup><a href="https://github.com/foraiag/when-the-mountain-calls">Source</a> · <a href="games/when-the-mountain-calls.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/thumbs/yohon-bound-souls.jpg" alt="Yohon: Bound Souls" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yohon: Bound Souls&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ugiomin31-ops.itch.io/gangho-hero-mockup">@ugiomin31-ops</a></sup><br>
+<sup>Side-scrolling wuxia online RPG</sup><br>
+<sup><a href="games/yohon-bound-souls.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2669,7 +2825,7 @@
 
 ## Fighting
 
-6 games
+7 games
 
 <table>
 <tr>
@@ -2717,6 +2873,17 @@
 <sup>3D pirate brawler</sup><br>
 <sup><a href="https://github.com/cxkki/pusula-arena">Source</a> · <a href="games/pusula-arena.md">Details</a> · GPT-6</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/thumbs/rexblade.jpg" alt="Rexblade" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rexblade&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/gadi_neelesh/status/2132376770200645834">@gadi_neelesh</a></sup><br>
+<sup>Sword duel against a T. rex</sup><br>
+<sup><a href="games/rexblade.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
