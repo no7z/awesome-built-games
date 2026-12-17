@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>363</b> games · <b>11</b> genres</p>
+<p align="center"><b>379</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 46 · <a href="#genre-simulation">Simulation</a> 47 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 90 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 88 · <a href="#genre-strategy">Strategy</a> 23 · <a href="#genre-racing">Racing</a> 28 · <a href="#genre-role-playing">Role-playing</a> 18 · <a href="#genre-sports">Sports</a> 5 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 47 · <a href="#genre-simulation">Simulation</a> 48 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 94 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 93 · <a href="#genre-strategy">Strategy</a> 23 · <a href="#genre-racing">Racing</a> 30 · <a href="#genre-role-playing">Role-playing</a> 19 · <a href="#genre-sports">Sports</a> 7 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -24,6 +24,22 @@
 <sup><a href="https://github.com/abdul-rafay-mirza/ironwave">Source</a> · <a href="games/ironwave.md">Details</a> · DeepSeek V4.1 Flash Fast</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://ssnsonu13-ai.github.io/arjuna-kurukshetra/play/"><img src="assets/thumbs/gandiva-arjuna.jpg" alt="GANDIVA: Arjuna at Kurukshetra" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ssnsonu13-ai.github.io/arjuna-kurukshetra/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GANDIVA: Arjuna at Kurukshetra&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ssnsonu13-ai/arjuna-kurukshetra">@ssnsonu13-ai</a></sup><br>
+<sup>Third-person archery</sup><br>
+<sup><a href="https://github.com/ssnsonu13-ai/arjuna-kurukshetra">Source</a> · <a href="games/gandiva-arjuna.md">Details</a> · Fable 5.2 +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://amblefolk.com/play"><img src="assets/thumbs/amblefolk.jpg" alt="Amblefolk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amblefolk.com/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Amblefolk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ZakyPews/status/2132912738716528742">@ZakyPews</a></sup><br>
+<sup>Cozy browser MMO</sup><br>
+<sup><a href="games/amblefolk.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://hushwater.chirostudio.xyz/"><img src="assets/thumbs/hushwater.jpg" alt="Hushwater · The River Elder" title="Play in browser" width="100%"></a><br>
 <b><a href="https://hushwater.chirostudio.xyz/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hushwater · The River Elder&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/chirovisuals/status/2133286175762718731">@chirovisuals</a></sup><br>
@@ -37,14 +53,44 @@
 <sup>First-person horror exploration</sup><br>
 <sup><a href="games/slop-hill.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play.sailtoworld.com/"><img src="assets/thumbs/firework-letters.jpg" alt="Firework Letters" title="Play in browser" width="100%"></a><br>
 <b><a href="https://play.sailtoworld.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Firework Letters&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://play.sailtoworld.com/about">SailToWorld</a></sup><br>
 <sup>Line-drawing star puzzle</sup><br>
 <sup><a href="games/firework-letters.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://yulebound.vercel.app/"><img src="assets/thumbs/yulebound.jpg" alt="Yulebound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yulebound.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yulebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/michaelmehlum/status/2132776647527141523">@michaelmehlum</a></sup><br>
+<sup>Christmas driving adventure</sup><br>
+<sup><a href="games/yulebound.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://run.world/saizuo/yurei-housekeeping"><img src="assets/thumbs/yurei-housekeeping.jpg" alt="Yūrei Housekeeping" title="Play in browser" width="100%"></a><br>
+<b><a href="https://run.world/saizuo/yurei-housekeeping"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yūrei Housekeeping&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/saizuodev/status/2132816134764372177">@saizuodev</a></sup><br>
+<sup>First-person Japanese horror</sup><br>
+<sup><a href="games/yurei-housekeeping.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://heschbert.github.io/lumera/"><img src="assets/thumbs/lumera.jpg" alt="Lumera – Die acht Flammen" title="Play in browser" width="100%"></a><br>
+<b><a href="https://heschbert.github.io/lumera/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumera – Die acht Flammen&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Heschbert/lumera">@Heschbert</a></sup><br>
+<sup>Pixel time-travel adventure</sup><br>
+<sup><a href="https://github.com/Heschbert/lumera">Source</a> · <a href="games/lumera.md">Details</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://backroomsendless.netlify.app/"><img src="assets/thumbs/backrooms-endless-nightmare.jpg" alt="Backrooms: Endless Nightmare" title="Play in browser" width="100%"></a><br>
+<b><a href="https://backroomsendless.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Backrooms: Endless Nightmare&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/mikropsoft/BackroomsEndlessNightmare">@mikropsoft</a></sup><br>
+<sup>First-person horror</sup><br>
+<sup><a href="https://github.com/mikropsoft/BackroomsEndlessNightmare">Source</a> · <a href="games/backrooms-endless-nightmare.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://eat-everything-two.vercel.app/"><img src="assets/thumbs/eat-everything.jpg" alt="Eat Everything" title="Play in browser" width="100%"></a><br>
@@ -77,14 +123,90 @@
 <sup><a href="games/hyperoctagon.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://catsea.loopyhop.com/"><img src="assets/thumbs/captain-cat-cast-the-net.jpg" alt="Captain Cat, Cast the Net!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://catsea.loopyhop.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Captain Cat, Cast the Net!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/onefifthblue/status/2133137006393974847">@onefifthblue</a></sup><br>
+<sup>Casual net-drawing arcade</sup><br>
+<sup><a href="games/captain-cat-cast-the-net.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rooftop-rush-alpha.vercel.app/"><img src="assets/thumbs/rooftop-rush.jpg" alt="Rooftop Rush" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rooftop-rush-alpha.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rooftop Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/foxnet2000/status/2132861241588900160">@foxnet2000</a></sup><br>
+<sup>Pixel-art parkour</sup><br>
+<sup><a href="games/rooftop-rush.md">Details</a> · GPT-6.3 Astra Pro</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://miingijang.github.io/sisyphus/"><img src="assets/thumbs/sisyphus-pixel.jpg" alt="Sisyphus" title="Play in browser" width="100%"></a><br>
+<b><a href="https://miingijang.github.io/sisyphus/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sisyphus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/MIINGIJANG/sisyphus">@MIINGIJANG</a></sup><br>
+<sup>Pixel tilt-bar arcade</sup><br>
+<sup><a href="https://github.com/MIINGIJANG/sisyphus">Source</a> · <a href="games/sisyphus-pixel.md">Details</a> · Opus 5.5 +1</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.jordanhongtai.com/play/dave"><img src="assets/thumbs/get-in-the-car-dave.jpg" alt="Get In The Car, Dave" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.jordanhongtai.com/play/dave"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Get In The Car, Dave&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TheJordude/status/2132492674510758200">@TheJordude</a></sup><br>
+<sup>Physics party chaos</sup><br>
+<sup><a href="games/get-in-the-car-dave.md">Details</a> · Gemini 4 Neon</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://lunavesper.itch.io/lunas-zombie-survival"><img src="assets/thumbs/lunas-zombie-survival.jpg" alt="Lunas Zombie Survival" title="Download" width="100%"></a><br>
+<b><a href="https://lunavesper.itch.io/lunas-zombie-survival"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lunas Zombie Survival&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lunavesperUK/status/2132760584252768416">@lunavesperUK</a></sup><br>
+<sup>Third-person zombie survival</sup><br>
+<sup><a href="games/lunas-zombie-survival.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/thumbs/aurora-atelier.jpg" alt="Aurora 5 · Atelier" title="Play in browser" width="100%"></a><br>
 <b><a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aurora 5 · Atelier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/thefuturrjfhejh/aurora-atelier">@thefuturrjfhejh</a></sup><br>
 <sup>Coastal driving game</sup><br>
 <sup><a href="https://github.com/thefuturrjfhejh/aurora-atelier">Source</a> · <a href="games/aurora-atelier.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://locodapublic.z1.web.core.windows.net/"><img src="assets/thumbs/kaamos-lapland.jpg" alt="Kaamos – Snowmobiling in Lapland" title="Play in browser" width="100%"></a><br>
+<b><a href="https://locodapublic.z1.web.core.windows.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kaamos – Snowmobiling in Lapland&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/terhoantila/status/2132759052589633913">@terhoantila</a></sup><br>
+<sup>Snowmobile driving</sup><br>
+<sup><a href="games/kaamos-lapland.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://yashasvi0427.github.io/afterglow-mumbai/"><img src="assets/thumbs/afterglow-mumbai.jpg" alt="Afterglow · Drive Mumbai" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yashasvi0427.github.io/afterglow-mumbai/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterglow · Drive Mumbai&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/yaashasviii/status/2132765665249603808">@yaashasviii</a></sup><br>
+<sup>Open-world city driving</sup><br>
+<sup><a href="games/afterglow-mumbai.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomasz-grzeskowiak.github.io/witch-and-whiskers/"><img src="assets/thumbs/witch-and-whiskers.jpg" alt="Witch &amp; Whiskers: Nine Lives Below" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomasz-grzeskowiak.github.io/witch-and-whiskers/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Witch &amp; Whiskers: Nine Lives Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/tomasz-grzeskowiak/witch-and-whiskers">@tomasz-grzeskowiak</a></sup><br>
+<sup>Turn-based roguelike</sup><br>
+<sup><a href="https://github.com/tomasz-grzeskowiak/witch-and-whiskers">Source</a> · <a href="games/witch-and-whiskers.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dumthumbs.com/tree-well/"><img src="assets/thumbs/tree-well.jpg" alt="Tree Well" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dumthumbs.com/tree-well/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tree Well&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/dumbthumbs/status/2133085139991400641">@dumbthumbs</a></sup><br>
+<sup>One-thumb endless snowboarding</sup><br>
+<sup><a href="games/tree-well.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://leochiu-a.github.io/marathon/"><img src="assets/thumbs/run-taipei-42k.jpg" alt="Run Taipei 42K" title="Play in browser" width="100%"></a><br>
+<b><a href="https://leochiu-a.github.io/marathon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Run Taipei 42K&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/leochiu-a/marathon">@leochiu-a</a></sup><br>
+<sup>Marathon running</sup><br>
+<sup><a href="https://github.com/leochiu-a/marathon">Source</a> · <a href="games/run-taipei-42k.md">Details</a> · Opus 5.5</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/thumbs/smashfrnds.jpg" alt="SmashFrnds" title="Download" width="100%"></a><br>
 <b><a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SmashFrnds&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,7 +221,6 @@
 <sup>3D elemental arena brawler</sup><br>
 <sup><a href="https://github.com/GabrielHub/splotch">Source</a> · <a href="games/splotch.md">Details</a> · Fable 5.2 +1</sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -107,7 +228,7 @@
 
 ## Shooters
 
-46 games
+47 games
 
 <table>
 <tr>
@@ -463,7 +584,13 @@
 <sup>Top-down arena wave shooter</sup><br>
 <sup><a href="https://github.com/abdul-rafay-mirza/ironwave">Source</a> · <a href="games/ironwave.md">Details</a> · DeepSeek V4.1 Flash Fast</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ssnsonu13-ai.github.io/arjuna-kurukshetra/play/"><img src="assets/thumbs/gandiva-arjuna.jpg" alt="GANDIVA: Arjuna at Kurukshetra" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ssnsonu13-ai.github.io/arjuna-kurukshetra/play/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GANDIVA: Arjuna at Kurukshetra&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/ssnsonu13-ai/arjuna-kurukshetra">@ssnsonu13-ai</a></sup><br>
+<sup>Third-person archery</sup><br>
+<sup><a href="https://github.com/ssnsonu13-ai/arjuna-kurukshetra">Source</a> · <a href="games/gandiva-arjuna.md">Details</a> · Fable 5.2 +2</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -472,7 +599,7 @@
 
 ## Simulation
 
-47 games
+48 games
 
 <table>
 <tr>
@@ -835,7 +962,13 @@
 <sup>Open-world driving jobs game</sup><br>
 <sup><a href="https://github.com/thataiputzinggirl/side-hustle-city">Source</a> · <a href="games/side-hustle-city.md">Details</a> · Opus 5.5</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://amblefolk.com/play"><img src="assets/thumbs/amblefolk.jpg" alt="Amblefolk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amblefolk.com/play"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Amblefolk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/ZakyPews/status/2132912738716528742">@ZakyPews</a></sup><br>
+<sup>Cozy browser MMO</sup><br>
+<sup><a href="games/amblefolk.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -843,7 +976,7 @@
 
 ## Adventure & puzzles
 
-90 games
+94 games
 
 <table>
 <tr>
@@ -1536,6 +1669,40 @@
 <sup><a href="games/firework-letters.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://yulebound.vercel.app/"><img src="assets/thumbs/yulebound.jpg" alt="Yulebound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yulebound.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yulebound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/michaelmehlum/status/2132776647527141523">@michaelmehlum</a></sup><br>
+<sup>Christmas driving adventure</sup><br>
+<sup><a href="games/yulebound.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://run.world/saizuo/yurei-housekeeping"><img src="assets/thumbs/yurei-housekeeping.jpg" alt="Yūrei Housekeeping" title="Play in browser" width="100%"></a><br>
+<b><a href="https://run.world/saizuo/yurei-housekeeping"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Yūrei Housekeeping&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/saizuodev/status/2132816134764372177">@saizuodev</a></sup><br>
+<sup>First-person Japanese horror</sup><br>
+<sup><a href="games/yurei-housekeeping.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://heschbert.github.io/lumera/"><img src="assets/thumbs/lumera.jpg" alt="Lumera – Die acht Flammen" title="Play in browser" width="100%"></a><br>
+<b><a href="https://heschbert.github.io/lumera/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumera – Die acht Flammen&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Heschbert/lumera">@Heschbert</a></sup><br>
+<sup>Pixel time-travel adventure</sup><br>
+<sup><a href="https://github.com/Heschbert/lumera">Source</a> · <a href="games/lumera.md">Details</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://backroomsendless.netlify.app/"><img src="assets/thumbs/backrooms-endless-nightmare.jpg" alt="Backrooms: Endless Nightmare" title="Play in browser" width="100%"></a><br>
+<b><a href="https://backroomsendless.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Backrooms: Endless Nightmare&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/mikropsoft/BackroomsEndlessNightmare">@mikropsoft</a></sup><br>
+<sup>First-person horror</sup><br>
+<sup><a href="https://github.com/mikropsoft/BackroomsEndlessNightmare">Source</a> · <a href="games/backrooms-endless-nightmare.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1614,7 +1781,7 @@
 
 ## Action
 
-88 games
+93 games
 
 <table>
 <tr>
@@ -2292,8 +2459,43 @@
 <sup>Rhythm action</sup><br>
 <sup><a href="games/hyperoctagon.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://catsea.loopyhop.com/"><img src="assets/thumbs/captain-cat-cast-the-net.jpg" alt="Captain Cat, Cast the Net!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://catsea.loopyhop.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Captain Cat, Cast the Net!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/onefifthblue/status/2133137006393974847">@onefifthblue</a></sup><br>
+<sup>Casual net-drawing arcade</sup><br>
+<sup><a href="games/captain-cat-cast-the-net.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rooftop-rush-alpha.vercel.app/"><img src="assets/thumbs/rooftop-rush.jpg" alt="Rooftop Rush" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rooftop-rush-alpha.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rooftop Rush&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/foxnet2000/status/2132861241588900160">@foxnet2000</a></sup><br>
+<sup>Pixel-art parkour</sup><br>
+<sup><a href="games/rooftop-rush.md">Details</a> · GPT-6.3 Astra Pro</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://miingijang.github.io/sisyphus/"><img src="assets/thumbs/sisyphus-pixel.jpg" alt="Sisyphus" title="Play in browser" width="100%"></a><br>
+<b><a href="https://miingijang.github.io/sisyphus/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sisyphus&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/MIINGIJANG/sisyphus">@MIINGIJANG</a></sup><br>
+<sup>Pixel tilt-bar arcade</sup><br>
+<sup><a href="https://github.com/MIINGIJANG/sisyphus">Source</a> · <a href="games/sisyphus-pixel.md">Details</a> · Opus 5.5 +1</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.jordanhongtai.com/play/dave"><img src="assets/thumbs/get-in-the-car-dave.jpg" alt="Get In The Car, Dave" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.jordanhongtai.com/play/dave"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Get In The Car, Dave&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/TheJordude/status/2132492674510758200">@TheJordude</a></sup><br>
+<sup>Physics party chaos</sup><br>
+<sup><a href="games/get-in-the-car-dave.md">Details</a> · Gemini 4 Neon</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lunavesper.itch.io/lunas-zombie-survival"><img src="assets/thumbs/lunas-zombie-survival.jpg" alt="Lunas Zombie Survival" title="Download" width="100%"></a><br>
+<b><a href="https://lunavesper.itch.io/lunas-zombie-survival"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lunas Zombie Survival&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/lunavesperUK/status/2132760584252768416">@lunavesperUK</a></sup><br>
+<sup>Third-person zombie survival</sup><br>
+<sup><a href="games/lunas-zombie-survival.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2488,7 +2690,7 @@
 
 ## Racing
 
-28 games
+30 games
 
 <table>
 <tr>
@@ -2706,8 +2908,20 @@
 <sup>Coastal driving game</sup><br>
 <sup><a href="https://github.com/thefuturrjfhejh/aurora-atelier">Source</a> · <a href="games/aurora-atelier.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://locodapublic.z1.web.core.windows.net/"><img src="assets/thumbs/kaamos-lapland.jpg" alt="Kaamos – Snowmobiling in Lapland" title="Play in browser" width="100%"></a><br>
+<b><a href="https://locodapublic.z1.web.core.windows.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kaamos – Snowmobiling in Lapland&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/terhoantila/status/2132759052589633913">@terhoantila</a></sup><br>
+<sup>Snowmobile driving</sup><br>
+<sup><a href="games/kaamos-lapland.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://yashasvi0427.github.io/afterglow-mumbai/"><img src="assets/thumbs/afterglow-mumbai.jpg" alt="Afterglow · Drive Mumbai" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yashasvi0427.github.io/afterglow-mumbai/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Afterglow · Drive Mumbai&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/yaashasviii/status/2132765665249603808">@yaashasviii</a></sup><br>
+<sup>Open-world city driving</sup><br>
+<sup><a href="games/afterglow-mumbai.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -2715,7 +2929,7 @@
 
 ## Role-playing
 
-18 games
+19 games
 
 <table>
 <tr>
@@ -2856,13 +3070,24 @@
 <sup><a href="games/yohon-bound-souls.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tomasz-grzeskowiak.github.io/witch-and-whiskers/"><img src="assets/thumbs/witch-and-whiskers.jpg" alt="Witch &amp; Whiskers: Nine Lives Below" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomasz-grzeskowiak.github.io/witch-and-whiskers/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Witch &amp; Whiskers: Nine Lives Below&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/tomasz-grzeskowiak/witch-and-whiskers">@tomasz-grzeskowiak</a></sup><br>
+<sup>Turn-based roguelike</sup><br>
+<sup><a href="https://github.com/tomasz-grzeskowiak/witch-and-whiskers">Source</a> · <a href="games/witch-and-whiskers.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-sports"></a>
 
 ## Sports
 
-5 games
+7 games
 
 <table>
 <tr>
@@ -2903,6 +3128,23 @@
 <sup>3D streetball</sup><br>
 <sup><a href="games/shotmaker.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dumthumbs.com/tree-well/"><img src="assets/thumbs/tree-well.jpg" alt="Tree Well" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dumthumbs.com/tree-well/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tree Well&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/dumbthumbs/status/2133085139991400641">@dumbthumbs</a></sup><br>
+<sup>One-thumb endless snowboarding</sup><br>
+<sup><a href="games/tree-well.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://leochiu-a.github.io/marathon/"><img src="assets/thumbs/run-taipei-42k.jpg" alt="Run Taipei 42K" title="Play in browser" width="100%"></a><br>
+<b><a href="https://leochiu-a.github.io/marathon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Run Taipei 42K&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/leochiu-a/marathon">@leochiu-a</a></sup><br>
+<sup>Marathon running</sup><br>
+<sup><a href="https://github.com/leochiu-a/marathon">Source</a> · <a href="games/run-taipei-42k.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
