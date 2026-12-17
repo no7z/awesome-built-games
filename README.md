@@ -4,85 +4,102 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>345</b> games · <b>11</b> genres</p>
+<p align="center"><b>363</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 45 · <a href="#genre-simulation">Simulation</a> 44 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 84 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 84 · <a href="#genre-strategy">Strategy</a> 23 · <a href="#genre-racing">Racing</a> 26 · <a href="#genre-role-playing">Role-playing</a> 18 · <a href="#genre-sports">Sports</a> 5 · <a href="#genre-fighting">Fighting</a> 7 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 46 · <a href="#genre-simulation">Simulation</a> 47 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 90 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 88 · <a href="#genre-strategy">Strategy</a> 23 · <a href="#genre-racing">Racing</a> 28 · <a href="#genre-role-playing">Role-playing</a> 18 · <a href="#genre-sports">Sports</a> 5 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-15)
+## Today’s additions (2026-12-17)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://metrotechs.github.io/Iron-Patrol-3D/"><img src="assets/thumbs/iron-patrol-3d.jpg" alt="Iron Patrol 3D" title="Play in browser" width="100%"></a><br>
-<b><a href="https://metrotechs.github.io/Iron-Patrol-3D/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Iron Patrol 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Metrotechs/Iron-Patrol-3D">@Metrotechs</a></sup><br>
-<sup>Tank wave survival with squad command</sup><br>
-<sup><a href="https://github.com/Metrotechs/Iron-Patrol-3D">Source</a> · <a href="games/iron-patrol-3d.md">Details</a> · Qwen4-35b-a3b +1</sup>
+<a href="https://abdul-rafay-mirza.github.io/ironwave/"><img src="assets/thumbs/ironwave.jpg" alt="IRONWAVE" title="Play in browser" width="100%"></a><br>
+<b><a href="https://abdul-rafay-mirza.github.io/ironwave/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;IRONWAVE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abdul-rafay-mirza/ironwave">@abdul-rafay-mirza</a></sup><br>
+<sup>Top-down arena wave shooter</sup><br>
+<sup><a href="https://github.com/abdul-rafay-mirza/ironwave">Source</a> · <a href="games/ironwave.md">Details</a> · DeepSeek V4.1 Flash Fast</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://last-light-district.albertshkhyan.me/"><img src="assets/thumbs/last-light-district.jpg" alt="Last Light District" title="Play in browser" width="100%"></a><br>
-<b><a href="https://last-light-district.albertshkhyan.me/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Light District&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/albertshkhyan/last-light-district">@albertshkhyan</a></sup><br>
-<sup>Zombie survival shooter</sup><br>
-<sup><a href="https://github.com/albertshkhyan/last-light-district">Source</a> · <a href="games/last-light-district.md">Details</a> · Opus 5.5</sup>
+<a href="https://hushwater.chirostudio.xyz/"><img src="assets/thumbs/hushwater.jpg" alt="Hushwater · The River Elder" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hushwater.chirostudio.xyz/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hushwater · The River Elder&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/chirovisuals/status/2133286175762718731">@chirovisuals</a></sup><br>
+<sup>Interactive flight story</sup><br>
+<sup><a href="games/hushwater.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Tabsi1998/echofall"><img src="assets/thumbs/echofall.jpg" alt="ECHOFALL" title="Run or build yourself" width="100%"></a><br>
-<b><a href="https://github.com/Tabsi1998/echofall"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ECHOFALL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Tabsi1998/echofall">@Tabsi1998</a></sup><br>
-<sup>First-person survival shooter</sup><br>
-<sup><a href="https://github.com/Tabsi1998/echofall">Source</a> · <a href="games/echofall.md">Details</a> · Fable 5.2 +1</sup>
+<a href="https://slop-hill.nathanschroeder.dev/"><img src="assets/thumbs/slop-hill.jpg" alt="SLOP HILL" title="Play in browser" width="100%"></a><br>
+<b><a href="https://slop-hill.nathanschroeder.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SLOP HILL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/nater02/status/2133265842586726404">@nater02</a></sup><br>
+<sup>First-person horror exploration</sup><br>
+<sup><a href="games/slop-hill.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://glassdistrict.freesoul.games/"><img src="assets/thumbs/glass-district.jpg" alt="Glass District · East Line" title="Play in browser" width="100%"></a><br>
-<b><a href="https://glassdistrict.freesoul.games/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Glass District · East Line&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Alex_Vainshtein/status/2132465792406949889">@Alex_Vainshtein</a></sup><br>
-<sup>First-person shooter demo</sup><br>
-<sup><a href="games/glass-district.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://play.sailtoworld.com/"><img src="assets/thumbs/firework-letters.jpg" alt="Firework Letters" title="Play in browser" width="100%"></a><br>
+<b><a href="https://play.sailtoworld.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Firework Letters&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://play.sailtoworld.com/about">SailToWorld</a></sup><br>
+<sup>Line-drawing star puzzle</sup><br>
+<sup><a href="games/firework-letters.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://reena32.github.io/coral-spectroscope/"><img src="assets/thumbs/coral-spectroscope.jpg" alt="Coral Spectroscope" title="Play in browser" width="100%"></a><br>
-<b><a href="https://reena32.github.io/coral-spectroscope/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coral Spectroscope&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/reena32/coral-spectroscope">@reena32</a></sup><br>
-<sup>Light-dispersion puzzle</sup><br>
-<sup><a href="https://github.com/reena32/coral-spectroscope">Source</a> · <a href="games/coral-spectroscope.md">Details</a> · Opus 5</sup>
+<a href="https://eat-everything-two.vercel.app/"><img src="assets/thumbs/eat-everything.jpg" alt="Eat Everything" title="Play in browser" width="100%"></a><br>
+<b><a href="https://eat-everything-two.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eat Everything&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/anaslakhanidev/status/2133368061239648422">@anaslakhanidev</a></sup><br>
+<sup>3D arcade eating game</sup><br>
+<sup><a href="https://github.com/AnasLakhani/eat-everything">Source</a> · <a href="games/eat-everything.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://ridwantamami.github.io/tupi-game/"><img src="assets/thumbs/tupi-great-forest-adventure.jpg" alt="TUPI – The Great Forest Adventure" title="Play in browser" width="100%"></a><br>
-<b><a href="https://ridwantamami.github.io/tupi-game/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TUPI – The Great Forest Adventure&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/ridwantamami/tupi-game">@ridwantamami</a></sup><br>
-<sup>3D platform adventure</sup><br>
-<sup><a href="https://github.com/ridwantamami/tupi-game">Source</a> · <a href="games/tupi-great-forest-adventure.md">Details</a> · Opus 5.5</sup>
+<a href="https://playkrampus.com/"><img src="assets/thumbs/krampusnacht.jpg" alt="KRAMPUSNACHT" title="Play in browser" width="100%"></a><br>
+<b><a href="https://playkrampus.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KRAMPUSNACHT&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/itsvariance/status/2133315500302311723">@itsvariance</a></sup><br>
+<sup>Co-op survival horror</sup><br>
+<sup><a href="games/krampusnacht.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://echoes-of-velora.kitchen-build.workers.dev/play/?lang=en"><img src="assets/thumbs/echoes-of-velora.jpg" alt="Echoes of Velora" title="Play in browser" width="100%"></a><br>
-<b><a href="https://echoes-of-velora.kitchen-build.workers.dev/play/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echoes of Velora&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/arnefranz-del/echoes-of-velora">@arnefranz-del</a></sup><br>
-<sup>3D puzzle adventure</sup><br>
-<sup><a href="https://github.com/arnefranz-del/echoes-of-velora">Source</a> · <a href="games/echoes-of-velora.md">Details</a></sup>
+<a href="https://100menvs1gorilla.com/"><img src="assets/thumbs/100-men-vs-1-gorilla.jpg" alt="100 Men vs 1 Gorilla" title="Play in browser" width="100%"></a><br>
+<b><a href="https://100menvs1gorilla.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;100 Men vs 1 Gorilla&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/maxmej_gaming/status/2133312794334216275">@maxmej_gaming</a></sup><br>
+<sup>Online multiplayer brawler</sup><br>
+<sup><a href="games/100-men-vs-1-gorilla.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://sat-l.github.io/gridbound-duel/"><img src="assets/thumbs/gridbound-duel.jpg" alt="Gridbound Duel" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sat-l.github.io/gridbound-duel/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gridbound Duel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/sat-l/gridbound-duel">@sat-l</a></sup><br>
-<sup>Tactical card and dice battle</sup><br>
-<sup><a href="https://github.com/sat-l/gridbound-duel">Source</a> · <a href="games/gridbound-duel.md">Details</a> · Opus 5.5</sup>
+<a href="https://botjamin.itch.io/hyperoctagon"><img src="assets/thumbs/hyperoctagon.jpg" alt="HYPEROCTAGON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://botjamin.itch.io/hyperoctagon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HYPEROCTAGON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/dj_botjamin/status/2133310503925768441">@dj_botjamin</a></sup><br>
+<sup>Rhythm action</sup><br>
+<sup><a href="games/hyperoctagon.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://banegas.dev/juegos/canicas-astra/"><img src="assets/thumbs/canicas-astra.jpg" alt="Canicas · Caos en caída libre" title="Play in browser" width="100%"></a><br>
-<b><a href="https://banegas.dev/juegos/canicas-astra/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Canicas · Caos en caída libre&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/dbanegasl/banegasdev-canicas-astra">@dbanegasl</a></sup><br>
-<sup>Marble race party game</sup><br>
-<sup><a href="https://github.com/dbanegasl/banegasdev-canicas-astra">Source</a> · <a href="games/canicas-astra.md">Details</a> · GPT-6.3 Astra +1</sup>
+<a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/thumbs/aurora-atelier.jpg" alt="Aurora 5 · Atelier" title="Play in browser" width="100%"></a><br>
+<b><a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aurora 5 · Atelier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/thefuturrjfhejh/aurora-atelier">@thefuturrjfhejh</a></sup><br>
+<sup>Coastal driving game</sup><br>
+<sup><a href="https://github.com/thefuturrjfhejh/aurora-atelier">Source</a> · <a href="games/aurora-atelier.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/thumbs/smashfrnds.jpg" alt="SmashFrnds" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SmashFrnds&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Tahashib7/status/2133288477001413019">@Tahashib7</a></sup><br>
+<sup>2.5D platform fighter</sup><br>
+<sup><a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game">Source</a> · <a href="games/smashfrnds.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://splotch-production.up.railway.app"><img src="assets/thumbs/splotch.jpg" alt="Splotch" title="Play in browser" width="100%"></a><br>
+<b><a href="https://splotch-production.up.railway.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splotch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/GabrielHub/splotch">@GabrielHub</a></sup><br>
+<sup>3D elemental arena brawler</sup><br>
+<sup><a href="https://github.com/GabrielHub/splotch">Source</a> · <a href="games/splotch.md">Details</a> · Fable 5.2 +1</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -90,7 +107,7 @@
 
 ## Shooters
 
-45 games
+46 games
 
 <table>
 <tr>
@@ -438,13 +455,24 @@
 <sup><a href="games/glass-district.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://abdul-rafay-mirza.github.io/ironwave/"><img src="assets/thumbs/ironwave.jpg" alt="IRONWAVE" title="Play in browser" width="100%"></a><br>
+<b><a href="https://abdul-rafay-mirza.github.io/ironwave/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;IRONWAVE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/abdul-rafay-mirza/ironwave">@abdul-rafay-mirza</a></sup><br>
+<sup>Top-down arena wave shooter</sup><br>
+<sup><a href="https://github.com/abdul-rafay-mirza/ironwave">Source</a> · <a href="games/ironwave.md">Details</a> · DeepSeek V4.1 Flash Fast</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## Simulation
 
-44 games
+47 games
 
 <table>
 <tr>
@@ -784,6 +812,29 @@
 <sup>Moral desk game</sup><br>
 <sup><a href="https://github.com/Mahavishnu-g/dear-Santa-again">Source</a> · <a href="games/dear-santa-again.md">Details</a> · Claude</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://kudowa-zdroj.kotrys.dev/?lang=en"><img src="assets/thumbs/kudowa-zdroj.jpg" alt="Kudowa-Zdrój" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kudowa-zdroj.kotrys.dev/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kudowa-Zdrój&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/">Bartosz Kotrys</a></sup><br>
+<sup>Open-world town exploration</sup><br>
+<sup><a href="games/kudowa-zdroj.md">Details</a> · GPT-6.2 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://zhaopeinan.github.io/akiyama-line/"><img src="assets/thumbs/akiyama-line.jpg" alt="Akiyama Line" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhaopeinan.github.io/akiyama-line/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Akiyama Line&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/zhaopeinan/akiyama-line">@zhaopeinan</a></sup><br>
+<sup>Train driving simulator</sup><br>
+<sup><a href="https://github.com/zhaopeinan/akiyama-line">Source</a> · <a href="games/akiyama-line.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://thataiputzinggirl.github.io/side-hustle-city/"><img src="assets/thumbs/side-hustle-city.jpg" alt="Side Hustle City" title="Play in browser" width="100%"></a><br>
+<b><a href="https://thataiputzinggirl.github.io/side-hustle-city/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Side Hustle City&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/thataiputzinggirl/side-hustle-city">@thataiputzinggirl</a></sup><br>
+<sup>Open-world driving jobs game</sup><br>
+<sup><a href="https://github.com/thataiputzinggirl/side-hustle-city">Source</a> · <a href="games/side-hustle-city.md">Details</a> · Opus 5.5</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -792,7 +843,7 @@
 
 ## Adventure & puzzles
 
-84 games
+90 games
 
 <table>
 <tr>
@@ -1439,6 +1490,52 @@
 <sup><a href="https://github.com/arnefranz-del/echoes-of-velora">Source</a> · <a href="games/echoes-of-velora.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mhxdev.itch.io/the-tower"><img src="assets/thumbs/the-tower-mhxdev.jpg" alt="The Tower" title="Play in browser" width="100%"></a><br>
+<b><a href="https://mhxdev.itch.io/the-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://mhxdev.itch.io/the-tower">@mhxdev</a></sup><br>
+<sup>3D climbing platformer</sup><br>
+<sup><a href="games/the-tower-mhxdev.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://iddictive.github.io/last-export-0217/"><img src="assets/thumbs/last-export.jpg" alt="Last Export" title="Play in browser" width="100%"></a><br>
+<b><a href="https://iddictive.github.io/last-export-0217/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Export&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/iddictive/last-export-0217">@iddictive</a></sup><br>
+<sup>First-person exploration</sup><br>
+<sup><a href="games/last-export.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://purrl-reef.8ndwvxvrgt.workers.dev/"><img src="assets/thumbs/purrl-reef.jpg" alt="Purrl Reef" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrl-reef.8ndwvxvrgt.workers.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Purrl Reef&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/tang-vu/purrl-reef">@tang-vu</a></sup><br>
+<sup>Loop-drawing match puzzle</sup><br>
+<sup><a href="games/purrl-reef.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hushwater.chirostudio.xyz/"><img src="assets/thumbs/hushwater.jpg" alt="Hushwater · The River Elder" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hushwater.chirostudio.xyz/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hushwater · The River Elder&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/chirovisuals/status/2133286175762718731">@chirovisuals</a></sup><br>
+<sup>Interactive flight story</sup><br>
+<sup><a href="games/hushwater.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://slop-hill.nathanschroeder.dev/"><img src="assets/thumbs/slop-hill.jpg" alt="SLOP HILL" title="Play in browser" width="100%"></a><br>
+<b><a href="https://slop-hill.nathanschroeder.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SLOP HILL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/nater02/status/2133265842586726404">@nater02</a></sup><br>
+<sup>First-person horror exploration</sup><br>
+<sup><a href="games/slop-hill.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://play.sailtoworld.com/"><img src="assets/thumbs/firework-letters.jpg" alt="Firework Letters" title="Play in browser" width="100%"></a><br>
+<b><a href="https://play.sailtoworld.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Firework Letters&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://play.sailtoworld.com/about">SailToWorld</a></sup><br>
+<sup>Line-drawing star puzzle</sup><br>
+<sup><a href="games/firework-letters.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1517,7 +1614,7 @@
 
 ## Action
 
-84 games
+88 games
 
 <table>
 <tr>
@@ -2164,6 +2261,40 @@
 <sup><a href="https://github.com/tomastech/starlight-sleigh">Source</a> · <a href="games/starlight-sleigh.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://eat-everything-two.vercel.app/"><img src="assets/thumbs/eat-everything.jpg" alt="Eat Everything" title="Play in browser" width="100%"></a><br>
+<b><a href="https://eat-everything-two.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eat Everything&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/anaslakhanidev/status/2133368061239648422">@anaslakhanidev</a></sup><br>
+<sup>3D arcade eating game</sup><br>
+<sup><a href="https://github.com/AnasLakhani/eat-everything">Source</a> · <a href="games/eat-everything.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://playkrampus.com/"><img src="assets/thumbs/krampusnacht.jpg" alt="KRAMPUSNACHT" title="Play in browser" width="100%"></a><br>
+<b><a href="https://playkrampus.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;KRAMPUSNACHT&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/itsvariance/status/2133315500302311723">@itsvariance</a></sup><br>
+<sup>Co-op survival horror</sup><br>
+<sup><a href="games/krampusnacht.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://100menvs1gorilla.com/"><img src="assets/thumbs/100-men-vs-1-gorilla.jpg" alt="100 Men vs 1 Gorilla" title="Play in browser" width="100%"></a><br>
+<b><a href="https://100menvs1gorilla.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;100 Men vs 1 Gorilla&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/maxmej_gaming/status/2133312794334216275">@maxmej_gaming</a></sup><br>
+<sup>Online multiplayer brawler</sup><br>
+<sup><a href="games/100-men-vs-1-gorilla.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://botjamin.itch.io/hyperoctagon"><img src="assets/thumbs/hyperoctagon.jpg" alt="HYPEROCTAGON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://botjamin.itch.io/hyperoctagon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HYPEROCTAGON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/dj_botjamin/status/2133310503925768441">@dj_botjamin</a></sup><br>
+<sup>Rhythm action</sup><br>
+<sup><a href="games/hyperoctagon.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
@@ -2357,7 +2488,7 @@
 
 ## Racing
 
-26 games
+28 games
 
 <table>
 <tr>
@@ -2559,6 +2690,23 @@
 <sup>Marble race party game</sup><br>
 <sup><a href="https://github.com/dbanegasl/banegasdev-canicas-astra">Source</a> · <a href="games/canicas-astra.md">Details</a> · GPT-6.3 Astra +1</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://pleborian.itch.io/hoverbrawl"><img src="assets/thumbs/hoverbrawl.jpg" alt="Hoverbrawl" title="Download" width="100%"></a><br>
+<b><a href="https://pleborian.itch.io/hoverbrawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hoverbrawl&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://pleborian.itch.io/hoverbrawl">@pleborian</a></sup><br>
+<sup>Combat hoverbike racing</sup><br>
+<sup><a href="games/hoverbrawl.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/thumbs/aurora-atelier.jpg" alt="Aurora 5 · Atelier" title="Play in browser" width="100%"></a><br>
+<b><a href="https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aurora 5 · Atelier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/thefuturrjfhejh/aurora-atelier">@thefuturrjfhejh</a></sup><br>
+<sup>Coastal driving game</sup><br>
+<sup><a href="https://github.com/thefuturrjfhejh/aurora-atelier">Source</a> · <a href="games/aurora-atelier.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2763,7 +2911,7 @@
 
 ## Fighting
 
-7 games
+9 games
 
 <table>
 <tr>
@@ -2820,8 +2968,20 @@
 <sup>Sword duel against a T. rex</sup><br>
 <sup><a href="games/rexblade.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/thumbs/smashfrnds.jpg" alt="SmashFrnds" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game/releases/tag/v4.1.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SmashFrnds&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Tahashib7/status/2133288477001413019">@Tahashib7</a></sup><br>
+<sup>2.5D platform fighter</sup><br>
+<sup><a href="https://github.com/TahashiburRahman/2.5D-smashfrnds-game">Source</a> · <a href="games/smashfrnds.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://splotch-production.up.railway.app"><img src="assets/thumbs/splotch.jpg" alt="Splotch" title="Play in browser" width="100%"></a><br>
+<b><a href="https://splotch-production.up.railway.app"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splotch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/GabrielHub/splotch">@GabrielHub</a></sup><br>
+<sup>3D elemental arena brawler</sup><br>
+<sup><a href="https://github.com/GabrielHub/splotch">Source</a> · <a href="games/splotch.md">Details</a> · Fable 5.2 +1</sup>
+</td>
 </tr>
 </table>
 
