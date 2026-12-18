@@ -4,61 +4,107 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>385</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>397</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 48 · <a href="#genre-simulation">模拟游戏</a> 50 · <a href="#genre-adventure">冒险与解谜</a> 95 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 94 · <a href="#genre-strategy">策略游戏</a> 23 · <a href="#genre-racing">竞速游戏</a> 31 · <a href="#genre-role-playing">角色扮演游戏</a> 19 · <a href="#genre-sports">体育游戏</a> 7 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 49 · <a href="#genre-simulation">模拟游戏</a> 52 · <a href="#genre-adventure">冒险与解谜</a> 96 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 97 · <a href="#genre-strategy">策略游戏</a> 24 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 20 · <a href="#genre-sports">体育游戏</a> 8 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-18）
+## 今日更新（2026-12-19）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://fangchenantek.github.io/signal-lost/?lang=en"><img src="assets/thumbs/signal-lost.jpg" alt="Signal Lost · 深空失联" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fangchenantek.github.io/signal-lost/?lang=en"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Signal Lost · 深空失联&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/fangchenantek/signal-lost">@fangchenantek</a></sup><br>
-<sup>科幻第一人称射击</sup><br>
-<sup><a href="https://github.com/fangchenantek/signal-lost">源码</a> · <a href="games/signal-lost.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+<a href="https://forcemultipliergame.com/"><img src="assets/thumbs/force-multiplier.jpg" alt="Force Multiplier" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://forcemultipliergame.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Force Multiplier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/bnoon1990/force-multiplier">@bnoon1990</a></sup><br>
+<sup>跑道射击与扩编</sup><br>
+<sup><a href="https://github.com/bnoon1990/force-multiplier">源码</a> · <a href="games/force-multiplier.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://zero-g-grill.pages.dev"><img src="assets/thumbs/zero-g-grill.jpg" alt="Zero-G Grill" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://zero-g-grill.pages.dev"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zero-G Grill&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/jay2u/zero-g-grill">@jay2u</a></sup><br>
-<sup>汉堡传送带经营</sup><br>
-<sup><a href="https://github.com/jay2u/zero-g-grill">源码</a> · <a href="games/zero-g-grill.zh-CN.md">详情</a></sup>
+<a href="https://last-stop-nine.vercel.app/"><img src="assets/thumbs/last-stop-mile-86.jpg" alt="Last Stop — Mile 86" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://last-stop-nine.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stop — Mile 86&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JessePeplinski/status/2133931486554599571">@JessePeplinski</a></sup><br>
+<sup>雨夜加油站模拟</sup><br>
+<sup><a href="games/last-stop-mile-86.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://plop.town/"><img src="assets/thumbs/plop-town.jpg" alt="Plop Town" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://plop.town/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Plop Town&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/etienne0101/plop.town">@etienne0101</a></sup><br>
-<sup>真实地图上的休闲城市建造</sup><br>
-<sup><a href="https://github.com/etienne0101/plop.town">源码</a> · <a href="games/plop-town.zh-CN.md">详情</a> · Opus 5.5</sup>
+<a href="https://craaie.github.io/skybound/"><img src="assets/thumbs/skybound-wingsuit.jpg" alt="SKYBOUND · 翼装飞行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://craaie.github.io/skybound/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SKYBOUND · 翼装飞行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Craaie1/status/2133748492611051629">@Craaie1</a></sup><br>
+<sup>3D 翼装飞行</sup><br>
+<sup><a href="games/skybound-wingsuit.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://wikimcodes.github.io/athena-ancient-athens/"><img src="assets/thumbs/athena-ancient-athens.jpg" alt="Athena — Ancient Athens" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://wikimcodes.github.io/athena-ancient-athens/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Athena — Ancient Athens&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/wikimcodes/athena-ancient-athens">@wikimcodes</a></sup><br>
-<sup>3D 历史探索与任务</sup><br>
-<sup><a href="https://github.com/wikimcodes/athena-ancient-athens">源码</a> · <a href="games/athena-ancient-athens.zh-CN.md">详情</a></sup>
+<a href="https://numan-ak.github.io/paket/"><img src="assets/thumbs/paket-firewall-escape.jpg" alt="Paket" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://numan-ak.github.io/paket/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/numan-ak/paket">@numan-ak</a></sup><br>
+<sup>精准躲避解谜</sup><br>
+<sup><a href="https://github.com/numan-ak/paket">源码</a> · <a href="games/paket-firewall-escape.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/klawrenceboxx/guitar-zero"><img src="assets/thumbs/guitar-zero.jpg" alt="Guitar Zero" title="自行运行或构建" width="100%"></a><br>
-<b><a href="https://github.com/klawrenceboxx/guitar-zero"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Guitar Zero&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/klawrenceboxx/guitar-zero">@klawrenceboxx</a></sup><br>
-<sup>用手机当吉他的节奏游戏</sup><br>
-<sup><a href="https://github.com/klawrenceboxx/guitar-zero">源码</a> · <a href="games/guitar-zero.zh-CN.md">详情</a> · Opus 5.5</sup>
+<a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/thumbs/gamechan-vs-notwork.jpg" alt="ゲームちゃん VS ノットワーク" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ゲームちゃん VS ノットワーク&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Yocchan_ai_9999/status/2133895813138895335">@Yocchan_ai_9999</a></sup><br>
+<sup>3D 头目战射击</sup><br>
+<sup><a href="games/gamechan-vs-notwork.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://lemilli.github.io/desert-run/"><img src="assets/thumbs/desert-run.jpg" alt="Desert Run" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://lemilli.github.io/desert-run/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Desert Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Lemilli/desert-run">@Lemilli</a></sup><br>
-<sup>2D 物理驾驶</sup><br>
-<sup><a href="https://github.com/Lemilli/desert-run">源码</a> · <a href="games/desert-run.zh-CN.md">详情</a></sup>
+<a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/thumbs/havoc-in-heaven-cloud-flight.jpg" alt="大闹天宫" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;大闹天宫&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/sts81998850/status/2133792988316971037">@sts81998850</a></sup><br>
+<sup>3D 神话空战动作</sup><br>
+<sup><a href="games/havoc-in-heaven-cloud-flight.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/thumbs/code-name-sky.jpg" alt="Code Name: SKY" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Code Name: SKY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Tee9ee/status/2133655379687133259">@Tee9ee</a></sup><br>
+<sup>限时管道跑酷</sup><br>
+<sup><a href="games/code-name-sky.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lifecore.geek-website.com/"><img src="assets/thumbs/refuse-ai-rule.jpg" alt="AIに支配されるなんてお断りだ！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lifecore.geek-website.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AIに支配されるなんてお断りだ！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/x13485178/status/2133550099947204713">@x13485178</a></sup><br>
+<sup>地下生态塔防</sup><br>
+<sup><a href="games/refuse-ai-rule.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kart.vishalmenda.com/"><img src="assets/thumbs/tilt-grand-prix.jpg" alt="Tilt Grand Prix" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kart.vishalmenda.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tilt Grand Prix&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/vishalmenda189/status/2133596360599613714">@vishalmenda189</a></sup><br>
+<sup>用手机当方向盘的派对卡丁车</sup><br>
+<sup><a href="games/tilt-grand-prix.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://voidrungame.vercel.app/"><img src="assets/thumbs/voidrun-winter-drive.jpg" alt="VOIDRUN — Winter Drive" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://voidrungame.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VOIDRUN — Winter Drive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thepanshu/status/2133560556690751576">@thepanshu</a></sup><br>
+<sup>3D 冬季公路驾驶</sup><br>
+<sup><a href="games/voidrun-winter-drive.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/thumbs/path-of-emi.jpg" alt="Path of Emi" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Path of Emi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Jarods_Journey/status/2133512171388850348">@Jarods_Journey</a></sup><br>
+<sup>3D 奇幻动作角色扮演</sup><br>
+<sup><a href="games/path-of-emi.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cruisingbones.com/"><img src="assets/thumbs/cruising-bones.jpg" alt="Cruising Bones" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cruisingbones.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cruising Bones&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/roelbuerra/status/2133558582193033568">@roelbuerra</a></sup><br>
+<sup>速降滑板</sup><br>
+<sup><a href="games/cruising-bones.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 </table>
@@ -67,7 +113,7 @@
 
 ## 射击游戏
 
-48 款游戏
+49 款游戏
 
 <table>
 <tr>
@@ -438,13 +484,24 @@
 <sup><a href="https://github.com/fangchenantek/signal-lost">源码</a> · <a href="games/signal-lost.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://forcemultipliergame.com/"><img src="assets/thumbs/force-multiplier.jpg" alt="Force Multiplier" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://forcemultipliergame.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Force Multiplier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/bnoon1990/force-multiplier">@bnoon1990</a></sup><br>
+<sup>跑道射击与扩编</sup><br>
+<sup><a href="https://github.com/bnoon1990/force-multiplier">源码</a> · <a href="games/force-multiplier.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## 模拟游戏
 
-50 款游戏
+52 款游戏
 
 <table>
 <tr>
@@ -830,6 +887,23 @@
 <sup>真实地图上的休闲城市建造</sup><br>
 <sup><a href="https://github.com/etienne0101/plop.town">源码</a> · <a href="games/plop-town.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://last-stop-nine.vercel.app/"><img src="assets/thumbs/last-stop-mile-86.jpg" alt="Last Stop — Mile 86" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://last-stop-nine.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stop — Mile 86&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/JessePeplinski/status/2133931486554599571">@JessePeplinski</a></sup><br>
+<sup>雨夜加油站模拟</sup><br>
+<sup><a href="games/last-stop-mile-86.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://craaie.github.io/skybound/"><img src="assets/thumbs/skybound-wingsuit.jpg" alt="SKYBOUND · 翼装飞行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://craaie.github.io/skybound/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SKYBOUND · 翼装飞行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Craaie1/status/2133748492611051629">@Craaie1</a></sup><br>
+<sup>3D 翼装飞行</sup><br>
+<sup><a href="games/skybound-wingsuit.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -838,7 +912,7 @@
 
 ## 冒险与解谜
 
-95 款游戏
+96 款游戏
 
 <table>
 <tr>
@@ -1569,7 +1643,13 @@
 <sup>3D 历史探索与任务</sup><br>
 <sup><a href="https://github.com/wikimcodes/athena-ancient-athens">源码</a> · <a href="games/athena-ancient-athens.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://numan-ak.github.io/paket/"><img src="assets/thumbs/paket-firewall-escape.jpg" alt="Paket" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://numan-ak.github.io/paket/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/numan-ak/paket">@numan-ak</a></sup><br>
+<sup>精准躲避解谜</sup><br>
+<sup><a href="https://github.com/numan-ak/paket">源码</a> · <a href="games/paket-firewall-escape.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
 </tr>
 </table>
 
@@ -1649,7 +1729,7 @@
 
 ## 动作游戏
 
-94 款游戏
+97 款游戏
 
 <table>
 <tr>
@@ -2373,6 +2453,29 @@
 <sup>用手机当吉他的节奏游戏</sup><br>
 <sup><a href="https://github.com/klawrenceboxx/guitar-zero">源码</a> · <a href="games/guitar-zero.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/thumbs/gamechan-vs-notwork.jpg" alt="ゲームちゃん VS ノットワーク" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ゲームちゃん VS ノットワーク&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Yocchan_ai_9999/status/2133895813138895335">@Yocchan_ai_9999</a></sup><br>
+<sup>3D 头目战射击</sup><br>
+<sup><a href="games/gamechan-vs-notwork.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/thumbs/havoc-in-heaven-cloud-flight.jpg" alt="大闹天宫" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;大闹天宫&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/sts81998850/status/2133792988316971037">@sts81998850</a></sup><br>
+<sup>3D 神话空战动作</sup><br>
+<sup><a href="games/havoc-in-heaven-cloud-flight.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/thumbs/code-name-sky.jpg" alt="Code Name: SKY" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Code Name: SKY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Tee9ee/status/2133655379687133259">@Tee9ee</a></sup><br>
+<sup>限时管道跑酷</sup><br>
+<sup><a href="games/code-name-sky.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2382,7 +2485,7 @@
 
 ## 策略游戏
 
-23 款游戏
+24 款游戏
 
 <table>
 <tr>
@@ -2561,7 +2664,13 @@
 <sup>战术卡牌骰子对战</sup><br>
 <sup><a href="https://github.com/sat-l/gridbound-duel">源码</a> · <a href="games/gridbound-duel.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://lifecore.geek-website.com/"><img src="assets/thumbs/refuse-ai-rule.jpg" alt="AIに支配されるなんてお断りだ！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lifecore.geek-website.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;AIに支配されるなんてお断りだ！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/x13485178/status/2133550099947204713">@x13485178</a></sup><br>
+<sup>地下生态塔防</sup><br>
+<sup><a href="games/refuse-ai-rule.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 </tr>
 </table>
 
@@ -2569,7 +2678,7 @@
 
 ## 竞速游戏
 
-31 款游戏
+33 款游戏
 
 <table>
 <tr>
@@ -2810,8 +2919,20 @@
 <sup>2D 物理驾驶</sup><br>
 <sup><a href="https://github.com/Lemilli/desert-run">源码</a> · <a href="games/desert-run.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kart.vishalmenda.com/"><img src="assets/thumbs/tilt-grand-prix.jpg" alt="Tilt Grand Prix" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kart.vishalmenda.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tilt Grand Prix&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/vishalmenda189/status/2133596360599613714">@vishalmenda189</a></sup><br>
+<sup>用手机当方向盘的派对卡丁车</sup><br>
+<sup><a href="games/tilt-grand-prix.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://voidrungame.vercel.app/"><img src="assets/thumbs/voidrun-winter-drive.jpg" alt="VOIDRUN — Winter Drive" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://voidrungame.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VOIDRUN — Winter Drive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/thepanshu/status/2133560556690751576">@thepanshu</a></sup><br>
+<sup>3D 冬季公路驾驶</sup><br>
+<sup><a href="games/voidrun-winter-drive.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2819,7 +2940,7 @@
 
 ## 角色扮演游戏
 
-19 款游戏
+20 款游戏
 
 <table>
 <tr>
@@ -2968,7 +3089,13 @@
 <sup>回合制 Roguelike</sup><br>
 <sup><a href="https://github.com/tomasz-grzeskowiak/witch-and-whiskers">源码</a> · <a href="games/witch-and-whiskers.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/thumbs/path-of-emi.jpg" alt="Path of Emi" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Path of Emi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Jarods_Journey/status/2133512171388850348">@Jarods_Journey</a></sup><br>
+<sup>3D 奇幻动作角色扮演</sup><br>
+<sup><a href="games/path-of-emi.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2977,7 +3104,7 @@
 
 ## 体育游戏
 
-7 款游戏
+8 款游戏
 
 <table>
 <tr>
@@ -3034,7 +3161,13 @@
 <sup>马拉松跑步</sup><br>
 <sup><a href="https://github.com/leochiu-a/marathon">源码</a> · <a href="games/run-taipei-42k.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cruisingbones.com/"><img src="assets/thumbs/cruising-bones.jpg" alt="Cruising Bones" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cruisingbones.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cruising Bones&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/roelbuerra/status/2133558582193033568">@roelbuerra</a></sup><br>
+<sup>速降滑板</sup><br>
+<sup><a href="games/cruising-bones.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
