@@ -4,18 +4,25 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>413</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>414</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 54 · <a href="#genre-adventure">冒险与解谜</a> 102 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 100 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 55 · <a href="#genre-adventure">冒险与解谜</a> 102 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 100 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
-<p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
+<p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
 ## 今日更新（2026-12-21）
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://bitsandbobbers.com/"><img src="assets/thumbs/bits-and-bobbers.jpg" alt="Bits &amp; Bobbers" title="浏览器观战" width="100%"></a><br>
+<b><a href="https://bitsandbobbers.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bits &amp; Bobbers&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://bitsandbobbers.com/build">Starshade</a></sup><br>
+<sup>机器人钓鱼模拟（观战）</sup><br>
+<sup><a href="games/bits-and-bobbers.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/thumbs/all-our-little-eternities.jpg" alt="我们的小小永恒" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;我们的小小永恒&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +37,8 @@
 <sup>单键时机解谜</sup><br>
 <sup><a href="games/dew-process.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="贝尔事务所：小村疑案" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;贝尔事务所：小村疑案&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -37,8 +46,6 @@
 <sup>点击式侦探故事</sup><br>
 <sup><a href="games/bell-and-associates-little-common.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="星光缎带" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星光缎带&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,6 +60,8 @@
 <sup>闪避时机街机</sup><br>
 <sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">源码</a> · <a href="games/feline-navidad.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="微观麻烦" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;微观麻烦&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,8 +69,6 @@
 <sup>微观塔防</sup><br>
 <sup><a href="games/smaller-problems.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS 骑行竞速" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS 骑行竞速&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,7 +76,6 @@
 <sup>3D 自行车计时竞速</sup><br>
 <sup><a href="games/rollaps.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -472,7 +478,7 @@
 
 ## 模拟游戏
 
-54 款游戏
+55 款游戏
 
 <table>
 <tr>
@@ -888,6 +894,17 @@
 <sup>马车驾驶模拟</sup><br>
 <sup><a href="games/caravan-atlas.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bitsandbobbers.com/"><img src="assets/thumbs/bits-and-bobbers.jpg" alt="Bits &amp; Bobbers" title="浏览器观战" width="100%"></a><br>
+<b><a href="https://bitsandbobbers.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bits &amp; Bobbers&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://bitsandbobbers.com/build">Starshade</a></sup><br>
+<sup>机器人钓鱼模拟（观战）</sup><br>
+<sup><a href="games/bits-and-bobbers.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
