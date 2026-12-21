@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>410</b> games · <b>11</b> genres</p>
+<p align="center"><b>413</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 54 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 101 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 99 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 9 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 54 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 102 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 100 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,20 +31,43 @@
 <sup><a href="games/dew-process.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="Bell &amp; Associates: Little Common" title="Play in browser" width="100%"></a><br>
+<b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bell &amp; Associates: Little Common&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anjao.itch.io/bell-and-associates">@anjao</a></sup><br>
+<sup>Point-and-click detective story</sup><br>
+<sup><a href="games/bell-and-associates-little-common.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="STARRIBBON" title="Play in browser" width="100%"></a><br>
 <b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STARRIBBON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://cozypaperstudio.itch.io/starribbon">@cozypaperstudio</a></sup><br>
 <sup>Simultaneous-turn arcade survival</sup><br>
 <sup><a href="games/starribbon.md">Details</a></sup>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/thumbs/feline-navidad.jpg" alt="FELINE NAVIDAD" title="Play in browser" width="100%"></a><br>
+<b><a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FELINE NAVIDAD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">@danyiimp</a></sup><br>
+<sup>Timing and dodging arcade game</sup><br>
+<sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">Source</a> · <a href="games/feline-navidad.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="Smaller Problems" title="Play in browser" width="100%"></a><br>
 <b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Smaller Problems&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://atlas-house.itch.io/smaller-problems">@atlas-house</a></sup><br>
 <sup>Microscopic tower defense</sup><br>
 <sup><a href="games/smaller-problems.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/26">@b0ndt</a></sup><br>
+<sup>3D cycling time trials</sup><br>
+<sup><a href="games/rollaps.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -872,7 +895,7 @@
 
 ## Adventure & puzzles
 
-101 games
+102 games
 
 <table>
 <tr>
@@ -1649,7 +1672,13 @@
 <sup>One-button timing puzzle</sup><br>
 <sup><a href="games/dew-process.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="Bell &amp; Associates: Little Common" title="Play in browser" width="100%"></a><br>
+<b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bell &amp; Associates: Little Common&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anjao.itch.io/bell-and-associates">@anjao</a></sup><br>
+<sup>Point-and-click detective story</sup><br>
+<sup><a href="games/bell-and-associates-little-common.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1729,7 +1758,7 @@
 
 ## Action
 
-99 games
+100 games
 
 <table>
 <tr>
@@ -2491,6 +2520,17 @@
 <sup><a href="games/starribbon.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/thumbs/feline-navidad.jpg" alt="FELINE NAVIDAD" title="Play in browser" width="100%"></a><br>
+<b><a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FELINE NAVIDAD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">@danyiimp</a></sup><br>
+<sup>Timing and dodging arcade game</sup><br>
+<sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">Source</a> · <a href="games/feline-navidad.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
@@ -3133,7 +3173,7 @@
 
 ## Sports
 
-9 games
+10 games
 
 <table>
 <tr>
@@ -3204,6 +3244,17 @@
 <sup>Toy ski jumper racing</sup><br>
 <sup><a href="https://github.com/Walgermo/lommehopp">Source</a> · <a href="games/lommehopp.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/26">@b0ndt</a></sup><br>
+<sup>3D cycling time trials</sup><br>
+<sup><a href="games/rollaps.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

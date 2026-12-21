@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>410</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>413</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 54 · <a href="#genre-adventure">冒险与解谜</a> 101 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 99 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 9 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 54 · <a href="#genre-adventure">冒险与解谜</a> 102 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 100 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 9 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,20 +31,43 @@
 <sup><a href="games/dew-process.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="贝尔事务所：小村疑案" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;贝尔事务所：小村疑案&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anjao.itch.io/bell-and-associates">@anjao</a></sup><br>
+<sup>点击式侦探故事</sup><br>
+<sup><a href="games/bell-and-associates-little-common.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="星光缎带" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星光缎带&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://cozypaperstudio.itch.io/starribbon">@cozypaperstudio</a></sup><br>
 <sup>同步回合生存街机</sup><br>
 <sup><a href="games/starribbon.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/thumbs/feline-navidad.jpg" alt="猫咪圣诞夜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫咪圣诞夜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">@danyiimp</a></sup><br>
+<sup>闪避时机街机</sup><br>
+<sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">源码</a> · <a href="games/feline-navidad.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="微观麻烦" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;微观麻烦&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://atlas-house.itch.io/smaller-problems">@atlas-house</a></sup><br>
 <sup>微观塔防</sup><br>
 <sup><a href="games/smaller-problems.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS 骑行竞速" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS 骑行竞速&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/26">@b0ndt</a></sup><br>
+<sup>3D 自行车计时竞速</sup><br>
+<sup><a href="games/rollaps.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -872,7 +895,7 @@
 
 ## 冒险与解谜
 
-101 款游戏
+102 款游戏
 
 <table>
 <tr>
@@ -1649,7 +1672,13 @@
 <sup>单键时机解谜</sup><br>
 <sup><a href="games/dew-process.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="贝尔事务所：小村疑案" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;贝尔事务所：小村疑案&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anjao.itch.io/bell-and-associates">@anjao</a></sup><br>
+<sup>点击式侦探故事</sup><br>
+<sup><a href="games/bell-and-associates-little-common.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1729,7 +1758,7 @@
 
 ## 动作游戏
 
-99 款游戏
+100 款游戏
 
 <table>
 <tr>
@@ -2491,6 +2520,17 @@
 <sup><a href="games/starribbon.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/thumbs/feline-navidad.jpg" alt="猫咪圣诞夜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫咪圣诞夜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">@danyiimp</a></sup><br>
+<sup>闪避时机街机</sup><br>
+<sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">源码</a> · <a href="games/feline-navidad.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
@@ -3133,7 +3173,7 @@
 
 ## 体育游戏
 
-9 款游戏
+10 款游戏
 
 <table>
 <tr>
@@ -3204,6 +3244,17 @@
 <sup>玩具跳台滑雪竞速</sup><br>
 <sup><a href="https://github.com/Walgermo/lommehopp">源码</a> · <a href="games/lommehopp.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS 骑行竞速" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS 骑行竞速&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/26">@b0ndt</a></sup><br>
+<sup>3D 自行车计时竞速</sup><br>
+<sup><a href="games/rollaps.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
