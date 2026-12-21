@@ -4,177 +4,50 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>406</b> games · <b>11</b> genres</p>
+<p align="center"><b>410</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 54 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 99 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 98 · <a href="#genre-strategy">Strategy</a> 24 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 9 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 54 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 101 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 99 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 9 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-19)
+## Today’s additions (2026-12-21)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://forcemultipliergame.com/"><img src="assets/thumbs/force-multiplier.jpg" alt="Force Multiplier" title="Play in browser" width="100%"></a><br>
-<b><a href="https://forcemultipliergame.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Force Multiplier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/bnoon1990/force-multiplier">@bnoon1990</a></sup><br>
-<sup>Lane shooter squad builder</sup><br>
-<sup><a href="https://github.com/bnoon1990/force-multiplier">Source</a> · <a href="games/force-multiplier.md">Details</a> · Opus 5.5</sup>
+<a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/thumbs/all-our-little-eternities.jpg" alt="All Our Little Eternities" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;All Our Little Eternities&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gryxitl.itch.io/all-our-little-eternities">@gryxitl</a></sup><br>
+<sup>Dungeon-building puzzle and FPS</sup><br>
+<sup><a href="games/all-our-little-eternities.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://sakugetu2000.itch.io/hyakuya-frontline-raimei"><img src="assets/thumbs/hyakuya-frontline-raimei.jpg" alt="Hyakuya Frontline — RAIMEI" title="Download" width="100%"></a><br>
-<b><a href="https://sakugetu2000.itch.io/hyakuya-frontline-raimei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Hyakuya Frontline — RAIMEI&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/kiyoshi_shin/status/2134072256787857428">@kiyoshi_shin</a></sup><br>
-<sup>Mech shooter</sup><br>
-<sup><a href="games/hyakuya-frontline-raimei.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/thumbs/dew-process.jpg" alt="Dew Process" title="Play in browser" width="100%"></a><br>
+<b><a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Process&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xiaoxiaobaiyyds.itch.io/dew-process">@xiaoxiaobaiyyds</a></sup><br>
+<sup>One-button timing puzzle</sup><br>
+<sup><a href="games/dew-process.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://last-stop-nine.vercel.app/"><img src="assets/thumbs/last-stop-mile-86.jpg" alt="Last Stop — Mile 86" title="Play in browser" width="100%"></a><br>
-<b><a href="https://last-stop-nine.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stop — Mile 86&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/JessePeplinski/status/2133931486554599571">@JessePeplinski</a></sup><br>
-<sup>Rainy gas station simulator</sup><br>
-<sup><a href="games/last-stop-mile-86.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="STARRIBBON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STARRIBBON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cozypaperstudio.itch.io/starribbon">@cozypaperstudio</a></sup><br>
+<sup>Simultaneous-turn arcade survival</sup><br>
+<sup><a href="games/starribbon.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://craaie.github.io/skybound/"><img src="assets/thumbs/skybound-wingsuit.jpg" alt="SKYBOUND" title="Play in browser" width="100%"></a><br>
-<b><a href="https://craaie.github.io/skybound/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SKYBOUND&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Craaie1/status/2133748492611051629">@Craaie1</a></sup><br>
-<sup>3D wingsuit flying</sup><br>
-<sup><a href="games/skybound-wingsuit.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="Smaller Problems" title="Play in browser" width="100%"></a><br>
+<b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Smaller Problems&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://atlas-house.itch.io/smaller-problems">@atlas-house</a></sup><br>
+<sup>Microscopic tower defense</sup><br>
+<sup><a href="games/smaller-problems.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://alexus2mad.github.io/tidepool/"><img src="assets/thumbs/tidepool.jpg" alt="tidepool" title="Play in browser" width="100%"></a><br>
-<b><a href="https://alexus2mad.github.io/tidepool/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;tidepool&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/alexus2mad/tidepool">@alexus2mad</a></sup><br>
-<sup>Artificial-life ecosystem sandbox</sup><br>
-<sup><a href="https://github.com/alexus2mad/tidepool">Source</a> · <a href="games/tidepool.md">Details</a> · Opus 5.5</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://play.taptap.com/g/m84upc-caravan-atlas"><img src="assets/thumbs/caravan-atlas.jpg" alt="Caravan Atlas" title="Play in browser" width="100%"></a><br>
-<b><a href="https://play.taptap.com/g/m84upc-caravan-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Caravan Atlas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/zkyo/status/2133917637629665437">@zkyo</a></sup><br>
-<sup>Horse-drawn carriage driving</sup><br>
-<sup><a href="games/caravan-atlas.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://numan-ak.github.io/paket/"><img src="assets/thumbs/paket-firewall-escape.jpg" alt="Paket" title="Play in browser" width="100%"></a><br>
-<b><a href="https://numan-ak.github.io/paket/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/numan-ak/paket">@numan-ak</a></sup><br>
-<sup>Precision dodge puzzle</sup><br>
-<sup><a href="https://github.com/numan-ak/paket">Source</a> · <a href="games/paket-firewall-escape.md">Details</a> · Opus 5.5</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://dear-shopkeeper.purplemile8.chatgpt.site/"><img src="assets/thumbs/dear-shopkeeper.jpg" alt="Dear Shopkeeper" title="Play in browser" width="100%"></a><br>
-<b><a href="https://dear-shopkeeper.purplemile8.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dear Shopkeeper&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/J_Propar/status/2134063837456281679">@J_Propar</a></sup><br>
-<sup>Short bakery story</sup><br>
-<sup><a href="games/dear-shopkeeper.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://jacksonic.github.io/Aerostat-infinite/"><img src="assets/thumbs/aerostat-infinite.jpg" alt="Aerostat: New York 1934" title="Play in browser" width="100%"></a><br>
-<b><a href="https://jacksonic.github.io/Aerostat-infinite/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aerostat: New York 1934&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/jacksonic/Aerostat-infinite">@jacksonic</a></sup><br>
-<sup>First-person 1930s exploration</sup><br>
-<sup><a href="https://github.com/jacksonic/Aerostat-infinite">Source</a> · <a href="games/aerostat-infinite.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://moayad667.itch.io/loaf-tower"><img src="assets/thumbs/loaf-tower.jpg" alt="Loaf Tower" title="Play in browser" width="100%"></a><br>
-<b><a href="https://moayad667.itch.io/loaf-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Loaf Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://moayad667.itch.io/loaf-tower">@moayad667</a></sup><br>
-<sup>One-tap cat stacking</sup><br>
-<sup><a href="games/loaf-tower.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/thumbs/gamechan-vs-notwork.jpg" alt="Game-chan vs Notwork" title="Play in browser" width="100%"></a><br>
-<b><a href="https://gamechan-vs-notwork.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Game-chan vs Notwork&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Yocchan_ai_9999/status/2133895813138895335">@Yocchan_ai_9999</a></sup><br>
-<sup>3D boss-fight shooter</sup><br>
-<sup><a href="games/gamechan-vs-notwork.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/thumbs/havoc-in-heaven-cloud-flight.jpg" alt="Havoc in Heaven" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sun090909090.github.io/wukong-cloud-flight/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Havoc in Heaven&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/sts81998850/status/2133792988316971037">@sts81998850</a></sup><br>
-<sup>3D aerial mythology action</sup><br>
-<sup><a href="games/havoc-in-heaven-cloud-flight.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/thumbs/code-name-sky.jpg" alt="Code Name: SKY" title="Play in browser" width="100%"></a><br>
-<b><a href="https://opengame.io/g/y6t3gdeq7d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Code Name: SKY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Tee9ee/status/2133655379687133259">@Tee9ee</a></sup><br>
-<sup>Timed tube runner</sup><br>
-<sup><a href="games/code-name-sky.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://heart-of-the-abyss.wojciechkrol.chatgpt.site/"><img src="assets/thumbs/heart-of-the-abyss.jpg" alt="Heart of the Abyss" title="Play in browser" width="100%"></a><br>
-<b><a href="https://heart-of-the-abyss.wojciechkrol.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Heart of the Abyss&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/_wojciechkrol/status/2131818705323688115">@_wojciechkrol</a></sup><br>
-<sup>3D co-op hero battler</sup><br>
-<sup><a href="games/heart-of-the-abyss.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://lifecore.geek-website.com/"><img src="assets/thumbs/refuse-ai-rule.jpg" alt="No Thanks to AI Rule" title="Play in browser" width="100%"></a><br>
-<b><a href="https://lifecore.geek-website.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;No Thanks to AI Rule&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/x13485178/status/2133550099947204713">@x13485178</a></sup><br>
-<sup>Underground ecosystem defense</sup><br>
-<sup><a href="games/refuse-ai-rule.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://kart.vishalmenda.com/"><img src="assets/thumbs/tilt-grand-prix.jpg" alt="Tilt Grand Prix" title="Play in browser" width="100%"></a><br>
-<b><a href="https://kart.vishalmenda.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tilt Grand Prix&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/vishalmenda189/status/2133596360599613714">@vishalmenda189</a></sup><br>
-<sup>Party kart racing with phone steering</sup><br>
-<sup><a href="games/tilt-grand-prix.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://voidrungame.vercel.app/"><img src="assets/thumbs/voidrun-winter-drive.jpg" alt="VOIDRUN — Winter Drive" title="Play in browser" width="100%"></a><br>
-<b><a href="https://voidrungame.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VOIDRUN — Winter Drive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/thepanshu/status/2133560556690751576">@thepanshu</a></sup><br>
-<sup>3D winter highway driving</sup><br>
-<sup><a href="games/voidrun-winter-drive.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/thumbs/path-of-emi.jpg" alt="Path of Emi" title="Play in browser" width="100%"></a><br>
-<b><a href="https://path-of-emi.jmica.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Path of Emi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Jarods_Journey/status/2133512171388850348">@Jarods_Journey</a></sup><br>
-<sup>3D fantasy action RPG</sup><br>
-<sup><a href="games/path-of-emi.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://wingsofatlas.com/"><img src="assets/thumbs/wings-of-atlas.jpg" alt="Wings of Atlas" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wingsofatlas.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wings of Atlas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/tedcarrofficial/status/2134080842687455408">@tedcarrofficial</a></sup><br>
-<sup>Browser open-world MMORPG</sup><br>
-<sup><a href="games/wings-of-atlas.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://cruisingbones.com/"><img src="assets/thumbs/cruising-bones.jpg" alt="Cruising Bones" title="Play in browser" width="100%"></a><br>
-<b><a href="https://cruisingbones.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cruising Bones&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/roelbuerra/status/2133558582193033568">@roelbuerra</a></sup><br>
-<sup>Downhill skateboarding</sup><br>
-<sup><a href="games/cruising-bones.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://lommehopp.com/"><img src="assets/thumbs/lommehopp.jpg" alt="Lommehopp" title="Play in browser" width="100%"></a><br>
-<b><a href="https://lommehopp.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lommehopp&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Walgermo/lommehopp">@Walgermo</a></sup><br>
-<sup>Toy ski jumper racing</sup><br>
-<sup><a href="https://github.com/Walgermo/lommehopp">Source</a> · <a href="games/lommehopp.md">Details</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -999,7 +872,7 @@
 
 ## Adventure & puzzles
 
-99 games
+101 games
 
 <table>
 <tr>
@@ -1761,6 +1634,23 @@
 <sup><a href="games/loaf-tower.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/thumbs/all-our-little-eternities.jpg" alt="All Our Little Eternities" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;All Our Little Eternities&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gryxitl.itch.io/all-our-little-eternities">@gryxitl</a></sup><br>
+<sup>Dungeon-building puzzle and FPS</sup><br>
+<sup><a href="games/all-our-little-eternities.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/thumbs/dew-process.jpg" alt="Dew Process" title="Play in browser" width="100%"></a><br>
+<b><a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Process&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xiaoxiaobaiyyds.itch.io/dew-process">@xiaoxiaobaiyyds</a></sup><br>
+<sup>One-button timing puzzle</sup><br>
+<sup><a href="games/dew-process.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1839,7 +1729,7 @@
 
 ## Action
 
-98 games
+99 games
 
 <table>
 <tr>
@@ -2593,7 +2483,13 @@
 <sup>3D co-op hero battler</sup><br>
 <sup><a href="games/heart-of-the-abyss.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="STARRIBBON" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STARRIBBON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cozypaperstudio.itch.io/starribbon">@cozypaperstudio</a></sup><br>
+<sup>Simultaneous-turn arcade survival</sup><br>
+<sup><a href="games/starribbon.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2601,7 +2497,7 @@
 
 ## Strategy
 
-24 games
+25 games
 
 <table>
 <tr>
@@ -2787,6 +2683,17 @@
 <sup>Underground ecosystem defense</sup><br>
 <sup><a href="games/refuse-ai-rule.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="Smaller Problems" title="Play in browser" width="100%"></a><br>
+<b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Smaller Problems&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://atlas-house.itch.io/smaller-problems">@atlas-house</a></sup><br>
+<sup>Microscopic tower defense</sup><br>
+<sup><a href="games/smaller-problems.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
