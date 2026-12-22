@@ -4,78 +4,49 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>414</b> games · <b>11</b> genres</p>
+<p align="center"><b>418</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 55 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 102 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 100 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 9 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 56 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 103 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 101 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-21)
+## Today’s additions (2026-12-22)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bitsandbobbers.com/"><img src="assets/thumbs/bits-and-bobbers.jpg" alt="Bits &amp; Bobbers" title="Watch in browser" width="100%"></a><br>
-<b><a href="https://bitsandbobbers.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bits &amp; Bobbers&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bitsandbobbers.com/build">Starshade</a></sup><br>
-<sup>Robot fishing simulation (spectate)</sup><br>
-<sup><a href="games/bits-and-bobbers.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://purrpier.com/"><img src="assets/thumbs/purr-pier.jpg" alt="Purr Pier" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrpier.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Purr Pier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starshade16.itch.io/purr-pier">@starshade16</a></sup><br>
+<sup>Cozy online fishing</sup><br>
+<sup><a href="games/purr-pier.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/thumbs/all-our-little-eternities.jpg" alt="All Our Little Eternities" title="Play in browser" width="100%"></a><br>
-<b><a href="https://gryxitl.itch.io/all-our-little-eternities"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;All Our Little Eternities&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://gryxitl.itch.io/all-our-little-eternities">@gryxitl</a></sup><br>
-<sup>Dungeon-building puzzle and FPS</sup><br>
-<sup><a href="games/all-our-little-eternities.md">Details</a></sup>
+<a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/thumbs/one-of-them-moved.jpg" alt="One of Them Moved" title="Play in browser" width="100%"></a><br>
+<b><a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One of Them Moved&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved">@forbiddenfruitproductions</a></sup><br>
+<sup>Miniature stealth adventure</sup><br>
+<sup><a href="games/one-of-them-moved.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/thumbs/dew-process.jpg" alt="Dew Process" title="Play in browser" width="100%"></a><br>
-<b><a href="https://xiaoxiaobaiyyds.itch.io/dew-process"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Process&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://xiaoxiaobaiyyds.itch.io/dew-process">@xiaoxiaobaiyyds</a></sup><br>
-<sup>One-button timing puzzle</sup><br>
-<sup><a href="games/dew-process.md">Details</a></sup>
+<a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/thumbs/junkyard-bloodsport.jpg" alt="Junkyard Bloodsport" title="Play in browser" width="100%"></a><br>
+<b><a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Junkyard Bloodsport&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
+<sup>Vehicle demolition brawl</sup><br>
+<sup><a href="games/junkyard-bloodsport.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://anjao.itch.io/bell-and-associates"><img src="assets/thumbs/bell-and-associates-little-common.jpg" alt="Bell &amp; Associates: Little Common" title="Play in browser" width="100%"></a><br>
-<b><a href="https://anjao.itch.io/bell-and-associates"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Bell &amp; Associates: Little Common&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://anjao.itch.io/bell-and-associates">@anjao</a></sup><br>
-<sup>Point-and-click detective story</sup><br>
-<sup><a href="games/bell-and-associates-little-common.md">Details</a></sup>
+<a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/thumbs/sundown-wildlife.jpg" alt="Sundown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sundown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">@Jiawen-Zhang111</a></sup><br>
+<sup>Wildlife fighting sandbox</sup><br>
+<sup><a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">Source</a> · <a href="games/sundown-wildlife.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/thumbs/starribbon.jpg" alt="STARRIBBON" title="Play in browser" width="100%"></a><br>
-<b><a href="https://cozypaperstudio.itch.io/starribbon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STARRIBBON&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://cozypaperstudio.itch.io/starribbon">@cozypaperstudio</a></sup><br>
-<sup>Simultaneous-turn arcade survival</sup><br>
-<sup><a href="games/starribbon.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/thumbs/feline-navidad.jpg" alt="FELINE NAVIDAD" title="Play in browser" width="100%"></a><br>
-<b><a href="https://danyiimp.github.io/astra-worlds-2026-feline-navidad/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;FELINE NAVIDAD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">@danyiimp</a></sup><br>
-<sup>Timing and dodging arcade game</sup><br>
-<sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">Source</a> · <a href="games/feline-navidad.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/thumbs/smaller-problems.jpg" alt="Smaller Problems" title="Play in browser" width="100%"></a><br>
-<b><a href="https://atlas-house.itch.io/smaller-problems"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Smaller Problems&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://atlas-house.itch.io/smaller-problems">@atlas-house</a></sup><br>
-<sup>Microscopic tower defense</sup><br>
-<sup><a href="games/smaller-problems.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/thumbs/rollaps.jpg" alt="ROLLAPS" title="Play in browser" width="100%"></a><br>
-<b><a href="https://rollaps.com/?lang=en#porto-sole"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ROLLAPS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/26">@b0ndt</a></sup><br>
-<sup>3D cycling time trials</sup><br>
-<sup><a href="games/rollaps.md">Details</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -478,7 +449,7 @@
 
 ## Simulation
 
-55 games
+56 games
 
 <table>
 <tr>
@@ -903,7 +874,13 @@
 <sup>Robot fishing simulation (spectate)</sup><br>
 <sup><a href="games/bits-and-bobbers.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://purrpier.com/"><img src="assets/thumbs/purr-pier.jpg" alt="Purr Pier" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrpier.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Purr Pier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starshade16.itch.io/purr-pier">@starshade16</a></sup><br>
+<sup>Cozy online fishing</sup><br>
+<sup><a href="games/purr-pier.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -912,7 +889,7 @@
 
 ## Adventure & puzzles
 
-102 games
+103 games
 
 <table>
 <tr>
@@ -1697,6 +1674,17 @@
 <sup><a href="games/bell-and-associates-little-common.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/thumbs/one-of-them-moved.jpg" alt="One of Them Moved" title="Play in browser" width="100%"></a><br>
+<b><a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One of Them Moved&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved">@forbiddenfruitproductions</a></sup><br>
+<sup>Miniature stealth adventure</sup><br>
+<sup><a href="games/one-of-them-moved.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1775,7 +1763,7 @@
 
 ## Action
 
-100 games
+101 games
 
 <table>
 <tr>
@@ -2545,7 +2533,13 @@
 <sup>Timing and dodging arcade game</sup><br>
 <sup><a href="https://github.com/danyiimp/astra-worlds-2026-feline-navidad">Source</a> · <a href="games/feline-navidad.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/thumbs/junkyard-bloodsport.jpg" alt="Junkyard Bloodsport" title="Play in browser" width="100%"></a><br>
+<b><a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Junkyard Bloodsport&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
+<sup>Vehicle demolition brawl</sup><br>
+<sup><a href="games/junkyard-bloodsport.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3279,7 +3273,7 @@
 
 ## Fighting
 
-9 games
+10 games
 
 <table>
 <tr>
@@ -3350,6 +3344,17 @@
 <sup>3D elemental arena brawler</sup><br>
 <sup><a href="https://github.com/GabrielHub/splotch">Source</a> · <a href="games/splotch.md">Details</a> · Fable 5.2 +1</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/thumbs/sundown-wildlife.jpg" alt="Sundown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sundown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">@Jiawen-Zhang111</a></sup><br>
+<sup>Wildlife fighting sandbox</sup><br>
+<sup><a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">Source</a> · <a href="games/sundown-wildlife.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
