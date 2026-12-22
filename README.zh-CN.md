@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>418</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>424</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 56 · <a href="#genre-adventure">冒险与解谜</a> 103 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 101 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 56 · <a href="#genre-adventure">冒险与解谜</a> 106 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 104 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,11 +31,57 @@
 <sup><a href="games/one-of-them-moved.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://flxrnc.github.io/black-ice/"><img src="assets/thumbs/black-ice.jpg" alt="黑冰" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://flxrnc.github.io/black-ice/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黑冰&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/flxrnc/black-ice">@flxrnc</a></sup><br>
+<sup>第一人称雪夜探索</sup><br>
+<sup><a href="https://github.com/flxrnc/black-ice">源码</a> · <a href="games/black-ice.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/thumbs/a-lantern-to-lend.jpg" alt="借你一盏灯" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;借你一盏灯&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/a-lantern-to-lend">@feijiedeai</a></sup><br>
+<sup>灯光连线解谜</sup><br>
+<sup><a href="games/a-lantern-to-lend.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/thumbs/snowglobe-lullaby.jpg" alt="雪花球摇篮曲" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪花球摇篮曲&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/snowglobe-lullaby">@fengjia666</a></sup><br>
+<sup>倾斜滚动解谜</sup><br>
+<sup><a href="games/snowglobe-lullaby.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/thumbs/junkyard-bloodsport.jpg" alt="废车场大乱斗" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;废车场大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
 <sup>载具碰撞竞技</sup><br>
 <sup><a href="games/junkyard-bloodsport.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/thumbs/a-snowball-in-hell.jpg" alt="地狱里的雪球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;地狱里的雪球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nlhackerton.itch.io/a-snowball-in-hell">@nlhackerton</a></sup><br>
+<sup>单键飞行送货</sup><br>
+<sup><a href="https://github.com/NL-Hackerton/winter-genjam-snowball">源码</a> · <a href="games/a-snowball-in-hell.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/thumbs/gate-of-mists.jpg" alt="雾隐山门" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雾隐山门&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/op7418/status/2134840940666003521">@op7418</a></sup><br>
+<sup>仙侠动作肉鸽</sup><br>
+<sup><a href="games/gate-of-mists.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://low-sun-game.vercel.app/"><img src="assets/thumbs/low-sun-jet.jpg" alt="低日飞行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://low-sun-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;低日飞行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Tanveer-rajpurohit/low-sun">@Tanveer</a></sup><br>
+<sup>油画风格飞行街机</sup><br>
+<sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">源码</a> · <a href="games/low-sun-jet.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 </tr>
 <tr>
@@ -889,7 +935,7 @@
 
 ## 冒险与解谜
 
-103 款游戏
+106 款游戏
 
 <table>
 <tr>
@@ -1682,6 +1728,29 @@
 <sup>微缩小镇潜行冒险</sup><br>
 <sup><a href="games/one-of-them-moved.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://flxrnc.github.io/black-ice/"><img src="assets/thumbs/black-ice.jpg" alt="黑冰" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://flxrnc.github.io/black-ice/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黑冰&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/flxrnc/black-ice">@flxrnc</a></sup><br>
+<sup>第一人称雪夜探索</sup><br>
+<sup><a href="https://github.com/flxrnc/black-ice">源码</a> · <a href="games/black-ice.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/thumbs/a-lantern-to-lend.jpg" alt="借你一盏灯" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;借你一盏灯&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/a-lantern-to-lend">@feijiedeai</a></sup><br>
+<sup>灯光连线解谜</sup><br>
+<sup><a href="games/a-lantern-to-lend.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/thumbs/snowglobe-lullaby.jpg" alt="雪花球摇篮曲" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪花球摇篮曲&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/snowglobe-lullaby">@fengjia666</a></sup><br>
+<sup>倾斜滚动解谜</sup><br>
+<sup><a href="games/snowglobe-lullaby.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -1763,7 +1832,7 @@
 
 ## 动作游戏
 
-101 款游戏
+104 款游戏
 
 <table>
 <tr>
@@ -2539,6 +2608,29 @@
 <sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
 <sup>载具碰撞竞技</sup><br>
 <sup><a href="games/junkyard-bloodsport.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/thumbs/a-snowball-in-hell.jpg" alt="地狱里的雪球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;地狱里的雪球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nlhackerton.itch.io/a-snowball-in-hell">@nlhackerton</a></sup><br>
+<sup>单键飞行送货</sup><br>
+<sup><a href="https://github.com/NL-Hackerton/winter-genjam-snowball">源码</a> · <a href="games/a-snowball-in-hell.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/thumbs/gate-of-mists.jpg" alt="雾隐山门" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雾隐山门&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/op7418/status/2134840940666003521">@op7418</a></sup><br>
+<sup>仙侠动作肉鸽</sup><br>
+<sup><a href="games/gate-of-mists.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://low-sun-game.vercel.app/"><img src="assets/thumbs/low-sun-jet.jpg" alt="低日飞行" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://low-sun-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;低日飞行&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Tanveer-rajpurohit/low-sun">@Tanveer</a></sup><br>
+<sup>油画风格飞行街机</sup><br>
+<sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">源码</a> · <a href="games/low-sun-jet.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%"></td>
 </tr>

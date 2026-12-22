@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>418</b> games · <b>11</b> genres</p>
+<p align="center"><b>424</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 56 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 103 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 101 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 56 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 106 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 104 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,11 +31,57 @@
 <sup><a href="games/one-of-them-moved.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://flxrnc.github.io/black-ice/"><img src="assets/thumbs/black-ice.jpg" alt="Black Ice" title="Play in browser" width="100%"></a><br>
+<b><a href="https://flxrnc.github.io/black-ice/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Black Ice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/flxrnc/black-ice">@flxrnc</a></sup><br>
+<sup>First-person winter exploration</sup><br>
+<sup><a href="https://github.com/flxrnc/black-ice">Source</a> · <a href="games/black-ice.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/thumbs/a-lantern-to-lend.jpg" alt="A Lantern to Lend" title="Play in browser" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Lantern to Lend&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/a-lantern-to-lend">@feijiedeai</a></sup><br>
+<sup>Light-path connection puzzle</sup><br>
+<sup><a href="games/a-lantern-to-lend.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/thumbs/snowglobe-lullaby.jpg" alt="Snowglobe Lullaby" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowglobe Lullaby&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/snowglobe-lullaby">@fengjia666</a></sup><br>
+<sup>Tilt-and-roll physics puzzle</sup><br>
+<sup><a href="games/snowglobe-lullaby.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/thumbs/junkyard-bloodsport.jpg" alt="Junkyard Bloodsport" title="Play in browser" width="100%"></a><br>
 <b><a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Junkyard Bloodsport&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
 <sup>Vehicle demolition brawl</sup><br>
 <sup><a href="games/junkyard-bloodsport.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/thumbs/a-snowball-in-hell.jpg" alt="A Snowball in Hell" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Snowball in Hell&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nlhackerton.itch.io/a-snowball-in-hell">@nlhackerton</a></sup><br>
+<sup>One-button delivery flight</sup><br>
+<sup><a href="https://github.com/NL-Hackerton/winter-genjam-snowball">Source</a> · <a href="games/a-snowball-in-hell.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/thumbs/gate-of-mists.jpg" alt="Gate of Mists" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gate of Mists&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/op7418/status/2134840940666003521">@op7418</a></sup><br>
+<sup>Xianxia action roguelike</sup><br>
+<sup><a href="games/gate-of-mists.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://low-sun-game.vercel.app/"><img src="assets/thumbs/low-sun-jet.jpg" alt="Low Sun (Tanveer)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://low-sun-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Low Sun (Tanveer)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Tanveer-rajpurohit/low-sun">@Tanveer</a></sup><br>
+<sup>Painterly jet flight arcade</sup><br>
+<sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">Source</a> · <a href="games/low-sun-jet.md">Details</a> · Claude Opus 5.6</sup>
 </td>
 </tr>
 <tr>
@@ -889,7 +935,7 @@
 
 ## Adventure & puzzles
 
-103 games
+106 games
 
 <table>
 <tr>
@@ -1682,6 +1728,29 @@
 <sup>Miniature stealth adventure</sup><br>
 <sup><a href="games/one-of-them-moved.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://flxrnc.github.io/black-ice/"><img src="assets/thumbs/black-ice.jpg" alt="Black Ice" title="Play in browser" width="100%"></a><br>
+<b><a href="https://flxrnc.github.io/black-ice/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Black Ice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/flxrnc/black-ice">@flxrnc</a></sup><br>
+<sup>First-person winter exploration</sup><br>
+<sup><a href="https://github.com/flxrnc/black-ice">Source</a> · <a href="games/black-ice.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/thumbs/a-lantern-to-lend.jpg" alt="A Lantern to Lend" title="Play in browser" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Lantern to Lend&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/a-lantern-to-lend">@feijiedeai</a></sup><br>
+<sup>Light-path connection puzzle</sup><br>
+<sup><a href="games/a-lantern-to-lend.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/thumbs/snowglobe-lullaby.jpg" alt="Snowglobe Lullaby" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowglobe Lullaby&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/snowglobe-lullaby">@fengjia666</a></sup><br>
+<sup>Tilt-and-roll physics puzzle</sup><br>
+<sup><a href="games/snowglobe-lullaby.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -1763,7 +1832,7 @@
 
 ## Action
 
-101 games
+104 games
 
 <table>
 <tr>
@@ -2539,6 +2608,29 @@
 <sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
 <sup>Vehicle demolition brawl</sup><br>
 <sup><a href="games/junkyard-bloodsport.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/thumbs/a-snowball-in-hell.jpg" alt="A Snowball in Hell" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Snowball in Hell&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nlhackerton.itch.io/a-snowball-in-hell">@nlhackerton</a></sup><br>
+<sup>One-button delivery flight</sup><br>
+<sup><a href="https://github.com/NL-Hackerton/winter-genjam-snowball">Source</a> · <a href="games/a-snowball-in-hell.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/thumbs/gate-of-mists.jpg" alt="Gate of Mists" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gate of Mists&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/op7418/status/2134840940666003521">@op7418</a></sup><br>
+<sup>Xianxia action roguelike</sup><br>
+<sup><a href="games/gate-of-mists.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://low-sun-game.vercel.app/"><img src="assets/thumbs/low-sun-jet.jpg" alt="Low Sun (Tanveer)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://low-sun-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Low Sun (Tanveer)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Tanveer-rajpurohit/low-sun">@Tanveer</a></sup><br>
+<sup>Painterly jet flight arcade</sup><br>
+<sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">Source</a> · <a href="games/low-sun-jet.md">Details</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%"></td>
 </tr>
