@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>428</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>438</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 50 · <a href="#genre-simulation">模拟游戏</a> 58 · <a href="#genre-adventure">冒险与解谜</a> 108 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 104 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 10 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 51 · <a href="#genre-simulation">模拟游戏</a> 59 · <a href="#genre-adventure">冒险与解谜</a> 113 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 106 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,13 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://brickfray.layerwise.site/"><img src="assets/thumbs/brickfray.jpg" alt="积木战场" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://brickfray.layerwise.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;积木战场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/layerwise-app/brickfray">@layerwise-app</a></sup><br>
+<sup>积木竞技射击</sup><br>
+<sup><a href="https://github.com/layerwise-app/brickfray">源码</a> · <a href="games/brickfray.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://blominc.itch.io/mound-keeper"><img src="assets/thumbs/mound-keeper.jpg" alt="白蚁丘守护者" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://blominc.itch.io/mound-keeper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;白蚁丘守护者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +37,15 @@
 <sup>蛋糕裱花模拟</sup><br>
 <sup><a href="games/frosted.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/thumbs/woodshire-fishing-co.jpg" alt="林郡渔业公司" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;林郡渔业公司&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://woodshireidle.itch.io/woodshire-fishing-co">@woodshireidle</a></sup><br>
+<sup>钓鱼港口经营</sup><br>
+<sup><a href="games/woodshire-fishing-co.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/thumbs/shoalstitch.jpg" alt="鱼群织星" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;鱼群织星&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -37,8 +53,6 @@
 <sup>画圈解谜</sup><br>
 <sup><a href="games/shoalstitch.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://fengjia666.itch.io/drift-choir"><img src="assets/thumbs/drift-choir.jpg" alt="飘雪合唱团" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://fengjia666.itch.io/drift-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;飘雪合唱团&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -46,7 +60,68 @@
 <sup>音高匹配解谜</sup><br>
 <sup><a href="games/drift-choir.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/thumbs/boot-lock.jpg" alt="锚定机器人" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;锚定机器人&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://mkhaytman.itch.io/boot-lock">@mkhaytman</a></sup><br>
+<sup>像素对齐解谜</sup><br>
+<sup><a href="games/boot-lock.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dustfalls.netlify.app/"><img src="assets/thumbs/dustfall.jpg" alt="尘落荒野" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dustfalls.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尘落荒野&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/webKing021/dustfall">@webKing021</a></sup><br>
+<sup>开放世界西部冒险</sup><br>
+<sup><a href="https://github.com/webKing021/dustfall">源码</a> · <a href="games/dustfall.zh-CN.md">详情</a> · Fable 5.2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/thumbs/miso-meteor.jpg" alt="味噌流星" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;味噌流星&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/miso-meteor">@fengjia666</a></sup><br>
+<sup>弹射瞄准解谜</sup><br>
+<sup><a href="games/miso-meteor.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/thumbs/nine-little-suns.jpg" alt="九颗小太阳" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九颗小太阳&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://neoultrawork.itch.io/nine-little-suns">@neoultrawork</a></sup><br>
+<sup>翻格逻辑解谜</sup><br>
+<sup><a href="games/nine-little-suns.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://artbyta.itch.io/lily-relay"><img src="assets/thumbs/lily-relay.jpg" alt="莲叶接力" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://artbyta.itch.io/lily-relay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;莲叶接力&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://artbyta.itch.io/lily-relay">@artbyta</a></sup><br>
+<sup>音乐路径解谜</sup><br>
+<sup><a href="games/lily-relay.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/thumbs/mothfold.jpg" alt="飞蛾折阵" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;飞蛾折阵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://santi-alvarado.itch.io/mothfold">@santi-alvarado</a></sup><br>
+<sup>变阵街机解谜</sup><br>
+<sup><a href="games/mothfold.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/thumbs/jelly-on-the-lam.jpg" alt="果冻大逃亡" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;果冻大逃亡&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://mulualem-tekle.itch.io/jelly-on-the-lam">@mulualem-tekle</a></sup><br>
+<sup>单键平台跳跃</sup><br>
+<sup><a href="games/jelly-on-the-lam.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/thumbs/tideway.jpg" alt="悉尼港逐浪" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;悉尼港逐浪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/GoGoDuck912/Tideway">@GoGoDuck912</a></sup><br>
+<sup>开放世界水上运动</sup><br>
+<sup><a href="https://github.com/GoGoDuck912/Tideway">源码</a> · <a href="games/tideway.zh-CN.md">详情</a> · Astra +1</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -55,7 +130,7 @@
 
 ## 射击游戏
 
-50 款游戏
+51 款游戏
 
 <table>
 <tr>
@@ -441,7 +516,13 @@
 <sup>机甲射击</sup><br>
 <sup><a href="games/hyakuya-frontline-raimei.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://brickfray.layerwise.site/"><img src="assets/thumbs/brickfray.jpg" alt="积木战场" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://brickfray.layerwise.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;积木战场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/layerwise-app/brickfray">@layerwise-app</a></sup><br>
+<sup>积木竞技射击</sup><br>
+<sup><a href="https://github.com/layerwise-app/brickfray">源码</a> · <a href="games/brickfray.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -449,7 +530,7 @@
 
 ## 模拟游戏
 
-58 款游戏
+59 款游戏
 
 <table>
 <tr>
@@ -897,7 +978,13 @@
 <sup>蛋糕裱花模拟</sup><br>
 <sup><a href="games/frosted.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/thumbs/woodshire-fishing-co.jpg" alt="林郡渔业公司" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;林郡渔业公司&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://woodshireidle.itch.io/woodshire-fishing-co">@woodshireidle</a></sup><br>
+<sup>钓鱼港口经营</sup><br>
+<sup><a href="games/woodshire-fishing-co.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -906,7 +993,7 @@
 
 ## 冒险与解谜
 
-108 款游戏
+113 款游戏
 
 <table>
 <tr>
@@ -1737,6 +1824,46 @@
 <sup><a href="games/drift-choir.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/thumbs/boot-lock.jpg" alt="锚定机器人" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;锚定机器人&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://mkhaytman.itch.io/boot-lock">@mkhaytman</a></sup><br>
+<sup>像素对齐解谜</sup><br>
+<sup><a href="games/boot-lock.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://dustfalls.netlify.app/"><img src="assets/thumbs/dustfall.jpg" alt="尘落荒野" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dustfalls.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尘落荒野&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/webKing021/dustfall">@webKing021</a></sup><br>
+<sup>开放世界西部冒险</sup><br>
+<sup><a href="https://github.com/webKing021/dustfall">源码</a> · <a href="games/dustfall.zh-CN.md">详情</a> · Fable 5.2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/thumbs/miso-meteor.jpg" alt="味噌流星" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;味噌流星&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/miso-meteor">@fengjia666</a></sup><br>
+<sup>弹射瞄准解谜</sup><br>
+<sup><a href="games/miso-meteor.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/thumbs/nine-little-suns.jpg" alt="九颗小太阳" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九颗小太阳&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://neoultrawork.itch.io/nine-little-suns">@neoultrawork</a></sup><br>
+<sup>翻格逻辑解谜</sup><br>
+<sup><a href="games/nine-little-suns.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://artbyta.itch.io/lily-relay"><img src="assets/thumbs/lily-relay.jpg" alt="莲叶接力" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://artbyta.itch.io/lily-relay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;莲叶接力&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://artbyta.itch.io/lily-relay">@artbyta</a></sup><br>
+<sup>音乐路径解谜</sup><br>
+<sup><a href="games/lily-relay.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -1815,7 +1942,7 @@
 
 ## 动作游戏
 
-104 款游戏
+106 款游戏
 
 <table>
 <tr>
@@ -2615,6 +2742,23 @@
 <sup>油画风格飞行街机</sup><br>
 <sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">源码</a> · <a href="games/low-sun-jet.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/thumbs/mothfold.jpg" alt="飞蛾折阵" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;飞蛾折阵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://santi-alvarado.itch.io/mothfold">@santi-alvarado</a></sup><br>
+<sup>变阵街机解谜</sup><br>
+<sup><a href="games/mothfold.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/thumbs/jelly-on-the-lam.jpg" alt="果冻大逃亡" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;果冻大逃亡&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://mulualem-tekle.itch.io/jelly-on-the-lam">@mulualem-tekle</a></sup><br>
+<sup>单键平台跳跃</sup><br>
+<sup><a href="games/jelly-on-the-lam.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3259,7 +3403,7 @@
 
 ## 体育游戏
 
-10 款游戏
+11 款游戏
 
 <table>
 <tr>
@@ -3339,7 +3483,13 @@
 <sup>3D 自行车计时竞速</sup><br>
 <sup><a href="games/rollaps.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/thumbs/tideway.jpg" alt="悉尼港逐浪" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;悉尼港逐浪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/GoGoDuck912/Tideway">@GoGoDuck912</a></sup><br>
+<sup>开放世界水上运动</sup><br>
+<sup><a href="https://github.com/GoGoDuck912/Tideway">源码</a> · <a href="games/tideway.zh-CN.md">详情</a> · Astra +1</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
