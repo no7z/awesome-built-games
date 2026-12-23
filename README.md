@@ -4,93 +4,47 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>424</b> games · <b>11</b> genres</p>
+<p align="center"><b>428</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 56 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 106 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 104 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 50 · <a href="#genre-simulation">Simulation</a> 58 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 108 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 104 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 10 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-22)
+## Today’s additions (2026-12-23)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://purrpier.com/"><img src="assets/thumbs/purr-pier.jpg" alt="Purr Pier" title="Play in browser" width="100%"></a><br>
-<b><a href="https://purrpier.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Purr Pier&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://starshade16.itch.io/purr-pier">@starshade16</a></sup><br>
-<sup>Cozy online fishing</sup><br>
-<sup><a href="games/purr-pier.md">Details</a></sup>
+<a href="https://blominc.itch.io/mound-keeper"><img src="assets/thumbs/mound-keeper.jpg" alt="Mound Keeper" title="Play in browser" width="100%"></a><br>
+<b><a href="https://blominc.itch.io/mound-keeper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mound Keeper&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://blominc.itch.io/mound-keeper">@blominc</a></sup><br>
+<sup>Ventilation management puzzle</sup><br>
+<sup><a href="games/mound-keeper.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/thumbs/one-of-them-moved.jpg" alt="One of Them Moved" title="Play in browser" width="100%"></a><br>
-<b><a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One of Them Moved&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://forbiddenfruitproductions.itch.io/one-of-them-moved">@forbiddenfruitproductions</a></sup><br>
-<sup>Miniature stealth adventure</sup><br>
-<sup><a href="games/one-of-them-moved.md">Details</a></sup>
+<a href="https://erathul.itch.io/frosted"><img src="assets/thumbs/frosted.jpg" alt="Frosted!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://erathul.itch.io/frosted"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frosted!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://erathul.itch.io/frosted">@erathul</a></sup><br>
+<sup>Cake-decorating simulation</sup><br>
+<sup><a href="games/frosted.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://flxrnc.github.io/black-ice/"><img src="assets/thumbs/black-ice.jpg" alt="Black Ice" title="Play in browser" width="100%"></a><br>
-<b><a href="https://flxrnc.github.io/black-ice/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Black Ice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/flxrnc/black-ice">@flxrnc</a></sup><br>
-<sup>First-person winter exploration</sup><br>
-<sup><a href="https://github.com/flxrnc/black-ice">Source</a> · <a href="games/black-ice.md">Details</a> · Claude Opus 5.6</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/thumbs/a-lantern-to-lend.jpg" alt="A Lantern to Lend" title="Play in browser" width="100%"></a><br>
-<b><a href="https://feijiedeai.itch.io/a-lantern-to-lend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Lantern to Lend&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://feijiedeai.itch.io/a-lantern-to-lend">@feijiedeai</a></sup><br>
-<sup>Light-path connection puzzle</sup><br>
-<sup><a href="games/a-lantern-to-lend.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/thumbs/snowglobe-lullaby.jpg" alt="Snowglobe Lullaby" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fengjia666.itch.io/snowglobe-lullaby"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowglobe Lullaby&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fengjia666.itch.io/snowglobe-lullaby">@fengjia666</a></sup><br>
-<sup>Tilt-and-roll physics puzzle</sup><br>
-<sup><a href="games/snowglobe-lullaby.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/thumbs/junkyard-bloodsport.jpg" alt="Junkyard Bloodsport" title="Play in browser" width="100%"></a><br>
-<b><a href="https://brewgazer.itch.io/junkyard-bloodsport"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Junkyard Bloodsport&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://brewgazer.itch.io/junkyard-bloodsport">@brewgazer</a></sup><br>
-<sup>Vehicle demolition brawl</sup><br>
-<sup><a href="games/junkyard-bloodsport.md">Details</a></sup>
+<a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/thumbs/shoalstitch.jpg" alt="Shoalstitch" title="Play in browser" width="100%"></a><br>
+<b><a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shoalstitch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://binbinxu.itch.io/shoalstitch">@binbinxu</a></sup><br>
+<sup>Loop-drawing puzzle</sup><br>
+<sup><a href="games/shoalstitch.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/thumbs/a-snowball-in-hell.jpg" alt="A Snowball in Hell" title="Play in browser" width="100%"></a><br>
-<b><a href="https://nlhackerton.itch.io/a-snowball-in-hell"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Snowball in Hell&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://nlhackerton.itch.io/a-snowball-in-hell">@nlhackerton</a></sup><br>
-<sup>One-button delivery flight</sup><br>
-<sup><a href="https://github.com/NL-Hackerton/winter-genjam-snowball">Source</a> · <a href="games/a-snowball-in-hell.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/thumbs/gate-of-mists.jpg" alt="Gate of Mists" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wuyin-shanmen.op7418.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gate of Mists&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/op7418/status/2134840940666003521">@op7418</a></sup><br>
-<sup>Xianxia action roguelike</sup><br>
-<sup><a href="games/gate-of-mists.md">Details</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://low-sun-game.vercel.app/"><img src="assets/thumbs/low-sun-jet.jpg" alt="Low Sun (Tanveer)" title="Play in browser" width="100%"></a><br>
-<b><a href="https://low-sun-game.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Low Sun (Tanveer)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Tanveer-rajpurohit/low-sun">@Tanveer</a></sup><br>
-<sup>Painterly jet flight arcade</sup><br>
-<sup><a href="https://github.com/Tanveer-rajpurohit/low-sun">Source</a> · <a href="games/low-sun-jet.md">Details</a> · Claude Opus 5.6</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/thumbs/sundown-wildlife.jpg" alt="Sundown" title="Play in browser" width="100%"></a><br>
-<b><a href="https://jiawen-zhang111.github.io/sundown-wildlife/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sundown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">@Jiawen-Zhang111</a></sup><br>
-<sup>Wildlife fighting sandbox</sup><br>
-<sup><a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">Source</a> · <a href="games/sundown-wildlife.md">Details</a></sup>
+<a href="https://fengjia666.itch.io/drift-choir"><img src="assets/thumbs/drift-choir.jpg" alt="Drift Choir" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/drift-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Drift Choir&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/drift-choir">@fengjia666</a></sup><br>
+<sup>Pitch-matching puzzle</sup><br>
+<sup><a href="games/drift-choir.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -495,7 +449,7 @@
 
 ## Simulation
 
-56 games
+58 games
 
 <table>
 <tr>
@@ -927,6 +881,23 @@
 <sup>Cozy online fishing</sup><br>
 <sup><a href="games/purr-pier.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://blominc.itch.io/mound-keeper"><img src="assets/thumbs/mound-keeper.jpg" alt="Mound Keeper" title="Play in browser" width="100%"></a><br>
+<b><a href="https://blominc.itch.io/mound-keeper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mound Keeper&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://blominc.itch.io/mound-keeper">@blominc</a></sup><br>
+<sup>Ventilation management puzzle</sup><br>
+<sup><a href="games/mound-keeper.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://erathul.itch.io/frosted"><img src="assets/thumbs/frosted.jpg" alt="Frosted!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://erathul.itch.io/frosted"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frosted!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://erathul.itch.io/frosted">@erathul</a></sup><br>
+<sup>Cake-decorating simulation</sup><br>
+<sup><a href="games/frosted.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -935,7 +906,7 @@
 
 ## Adventure & puzzles
 
-106 games
+108 games
 
 <table>
 <tr>
@@ -1751,8 +1722,20 @@
 <sup>Tilt-and-roll physics puzzle</sup><br>
 <sup><a href="games/snowglobe-lullaby.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/thumbs/shoalstitch.jpg" alt="Shoalstitch" title="Play in browser" width="100%"></a><br>
+<b><a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shoalstitch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://binbinxu.itch.io/shoalstitch">@binbinxu</a></sup><br>
+<sup>Loop-drawing puzzle</sup><br>
+<sup><a href="games/shoalstitch.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fengjia666.itch.io/drift-choir"><img src="assets/thumbs/drift-choir.jpg" alt="Drift Choir" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fengjia666.itch.io/drift-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Drift Choir&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fengjia666.itch.io/drift-choir">@fengjia666</a></sup><br>
+<sup>Pitch-matching puzzle</sup><br>
+<sup><a href="games/drift-choir.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
