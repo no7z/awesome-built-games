@@ -4,124 +4,95 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>438</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>448</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 51 · <a href="#genre-simulation">模拟游戏</a> 59 · <a href="#genre-adventure">冒险与解谜</a> 113 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 106 · <a href="#genre-strategy">策略游戏</a> 25 · <a href="#genre-racing">竞速游戏</a> 33 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 51 · <a href="#genre-simulation">模拟游戏</a> 60 · <a href="#genre-adventure">冒险与解谜</a> 115 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 109 · <a href="#genre-strategy">策略游戏</a> 28 · <a href="#genre-racing">竞速游戏</a> 34 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-23）
+## 今日更新（2026-12-24）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://brickfray.layerwise.site/"><img src="assets/thumbs/brickfray.jpg" alt="积木战场" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://brickfray.layerwise.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;积木战场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/layerwise-app/brickfray">@layerwise-app</a></sup><br>
-<sup>积木竞技射击</sup><br>
-<sup><a href="https://github.com/layerwise-app/brickfray">源码</a> · <a href="games/brickfray.zh-CN.md">详情</a></sup>
+<a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="慢折纸" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;慢折纸&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
+<sup>折纸物理解谜</sup><br>
+<sup><a href="games/slorigami.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://blominc.itch.io/mound-keeper"><img src="assets/thumbs/mound-keeper.jpg" alt="白蚁丘守护者" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://blominc.itch.io/mound-keeper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;白蚁丘守护者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://blominc.itch.io/mound-keeper">@blominc</a></sup><br>
-<sup>通风管理解谜</sup><br>
-<sup><a href="games/mound-keeper.zh-CN.md">详情</a></sup>
+<a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="披风与铠甲" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;披风与铠甲&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cheliosmarco.itch.io/capeandcuirass">@cheliosmarco</a></sup><br>
+<sup>双角色切换平台解谜</sup><br>
+<sup><a href="games/cape-and-cuirass.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://erathul.itch.io/frosted"><img src="assets/thumbs/frosted.jpg" alt="糖霜挑战！" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://erathul.itch.io/frosted"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;糖霜挑战！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://erathul.itch.io/frosted">@erathul</a></sup><br>
-<sup>蛋糕裱花模拟</sup><br>
-<sup><a href="games/frosted.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+<a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="402 号公寓" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;402 号公寓&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
+<sup>像素叙事悬疑</sup><br>
+<sup><a href="games/apartment-402.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/thumbs/woodshire-fishing-co.jpg" alt="林郡渔业公司" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;林郡渔业公司&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://woodshireidle.itch.io/woodshire-fishing-co">@woodshireidle</a></sup><br>
-<sup>钓鱼港口经营</sup><br>
-<sup><a href="games/woodshire-fishing-co.zh-CN.md">详情</a></sup>
+<a href="https://rubichron.itch.io/chessbeat"><img src="assets/thumbs/chessbeat.jpg" alt="节拍棋局" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rubichron.itch.io/chessbeat"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;节拍棋局&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rubichron.itch.io/chessbeat">@rubichron</a></sup><br>
+<sup>节奏国际象棋生存</sup><br>
+<sup><a href="games/chessbeat.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/thumbs/shoalstitch.jpg" alt="鱼群织星" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;鱼群织星&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://binbinxu.itch.io/shoalstitch">@binbinxu</a></sup><br>
-<sup>画圈解谜</sup><br>
-<sup><a href="games/shoalstitch.zh-CN.md">详情</a></sup>
+<a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/thumbs/the-last-necromancer.jpg" alt="最后的死灵法师" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后的死灵法师&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rizzwizardsstudios.itch.io/the-last-necromancer">@rizzwizardsstudios</a></sup><br>
+<sup>生存肉鸽</sup><br>
+<sup><a href="games/the-last-necromancer.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fengjia666.itch.io/drift-choir"><img src="assets/thumbs/drift-choir.jpg" alt="飘雪合唱团" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fengjia666.itch.io/drift-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;飘雪合唱团&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fengjia666.itch.io/drift-choir">@fengjia666</a></sup><br>
-<sup>音高匹配解谜</sup><br>
-<sup><a href="games/drift-choir.zh-CN.md">详情</a></sup>
+<a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/thumbs/shinobis-path-first-strike.jpg" alt="忍之道：先手" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;忍之道：先手&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kuukiii.itch.io/shinobis-path-first-strike">@kuukiii</a></sup><br>
+<sup>横版动作肉鸽</sup><br>
+<sup><a href="games/shinobis-path-first-strike.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/thumbs/boot-lock.jpg" alt="锚定机器人" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;锚定机器人&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://mkhaytman.itch.io/boot-lock">@mkhaytman</a></sup><br>
-<sup>像素对齐解谜</sup><br>
-<sup><a href="games/boot-lock.zh-CN.md">详情</a></sup>
+<a href="https://dbotgames.itch.io/rat-king"><img src="assets/thumbs/rat-king.jpg" alt="鼠王" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dbotgames.itch.io/rat-king"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;鼠王&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dbotgames.itch.io/rat-king">@dbotgames</a></sup><br>
+<sup>回合制经营肉鸽</sup><br>
+<sup><a href="games/rat-king.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://dustfalls.netlify.app/"><img src="assets/thumbs/dustfall.jpg" alt="尘落荒野" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://dustfalls.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;尘落荒野&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/webKing021/dustfall">@webKing021</a></sup><br>
-<sup>开放世界西部冒险</sup><br>
-<sup><a href="https://github.com/webKing021/dustfall">源码</a> · <a href="games/dustfall.zh-CN.md">详情</a> · Fable 5.2</sup>
+<a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/thumbs/salt-and-sprouts.jpg" alt="盐与幼苗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;盐与幼苗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://drakemctine.itch.io/salt-and-sprouts">@drakemctine</a></sup><br>
+<sup>农场塔防肉鸽</sup><br>
+<sup><a href="games/salt-and-sprouts.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/thumbs/miso-meteor.jpg" alt="味噌流星" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;味噌流星&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fengjia666.itch.io/miso-meteor">@fengjia666</a></sup><br>
-<sup>弹射瞄准解谜</sup><br>
-<sup><a href="games/miso-meteor.zh-CN.md">详情</a></sup>
+<a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/thumbs/the-webmaster-game.jpg" alt="站长防御战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;站长防御战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://beetle-box-games.itch.io/the-webmaster-game">@beetle-box-games</a></sup><br>
+<sup>网络塔防</sup><br>
+<sup><a href="games/the-webmaster-game.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/thumbs/nine-little-suns.jpg" alt="九颗小太阳" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九颗小太阳&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://neoultrawork.itch.io/nine-little-suns">@neoultrawork</a></sup><br>
-<sup>翻格逻辑解谜</sup><br>
-<sup><a href="games/nine-little-suns.zh-CN.md">详情</a></sup>
+<a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/thumbs/grand-piste-26.jpg" alt="雪道大奖赛 ’26" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪道大奖赛 ’26&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kodematic.itch.io/grand-piste-26">@kodematic</a></sup><br>
+<sup>单板滑雪竞速</sup><br>
+<sup><a href="games/grand-piste-26.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://artbyta.itch.io/lily-relay"><img src="assets/thumbs/lily-relay.jpg" alt="莲叶接力" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://artbyta.itch.io/lily-relay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;莲叶接力&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://artbyta.itch.io/lily-relay">@artbyta</a></sup><br>
-<sup>音乐路径解谜</sup><br>
-<sup><a href="games/lily-relay.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/thumbs/mothfold.jpg" alt="飞蛾折阵" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;飞蛾折阵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://santi-alvarado.itch.io/mothfold">@santi-alvarado</a></sup><br>
-<sup>变阵街机解谜</sup><br>
-<sup><a href="games/mothfold.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/thumbs/jelly-on-the-lam.jpg" alt="果冻大逃亡" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;果冻大逃亡&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://mulualem-tekle.itch.io/jelly-on-the-lam">@mulualem-tekle</a></sup><br>
-<sup>单键平台跳跃</sup><br>
-<sup><a href="games/jelly-on-the-lam.zh-CN.md">详情</a> · Opus 5.5</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/thumbs/tideway.jpg" alt="悉尼港逐浪" title="需下载" width="100%"></a><br>
-<b><a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;悉尼港逐浪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/GoGoDuck912/Tideway">@GoGoDuck912</a></sup><br>
-<sup>开放世界水上运动</sup><br>
-<sup><a href="https://github.com/GoGoDuck912/Tideway">源码</a> · <a href="games/tideway.zh-CN.md">详情</a> · Astra +1</sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -530,7 +501,7 @@
 
 ## 模拟游戏
 
-59 款游戏
+60 款游戏
 
 <table>
 <tr>
@@ -985,7 +956,13 @@
 <sup>钓鱼港口经营</sup><br>
 <sup><a href="games/woodshire-fishing-co.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="慢折纸" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;慢折纸&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
+<sup>折纸物理解谜</sup><br>
+<sup><a href="games/slorigami.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -993,7 +970,7 @@
 
 ## 冒险与解谜
 
-113 款游戏
+115 款游戏
 
 <table>
 <tr>
@@ -1862,6 +1839,23 @@
 <sup>音乐路径解谜</sup><br>
 <sup><a href="games/lily-relay.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="披风与铠甲" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;披风与铠甲&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cheliosmarco.itch.io/capeandcuirass">@cheliosmarco</a></sup><br>
+<sup>双角色切换平台解谜</sup><br>
+<sup><a href="games/cape-and-cuirass.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="402 号公寓" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;402 号公寓&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
+<sup>像素叙事悬疑</sup><br>
+<sup><a href="games/apartment-402.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1942,7 +1936,7 @@
 
 ## 动作游戏
 
-106 款游戏
+109 款游戏
 
 <table>
 <tr>
@@ -2758,6 +2752,29 @@
 <sup>单键平台跳跃</sup><br>
 <sup><a href="games/jelly-on-the-lam.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://rubichron.itch.io/chessbeat"><img src="assets/thumbs/chessbeat.jpg" alt="节拍棋局" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rubichron.itch.io/chessbeat"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;节拍棋局&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rubichron.itch.io/chessbeat">@rubichron</a></sup><br>
+<sup>节奏国际象棋生存</sup><br>
+<sup><a href="games/chessbeat.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/thumbs/the-last-necromancer.jpg" alt="最后的死灵法师" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后的死灵法师&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rizzwizardsstudios.itch.io/the-last-necromancer">@rizzwizardsstudios</a></sup><br>
+<sup>生存肉鸽</sup><br>
+<sup><a href="games/the-last-necromancer.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/thumbs/shinobis-path-first-strike.jpg" alt="忍之道：先手" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;忍之道：先手&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kuukiii.itch.io/shinobis-path-first-strike">@kuukiii</a></sup><br>
+<sup>横版动作肉鸽</sup><br>
+<sup><a href="games/shinobis-path-first-strike.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2767,7 +2784,7 @@
 
 ## 策略游戏
 
-25 款游戏
+28 款游戏
 
 <table>
 <tr>
@@ -2962,6 +2979,29 @@
 <sup>微观塔防</sup><br>
 <sup><a href="games/smaller-problems.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dbotgames.itch.io/rat-king"><img src="assets/thumbs/rat-king.jpg" alt="鼠王" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dbotgames.itch.io/rat-king"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;鼠王&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dbotgames.itch.io/rat-king">@dbotgames</a></sup><br>
+<sup>回合制经营肉鸽</sup><br>
+<sup><a href="games/rat-king.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/thumbs/salt-and-sprouts.jpg" alt="盐与幼苗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;盐与幼苗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://drakemctine.itch.io/salt-and-sprouts">@drakemctine</a></sup><br>
+<sup>农场塔防肉鸽</sup><br>
+<sup><a href="games/salt-and-sprouts.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/thumbs/the-webmaster-game.jpg" alt="站长防御战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;站长防御战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://beetle-box-games.itch.io/the-webmaster-game">@beetle-box-games</a></sup><br>
+<sup>网络塔防</sup><br>
+<sup><a href="games/the-webmaster-game.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2971,7 +3011,7 @@
 
 ## 竞速游戏
 
-33 款游戏
+34 款游戏
 
 <table>
 <tr>
@@ -3226,6 +3266,17 @@
 <sup>3D 冬季公路驾驶</sup><br>
 <sup><a href="games/voidrun-winter-drive.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/thumbs/grand-piste-26.jpg" alt="雪道大奖赛 ’26" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪道大奖赛 ’26&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kodematic.itch.io/grand-piste-26">@kodematic</a></sup><br>
+<sup>单板滑雪竞速</sup><br>
+<sup><a href="games/grand-piste-26.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

@@ -4,124 +4,95 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>438</b> games · <b>11</b> genres</p>
+<p align="center"><b>448</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 51 · <a href="#genre-simulation">Simulation</a> 59 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 113 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 106 · <a href="#genre-strategy">Strategy</a> 25 · <a href="#genre-racing">Racing</a> 33 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 51 · <a href="#genre-simulation">Simulation</a> 60 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 115 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 109 · <a href="#genre-strategy">Strategy</a> 28 · <a href="#genre-racing">Racing</a> 34 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-23)
+## Today’s additions (2026-12-24)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://brickfray.layerwise.site/"><img src="assets/thumbs/brickfray.jpg" alt="Brickfray" title="Play in browser" width="100%"></a><br>
-<b><a href="https://brickfray.layerwise.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Brickfray&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/layerwise-app/brickfray">@layerwise-app</a></sup><br>
-<sup>Brick-built arena shooter</sup><br>
-<sup><a href="https://github.com/layerwise-app/brickfray">Source</a> · <a href="games/brickfray.md">Details</a></sup>
+<a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="Slorigami" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slorigami&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
+<sup>Origami physics sandbox</sup><br>
+<sup><a href="games/slorigami.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://blominc.itch.io/mound-keeper"><img src="assets/thumbs/mound-keeper.jpg" alt="Mound Keeper" title="Play in browser" width="100%"></a><br>
-<b><a href="https://blominc.itch.io/mound-keeper"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mound Keeper&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://blominc.itch.io/mound-keeper">@blominc</a></sup><br>
-<sup>Ventilation management puzzle</sup><br>
-<sup><a href="games/mound-keeper.md">Details</a></sup>
+<a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="Cape and Cuirass" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cape and Cuirass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cheliosmarco.itch.io/capeandcuirass">@cheliosmarco</a></sup><br>
+<sup>Character-swapping platform puzzle</sup><br>
+<sup><a href="games/cape-and-cuirass.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://erathul.itch.io/frosted"><img src="assets/thumbs/frosted.jpg" alt="Frosted!" title="Play in browser" width="100%"></a><br>
-<b><a href="https://erathul.itch.io/frosted"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frosted!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://erathul.itch.io/frosted">@erathul</a></sup><br>
-<sup>Cake-decorating simulation</sup><br>
-<sup><a href="games/frosted.md">Details</a> · GPT-6.3 Astra</sup>
+<a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="Apartment 402" title="Play in browser" width="100%"></a><br>
+<b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Apartment 402&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
+<sup>Pixel narrative mystery</sup><br>
+<sup><a href="games/apartment-402.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/thumbs/woodshire-fishing-co.jpg" alt="Woodshire Fishing Co." title="Play in browser" width="100%"></a><br>
-<b><a href="https://woodshireidle.itch.io/woodshire-fishing-co"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Woodshire Fishing Co.&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://woodshireidle.itch.io/woodshire-fishing-co">@woodshireidle</a></sup><br>
-<sup>Fishing and harbor tycoon</sup><br>
-<sup><a href="games/woodshire-fishing-co.md">Details</a></sup>
+<a href="https://rubichron.itch.io/chessbeat"><img src="assets/thumbs/chessbeat.jpg" alt="ChessBeat" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rubichron.itch.io/chessbeat"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ChessBeat&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rubichron.itch.io/chessbeat">@rubichron</a></sup><br>
+<sup>Rhythm chess survival</sup><br>
+<sup><a href="games/chessbeat.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/thumbs/shoalstitch.jpg" alt="Shoalstitch" title="Play in browser" width="100%"></a><br>
-<b><a href="https://binbinxu.itch.io/shoalstitch"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shoalstitch&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://binbinxu.itch.io/shoalstitch">@binbinxu</a></sup><br>
-<sup>Loop-drawing puzzle</sup><br>
-<sup><a href="games/shoalstitch.md">Details</a></sup>
+<a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/thumbs/the-last-necromancer.jpg" alt="The Last Necromancer" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Necromancer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rizzwizardsstudios.itch.io/the-last-necromancer">@rizzwizardsstudios</a></sup><br>
+<sup>Survivor roguelite</sup><br>
+<sup><a href="games/the-last-necromancer.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fengjia666.itch.io/drift-choir"><img src="assets/thumbs/drift-choir.jpg" alt="Drift Choir" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fengjia666.itch.io/drift-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Drift Choir&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fengjia666.itch.io/drift-choir">@fengjia666</a></sup><br>
-<sup>Pitch-matching puzzle</sup><br>
-<sup><a href="games/drift-choir.md">Details</a></sup>
+<a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/thumbs/shinobis-path-first-strike.jpg" alt="Shinobi’s Path: First Strike" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shinobi’s Path: First Strike&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kuukiii.itch.io/shinobis-path-first-strike">@kuukiii</a></sup><br>
+<sup>Side-scrolling action roguelite</sup><br>
+<sup><a href="games/shinobis-path-first-strike.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/thumbs/boot-lock.jpg" alt="Boot Lock" title="Play in browser" width="100%"></a><br>
-<b><a href="https://mkhaytman.itch.io/boot-lock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Boot Lock&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://mkhaytman.itch.io/boot-lock">@mkhaytman</a></sup><br>
-<sup>Pixel alignment puzzle</sup><br>
-<sup><a href="games/boot-lock.md">Details</a></sup>
+<a href="https://dbotgames.itch.io/rat-king"><img src="assets/thumbs/rat-king.jpg" alt="Rat King" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dbotgames.itch.io/rat-king"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rat King&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dbotgames.itch.io/rat-king">@dbotgames</a></sup><br>
+<sup>Turn-based management roguelite</sup><br>
+<sup><a href="games/rat-king.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://dustfalls.netlify.app/"><img src="assets/thumbs/dustfall.jpg" alt="Dustfall" title="Play in browser" width="100%"></a><br>
-<b><a href="https://dustfalls.netlify.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dustfall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/webKing021/dustfall">@webKing021</a></sup><br>
-<sup>Open-world western adventure</sup><br>
-<sup><a href="https://github.com/webKing021/dustfall">Source</a> · <a href="games/dustfall.md">Details</a> · Fable 5.2</sup>
+<a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/thumbs/salt-and-sprouts.jpg" alt="Salt &amp; Sprouts" title="Play in browser" width="100%"></a><br>
+<b><a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Salt &amp; Sprouts&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://drakemctine.itch.io/salt-and-sprouts">@drakemctine</a></sup><br>
+<sup>Farm tower-defense roguelite</sup><br>
+<sup><a href="games/salt-and-sprouts.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/thumbs/miso-meteor.jpg" alt="Miso Meteor" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fengjia666.itch.io/miso-meteor"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Miso Meteor&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fengjia666.itch.io/miso-meteor">@fengjia666</a></sup><br>
-<sup>Ricochet aiming puzzle</sup><br>
-<sup><a href="games/miso-meteor.md">Details</a></sup>
+<a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/thumbs/the-webmaster-game.jpg" alt="The Webmaster Game" title="Play in browser" width="100%"></a><br>
+<b><a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Webmaster Game&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://beetle-box-games.itch.io/the-webmaster-game">@beetle-box-games</a></sup><br>
+<sup>Network tower defense</sup><br>
+<sup><a href="games/the-webmaster-game.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/thumbs/nine-little-suns.jpg" alt="Nine Little Suns" title="Play in browser" width="100%"></a><br>
-<b><a href="https://neoultrawork.itch.io/nine-little-suns"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nine Little Suns&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://neoultrawork.itch.io/nine-little-suns">@neoultrawork</a></sup><br>
-<sup>Tile-flipping logic puzzle</sup><br>
-<sup><a href="games/nine-little-suns.md">Details</a></sup>
+<a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/thumbs/grand-piste-26.jpg" alt="Grand Piste ’26" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Piste ’26&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kodematic.itch.io/grand-piste-26">@kodematic</a></sup><br>
+<sup>Snowboard racing</sup><br>
+<sup><a href="games/grand-piste-26.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://artbyta.itch.io/lily-relay"><img src="assets/thumbs/lily-relay.jpg" alt="Lily Relay" title="Play in browser" width="100%"></a><br>
-<b><a href="https://artbyta.itch.io/lily-relay"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lily Relay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://artbyta.itch.io/lily-relay">@artbyta</a></sup><br>
-<sup>Musical route puzzle</sup><br>
-<sup><a href="games/lily-relay.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/thumbs/mothfold.jpg" alt="Mothfold" title="Play in browser" width="100%"></a><br>
-<b><a href="https://santi-alvarado.itch.io/mothfold"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Mothfold&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://santi-alvarado.itch.io/mothfold">@santi-alvarado</a></sup><br>
-<sup>Formation arcade puzzle</sup><br>
-<sup><a href="games/mothfold.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/thumbs/jelly-on-the-lam.jpg" alt="Jelly on the Lam" title="Play in browser" width="100%"></a><br>
-<b><a href="https://mulualem-tekle.itch.io/jelly-on-the-lam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Jelly on the Lam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://mulualem-tekle.itch.io/jelly-on-the-lam">@mulualem-tekle</a></sup><br>
-<sup>One-button platformer</sup><br>
-<sup><a href="games/jelly-on-the-lam.md">Details</a> · Opus 5.5</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/thumbs/tideway.jpg" alt="Tideway" title="Download" width="100%"></a><br>
-<b><a href="https://github.com/GoGoDuck912/Tideway/releases/tag/v0.15.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tideway&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/GoGoDuck912/Tideway">@GoGoDuck912</a></sup><br>
-<sup>Open-world water sports</sup><br>
-<sup><a href="https://github.com/GoGoDuck912/Tideway">Source</a> · <a href="games/tideway.md">Details</a> · Astra +1</sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -530,7 +501,7 @@
 
 ## Simulation
 
-59 games
+60 games
 
 <table>
 <tr>
@@ -985,7 +956,13 @@
 <sup>Fishing and harbor tycoon</sup><br>
 <sup><a href="games/woodshire-fishing-co.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="Slorigami" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slorigami&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
+<sup>Origami physics sandbox</sup><br>
+<sup><a href="games/slorigami.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -993,7 +970,7 @@
 
 ## Adventure & puzzles
 
-113 games
+115 games
 
 <table>
 <tr>
@@ -1862,6 +1839,23 @@
 <sup>Musical route puzzle</sup><br>
 <sup><a href="games/lily-relay.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="Cape and Cuirass" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cape and Cuirass&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cheliosmarco.itch.io/capeandcuirass">@cheliosmarco</a></sup><br>
+<sup>Character-swapping platform puzzle</sup><br>
+<sup><a href="games/cape-and-cuirass.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="Apartment 402" title="Play in browser" width="100%"></a><br>
+<b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Apartment 402&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
+<sup>Pixel narrative mystery</sup><br>
+<sup><a href="games/apartment-402.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1942,7 +1936,7 @@
 
 ## Action
 
-106 games
+109 games
 
 <table>
 <tr>
@@ -2758,6 +2752,29 @@
 <sup>One-button platformer</sup><br>
 <sup><a href="games/jelly-on-the-lam.md">Details</a> · Opus 5.5</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://rubichron.itch.io/chessbeat"><img src="assets/thumbs/chessbeat.jpg" alt="ChessBeat" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rubichron.itch.io/chessbeat"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ChessBeat&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rubichron.itch.io/chessbeat">@rubichron</a></sup><br>
+<sup>Rhythm chess survival</sup><br>
+<sup><a href="games/chessbeat.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/thumbs/the-last-necromancer.jpg" alt="The Last Necromancer" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rizzwizardsstudios.itch.io/the-last-necromancer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Necromancer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rizzwizardsstudios.itch.io/the-last-necromancer">@rizzwizardsstudios</a></sup><br>
+<sup>Survivor roguelite</sup><br>
+<sup><a href="games/the-last-necromancer.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/thumbs/shinobis-path-first-strike.jpg" alt="Shinobi’s Path: First Strike" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kuukiii.itch.io/shinobis-path-first-strike"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shinobi’s Path: First Strike&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kuukiii.itch.io/shinobis-path-first-strike">@kuukiii</a></sup><br>
+<sup>Side-scrolling action roguelite</sup><br>
+<sup><a href="games/shinobis-path-first-strike.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2767,7 +2784,7 @@
 
 ## Strategy
 
-25 games
+28 games
 
 <table>
 <tr>
@@ -2962,6 +2979,29 @@
 <sup>Microscopic tower defense</sup><br>
 <sup><a href="games/smaller-problems.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dbotgames.itch.io/rat-king"><img src="assets/thumbs/rat-king.jpg" alt="Rat King" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dbotgames.itch.io/rat-king"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rat King&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dbotgames.itch.io/rat-king">@dbotgames</a></sup><br>
+<sup>Turn-based management roguelite</sup><br>
+<sup><a href="games/rat-king.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/thumbs/salt-and-sprouts.jpg" alt="Salt &amp; Sprouts" title="Play in browser" width="100%"></a><br>
+<b><a href="https://drakemctine.itch.io/salt-and-sprouts"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Salt &amp; Sprouts&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://drakemctine.itch.io/salt-and-sprouts">@drakemctine</a></sup><br>
+<sup>Farm tower-defense roguelite</sup><br>
+<sup><a href="games/salt-and-sprouts.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/thumbs/the-webmaster-game.jpg" alt="The Webmaster Game" title="Play in browser" width="100%"></a><br>
+<b><a href="https://beetle-box-games.itch.io/the-webmaster-game"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Webmaster Game&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://beetle-box-games.itch.io/the-webmaster-game">@beetle-box-games</a></sup><br>
+<sup>Network tower defense</sup><br>
+<sup><a href="games/the-webmaster-game.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2971,7 +3011,7 @@
 
 ## Racing
 
-33 games
+34 games
 
 <table>
 <tr>
@@ -3226,6 +3266,17 @@
 <sup>3D winter highway driving</sup><br>
 <sup><a href="games/voidrun-winter-drive.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/thumbs/grand-piste-26.jpg" alt="Grand Piste ’26" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kodematic.itch.io/grand-piste-26"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Piste ’26&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kodematic.itch.io/grand-piste-26">@kodematic</a></sup><br>
+<sup>Snowboard racing</sup><br>
+<sup><a href="games/grand-piste-26.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
