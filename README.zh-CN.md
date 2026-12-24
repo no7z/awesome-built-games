@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>448</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>458</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 51 · <a href="#genre-simulation">模拟游戏</a> 60 · <a href="#genre-adventure">冒险与解谜</a> 115 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 109 · <a href="#genre-strategy">策略游戏</a> 28 · <a href="#genre-racing">竞速游戏</a> 34 · <a href="#genre-role-playing">角色扮演游戏</a> 21 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 63 · <a href="#genre-adventure">冒险与解谜</a> 120 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 109 · <a href="#genre-strategy">策略游戏</a> 28 · <a href="#genre-racing">竞速游戏</a> 34 · <a href="#genre-role-playing">角色扮演游戏</a> 22 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -17,11 +17,41 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/thumbs/aether-drift-chronicles-of-obsidian.jpg" alt="以太漂流：黑曜石编年史" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;以太漂流：黑曜石编年史&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian">@qwarez</a></sup><br>
+<sup>自动射击生存肉鸽</sup><br>
+<sup><a href="games/aether-drift-chronicles-of-obsidian.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="慢折纸" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;慢折纸&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
 <sup>折纸物理解谜</sup><br>
 <sup><a href="games/slorigami.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/thumbs/knees-are-optional.jpg" alt="膝盖不是必需品" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;膝盖不是必需品&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rustydragon2.itch.io/knees-are-optional">@rustydragon2</a></sup><br>
+<sup>生物进化竞速</sup><br>
+<sup><a href="games/knees-are-optional.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/thumbs/solid-by-nine.jpg" alt="九点前凝固" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九点前凝固&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://surrendereddd.itch.io/solid-by-nine">@sure_rendered</a></sup><br>
+<sup>咖啡造型模拟</sup><br>
+<sup><a href="games/solid-by-nine.zh-CN.md">详情</a> · Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fazley-dev.itch.io/driftwood"><img src="assets/thumbs/driftwood-fazley.jpg" alt="漂流木" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fazley-dev.itch.io/driftwood"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;漂流木&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fazley-dev.itch.io/driftwood">@fazley-dev</a></sup><br>
+<sup>岛屿生存经营</sup><br>
+<sup><a href="games/driftwood-fazley.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="披风与铠甲" title="浏览器直接玩" width="100%"></a><br>
@@ -30,12 +60,51 @@
 <sup>双角色切换平台解谜</sup><br>
 <sup><a href="games/cape-and-cuirass.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="402 号公寓" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;402 号公寓&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
 <sup>像素叙事悬疑</sup><br>
 <sup><a href="games/apartment-402.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://xvrz.itch.io/sunward"><img src="assets/thumbs/sunward-stillpoint.jpg" alt="向阳而生" title="需下载" width="100%"></a><br>
+<b><a href="https://xvrz.itch.io/sunward"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;向阳而生&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xvrz.itch.io/sunward">@xvrz</a></sup><br>
+<sup>生态生存探索</sup><br>
+<sup><a href="games/sunward-stillpoint.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/thumbs/urgh-ma-gerd-berry-rescue.jpg" alt="浆果大营救！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;浆果大营救！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue">@urghma</a></sup><br>
+<sup>三消营救解谜</sup><br>
+<sup><a href="games/urgh-ma-gerd-berry-rescue.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://holydevtrap.itch.io/deadhush"><img src="assets/thumbs/deadhush.jpg" alt="死寂：试玩版" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://holydevtrap.itch.io/deadhush"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;死寂：试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://holydevtrap.itch.io/deadhush">@holydevtrap</a></sup><br>
+<sup>孤岛生存恐怖沙盒</sup><br>
+<sup><a href="games/deadhush.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/thumbs/slide-it.jpg" alt="滑到传送门！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;滑到传送门！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kaustubh-n.itch.io/slide-it">@kaustubh-n</a></sup><br>
+<sup>方程物理解谜</sup><br>
+<sup><a href="games/slide-it.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/thumbs/frostpop.jpg" alt="冰雪泡泡" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;冰雪泡泡&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vfddvhhgfcvb-arch.itch.io/frostpop">@vfddvhhgfcvb-arch</a></sup><br>
+<sup>冰雪泡泡射击解谜</sup><br>
+<sup><a href="games/frostpop.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -92,7 +161,13 @@
 <sup>单板滑雪竞速</sup><br>
 <sup><a href="games/grand-piste-26.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://gadavra.itch.io/soft"><img src="assets/thumbs/survival-of-the-fittest-thrones.jpg" alt="适者生存：王座" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gadavra.itch.io/soft"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;适者生存：王座&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gadavra.itch.io/soft">@gadavra</a></sup><br>
+<sup>中世纪队伍经营战术角色扮演</sup><br>
+<sup><a href="games/survival-of-the-fittest-thrones.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -101,7 +176,7 @@
 
 ## 射击游戏
 
-51 款游戏
+52 款游戏
 
 <table>
 <tr>
@@ -495,13 +570,24 @@
 <sup><a href="https://github.com/layerwise-app/brickfray">源码</a> · <a href="games/brickfray.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/thumbs/aether-drift-chronicles-of-obsidian.jpg" alt="以太漂流：黑曜石编年史" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;以太漂流：黑曜石编年史&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian">@qwarez</a></sup><br>
+<sup>自动射击生存肉鸽</sup><br>
+<sup><a href="games/aether-drift-chronicles-of-obsidian.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## 模拟游戏
 
-60 款游戏
+63 款游戏
 
 <table>
 <tr>
@@ -964,13 +1050,36 @@
 <sup><a href="games/slorigami.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/thumbs/knees-are-optional.jpg" alt="膝盖不是必需品" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;膝盖不是必需品&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rustydragon2.itch.io/knees-are-optional">@rustydragon2</a></sup><br>
+<sup>生物进化竞速</sup><br>
+<sup><a href="games/knees-are-optional.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/thumbs/solid-by-nine.jpg" alt="九点前凝固" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九点前凝固&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://surrendereddd.itch.io/solid-by-nine">@sure_rendered</a></sup><br>
+<sup>咖啡造型模拟</sup><br>
+<sup><a href="games/solid-by-nine.zh-CN.md">详情</a> · Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fazley-dev.itch.io/driftwood"><img src="assets/thumbs/driftwood-fazley.jpg" alt="漂流木" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fazley-dev.itch.io/driftwood"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;漂流木&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fazley-dev.itch.io/driftwood">@fazley-dev</a></sup><br>
+<sup>岛屿生存经营</sup><br>
+<sup><a href="games/driftwood-fazley.zh-CN.md">详情</a></sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## 冒险与解谜
 
-115 款游戏
+120 款游戏
 
 <table>
 <tr>
@@ -1855,8 +1964,43 @@
 <sup>像素叙事悬疑</sup><br>
 <sup><a href="games/apartment-402.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://xvrz.itch.io/sunward"><img src="assets/thumbs/sunward-stillpoint.jpg" alt="向阳而生" title="需下载" width="100%"></a><br>
+<b><a href="https://xvrz.itch.io/sunward"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;向阳而生&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xvrz.itch.io/sunward">@xvrz</a></sup><br>
+<sup>生态生存探索</sup><br>
+<sup><a href="games/sunward-stillpoint.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/thumbs/urgh-ma-gerd-berry-rescue.jpg" alt="浆果大营救！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;浆果大营救！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue">@urghma</a></sup><br>
+<sup>三消营救解谜</sup><br>
+<sup><a href="games/urgh-ma-gerd-berry-rescue.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://holydevtrap.itch.io/deadhush"><img src="assets/thumbs/deadhush.jpg" alt="死寂：试玩版" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://holydevtrap.itch.io/deadhush"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;死寂：试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://holydevtrap.itch.io/deadhush">@holydevtrap</a></sup><br>
+<sup>孤岛生存恐怖沙盒</sup><br>
+<sup><a href="games/deadhush.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/thumbs/slide-it.jpg" alt="滑到传送门！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;滑到传送门！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kaustubh-n.itch.io/slide-it">@kaustubh-n</a></sup><br>
+<sup>方程物理解谜</sup><br>
+<sup><a href="games/slide-it.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/thumbs/frostpop.jpg" alt="冰雪泡泡" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;冰雪泡泡&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vfddvhhgfcvb-arch.itch.io/frostpop">@vfddvhhgfcvb-arch</a></sup><br>
+<sup>冰雪泡泡射击解谜</sup><br>
+<sup><a href="games/frostpop.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3284,7 +3428,7 @@
 
 ## 角色扮演游戏
 
-21 款游戏
+22 款游戏
 
 <table>
 <tr>
@@ -3447,6 +3591,17 @@
 <sup>浏览器开放世界 MMORPG</sup><br>
 <sup><a href="games/wings-of-atlas.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gadavra.itch.io/soft"><img src="assets/thumbs/survival-of-the-fittest-thrones.jpg" alt="适者生存：王座" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://gadavra.itch.io/soft"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;适者生存：王座&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gadavra.itch.io/soft">@gadavra</a></sup><br>
+<sup>中世纪队伍经营战术角色扮演</sup><br>
+<sup><a href="games/survival-of-the-fittest-thrones.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

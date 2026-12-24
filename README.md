@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>448</b> games · <b>11</b> genres</p>
+<p align="center"><b>458</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 51 · <a href="#genre-simulation">Simulation</a> 60 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 115 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 109 · <a href="#genre-strategy">Strategy</a> 28 · <a href="#genre-racing">Racing</a> 34 · <a href="#genre-role-playing">Role-playing</a> 21 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 63 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 120 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 109 · <a href="#genre-strategy">Strategy</a> 28 · <a href="#genre-racing">Racing</a> 34 · <a href="#genre-role-playing">Role-playing</a> 22 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -17,11 +17,41 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/thumbs/aether-drift-chronicles-of-obsidian.jpg" alt="Aether Drift — Chronicles of Obsidian" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aether Drift — Chronicles of Obsidian&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian">@qwarez</a></sup><br>
+<sup>Survivor-like auto-shooter roguelite</sup><br>
+<sup><a href="games/aether-drift-chronicles-of-obsidian.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://vuvko.itch.io/slorigami"><img src="assets/thumbs/slorigami.jpg" alt="Slorigami" title="Play in browser" width="100%"></a><br>
 <b><a href="https://vuvko.itch.io/slorigami"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slorigami&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://vuvko.itch.io/slorigami">@vuvko</a></sup><br>
 <sup>Origami physics sandbox</sup><br>
 <sup><a href="games/slorigami.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/thumbs/knees-are-optional.jpg" alt="Knees Are OPTIONAL" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knees Are OPTIONAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rustydragon2.itch.io/knees-are-optional">@rustydragon2</a></sup><br>
+<sup>Creature-building evolution racer</sup><br>
+<sup><a href="games/knees-are-optional.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/thumbs/solid-by-nine.jpg" alt="Solid by Nine" title="Play in browser" width="100%"></a><br>
+<b><a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Solid by Nine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://surrendereddd.itch.io/solid-by-nine">@sure_rendered</a></sup><br>
+<sup>Coffee and shape-matching simulation</sup><br>
+<sup><a href="games/solid-by-nine.md">Details</a> · Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fazley-dev.itch.io/driftwood"><img src="assets/thumbs/driftwood-fazley.jpg" alt="Driftwood" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fazley-dev.itch.io/driftwood"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftwood&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fazley-dev.itch.io/driftwood">@fazley-dev</a></sup><br>
+<sup>Island castaway survival management</sup><br>
+<sup><a href="games/driftwood-fazley.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://cheliosmarco.itch.io/capeandcuirass"><img src="assets/thumbs/cape-and-cuirass.jpg" alt="Cape and Cuirass" title="Play in browser" width="100%"></a><br>
@@ -30,12 +60,51 @@
 <sup>Character-swapping platform puzzle</sup><br>
 <sup><a href="games/cape-and-cuirass.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://malossera.itch.io/apartment-402"><img src="assets/thumbs/apartment-402.jpg" alt="Apartment 402" title="Play in browser" width="100%"></a><br>
 <b><a href="https://malossera.itch.io/apartment-402"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Apartment 402&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://malossera.itch.io/apartment-402">@malossera</a></sup><br>
 <sup>Pixel narrative mystery</sup><br>
 <sup><a href="games/apartment-402.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://xvrz.itch.io/sunward"><img src="assets/thumbs/sunward-stillpoint.jpg" alt="SUNWARD" title="Download" width="100%"></a><br>
+<b><a href="https://xvrz.itch.io/sunward"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SUNWARD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xvrz.itch.io/sunward">@xvrz</a></sup><br>
+<sup>Ecological survival exploration</sup><br>
+<sup><a href="games/sunward-stillpoint.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/thumbs/urgh-ma-gerd-berry-rescue.jpg" alt="URGH MA GERD! Berry Rescue" title="Play in browser" width="100%"></a><br>
+<b><a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;URGH MA GERD! Berry Rescue&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue">@urghma</a></sup><br>
+<sup>Match-3 rescue puzzle</sup><br>
+<sup><a href="games/urgh-ma-gerd-berry-rescue.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://holydevtrap.itch.io/deadhush"><img src="assets/thumbs/deadhush.jpg" alt="DEADHUSH — Demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://holydevtrap.itch.io/deadhush"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DEADHUSH — Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://holydevtrap.itch.io/deadhush">@holydevtrap</a></sup><br>
+<sup>Island survival horror sandbox</sup><br>
+<sup><a href="games/deadhush.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/thumbs/slide-it.jpg" alt="Slide It !!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slide It !!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kaustubh-n.itch.io/slide-it">@kaustubh-n</a></sup><br>
+<sup>Equation-driven physics puzzle</sup><br>
+<sup><a href="games/slide-it.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/thumbs/frostpop.jpg" alt="Frost pop bubble" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frost pop bubble&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vfddvhhgfcvb-arch.itch.io/frostpop">@vfddvhhgfcvb-arch</a></sup><br>
+<sup>Snow-themed bubble shooter</sup><br>
+<sup><a href="games/frostpop.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -92,7 +161,13 @@
 <sup>Snowboard racing</sup><br>
 <sup><a href="games/grand-piste-26.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://gadavra.itch.io/soft"><img src="assets/thumbs/survival-of-the-fittest-thrones.jpg" alt="Survival of the Fittest: Thrones" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gadavra.itch.io/soft"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Survival of the Fittest: Thrones&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gadavra.itch.io/soft">@gadavra</a></sup><br>
+<sup>Medieval party-building tactical RPG</sup><br>
+<sup><a href="games/survival-of-the-fittest-thrones.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -101,7 +176,7 @@
 
 ## Shooters
 
-51 games
+52 games
 
 <table>
 <tr>
@@ -495,13 +570,24 @@
 <sup><a href="https://github.com/layerwise-app/brickfray">Source</a> · <a href="games/brickfray.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/thumbs/aether-drift-chronicles-of-obsidian.jpg" alt="Aether Drift — Chronicles of Obsidian" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aether Drift — Chronicles of Obsidian&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qwarez.itch.io/aether-drift-chronicles-of-obsidian">@qwarez</a></sup><br>
+<sup>Survivor-like auto-shooter roguelite</sup><br>
+<sup><a href="games/aether-drift-chronicles-of-obsidian.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## Simulation
 
-60 games
+63 games
 
 <table>
 <tr>
@@ -964,13 +1050,36 @@
 <sup><a href="games/slorigami.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/thumbs/knees-are-optional.jpg" alt="Knees Are OPTIONAL" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rustydragon2.itch.io/knees-are-optional"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knees Are OPTIONAL&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rustydragon2.itch.io/knees-are-optional">@rustydragon2</a></sup><br>
+<sup>Creature-building evolution racer</sup><br>
+<sup><a href="games/knees-are-optional.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/thumbs/solid-by-nine.jpg" alt="Solid by Nine" title="Play in browser" width="100%"></a><br>
+<b><a href="https://surrendereddd.itch.io/solid-by-nine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Solid by Nine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://surrendereddd.itch.io/solid-by-nine">@sure_rendered</a></sup><br>
+<sup>Coffee and shape-matching simulation</sup><br>
+<sup><a href="games/solid-by-nine.md">Details</a> · Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fazley-dev.itch.io/driftwood"><img src="assets/thumbs/driftwood-fazley.jpg" alt="Driftwood" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fazley-dev.itch.io/driftwood"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Driftwood&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fazley-dev.itch.io/driftwood">@fazley-dev</a></sup><br>
+<sup>Island castaway survival management</sup><br>
+<sup><a href="games/driftwood-fazley.md">Details</a></sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## Adventure & puzzles
 
-115 games
+120 games
 
 <table>
 <tr>
@@ -1855,8 +1964,43 @@
 <sup>Pixel narrative mystery</sup><br>
 <sup><a href="games/apartment-402.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://xvrz.itch.io/sunward"><img src="assets/thumbs/sunward-stillpoint.jpg" alt="SUNWARD" title="Download" width="100%"></a><br>
+<b><a href="https://xvrz.itch.io/sunward"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SUNWARD&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xvrz.itch.io/sunward">@xvrz</a></sup><br>
+<sup>Ecological survival exploration</sup><br>
+<sup><a href="games/sunward-stillpoint.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/thumbs/urgh-ma-gerd-berry-rescue.jpg" alt="URGH MA GERD! Berry Rescue" title="Play in browser" width="100%"></a><br>
+<b><a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;URGH MA GERD! Berry Rescue&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://urghma.itch.io/urgh-ma-gerd-berry-rescue">@urghma</a></sup><br>
+<sup>Match-3 rescue puzzle</sup><br>
+<sup><a href="games/urgh-ma-gerd-berry-rescue.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://holydevtrap.itch.io/deadhush"><img src="assets/thumbs/deadhush.jpg" alt="DEADHUSH — Demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://holydevtrap.itch.io/deadhush"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DEADHUSH — Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://holydevtrap.itch.io/deadhush">@holydevtrap</a></sup><br>
+<sup>Island survival horror sandbox</sup><br>
+<sup><a href="games/deadhush.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/thumbs/slide-it.jpg" alt="Slide It !!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kaustubh-n.itch.io/slide-it"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slide It !!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kaustubh-n.itch.io/slide-it">@kaustubh-n</a></sup><br>
+<sup>Equation-driven physics puzzle</sup><br>
+<sup><a href="games/slide-it.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/thumbs/frostpop.jpg" alt="Frost pop bubble" title="Play in browser" width="100%"></a><br>
+<b><a href="https://vfddvhhgfcvb-arch.itch.io/frostpop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Frost pop bubble&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://vfddvhhgfcvb-arch.itch.io/frostpop">@vfddvhhgfcvb-arch</a></sup><br>
+<sup>Snow-themed bubble shooter</sup><br>
+<sup><a href="games/frostpop.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3284,7 +3428,7 @@
 
 ## Role-playing
 
-21 games
+22 games
 
 <table>
 <tr>
@@ -3447,6 +3591,17 @@
 <sup>Browser open-world MMORPG</sup><br>
 <sup><a href="games/wings-of-atlas.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gadavra.itch.io/soft"><img src="assets/thumbs/survival-of-the-fittest-thrones.jpg" alt="Survival of the Fittest: Thrones" title="Play in browser" width="100%"></a><br>
+<b><a href="https://gadavra.itch.io/soft"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Survival of the Fittest: Thrones&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://gadavra.itch.io/soft">@gadavra</a></sup><br>
+<sup>Medieval party-building tactical RPG</sup><br>
+<sup><a href="games/survival-of-the-fittest-thrones.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
