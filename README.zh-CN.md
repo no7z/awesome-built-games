@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>467</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>471</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 65 · <a href="#genre-adventure">冒险与解谜</a> 122 · <a href="#genre-incremental">放置与增量</a> 8 · <a href="#genre-action">动作游戏</a> 113 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 34 · <a href="#genre-role-playing">角色扮演游戏</a> 22 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 65 · <a href="#genre-adventure">冒险与解谜</a> 123 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 113 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 36 · <a href="#genre-role-playing">角色扮演游戏</a> 22 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -47,6 +47,22 @@
 <sup><a href="games/ember-years.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="涂鸦小队" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;涂鸦小队&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
+<sup>一笔画挑战</sup><br>
+<sup><a href="games/doodle-platoon.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="发条灯工坊" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;发条灯工坊&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
+<sup>机械工坊放置经营</sup><br>
+<sup><a href="games/clockwork-lantern-workshop.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/thumbs/light-sleigh.jpg" alt="星光轻雪橇" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星光轻雪橇&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://kingvua009.itch.io/light-sleigh">@kingvua009</a></sup><br>
@@ -60,8 +76,6 @@
 <sup>巨人理发合作动作</sup><br>
 <sup><a href="games/too-many-barbers.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/thumbs/parallax-shape-up.jpg" alt="视差：形状升级" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;视差：形状升级&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,6 +83,8 @@
 <sup>升维纵向跳跃</sup><br>
 <sup><a href="games/parallax-shape-up.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/thumbs/signal-restored.jpg" alt="信号复原" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;信号复原&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,6 +99,24 @@
 <sup>潮汐群岛即时战略</sup><br>
 <sup><a href="games/tidepunk.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="怪兽卡车大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;怪兽卡车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
+<sup>怪兽卡车道具竞速</sup><br>
+<sup><a href="games/rumble-trucks.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="餐车大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;餐车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
+<sup>餐车破坏竞技</sup><br>
+<sup><a href="games/sloppy-rides.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1010,7 +1044,7 @@
 
 ## 冒险与解谜
 
-122 款游戏
+123 款游戏
 
 <table>
 <tr>
@@ -1948,7 +1982,13 @@
 <sup>像素叙事冒险</sup><br>
 <sup><a href="games/ember-years.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="涂鸦小队" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;涂鸦小队&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
+<sup>一笔画挑战</sup><br>
+<sup><a href="games/doodle-platoon.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1956,7 +1996,7 @@
 
 ## 放置与增量
 
-8 款游戏
+9 款游戏
 
 <table>
 <tr>
@@ -2020,7 +2060,13 @@
 <sup>立方体改造放置游戏</sup><br>
 <sup><a href="games/default-cube-demo.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="发条灯工坊" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;发条灯工坊&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
+<sup>机械工坊放置经营</sup><br>
+<sup><a href="games/clockwork-lantern-workshop.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3138,7 +3184,7 @@
 
 ## 竞速游戏
 
-34 款游戏
+36 款游戏
 
 <table>
 <tr>
@@ -3402,8 +3448,20 @@
 <sup>单板滑雪竞速</sup><br>
 <sup><a href="games/grand-piste-26.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="怪兽卡车大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;怪兽卡车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
+<sup>怪兽卡车道具竞速</sup><br>
+<sup><a href="games/rumble-trucks.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="餐车大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;餐车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
+<sup>餐车破坏竞技</sup><br>
+<sup><a href="games/sloppy-rides.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 

@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>467</b> games · <b>11</b> genres</p>
+<p align="center"><b>471</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 65 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 122 · <a href="#genre-incremental">Idle &amp; incremental</a> 8 · <a href="#genre-action">Action</a> 113 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 34 · <a href="#genre-role-playing">Role-playing</a> 22 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 65 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 123 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 113 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 36 · <a href="#genre-role-playing">Role-playing</a> 22 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -47,6 +47,22 @@
 <sup><a href="games/ember-years.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="Doodle Platoon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doodle Platoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
+<sup>One-stroke drawing challenge</sup><br>
+<sup><a href="games/doodle-platoon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="Clockwork Lantern Workshop" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Clockwork Lantern Workshop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
+<sup>Mechanical workshop idle tycoon</sup><br>
+<sup><a href="games/clockwork-lantern-workshop.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/thumbs/light-sleigh.jpg" alt="Light Sleigh" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Light Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://kingvua009.itch.io/light-sleigh">@kingvua009</a></sup><br>
@@ -60,8 +76,6 @@
 <sup>Giant haircut co-op</sup><br>
 <sup><a href="games/too-many-barbers.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/thumbs/parallax-shape-up.jpg" alt="Parallax: Shape Up" title="Play in browser" width="100%"></a><br>
 <b><a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Parallax: Shape Up&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,6 +83,8 @@
 <sup>Dimension-changing vertical platformer</sup><br>
 <sup><a href="games/parallax-shape-up.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/thumbs/signal-restored.jpg" alt="SIGNAL RESTORED" title="Play in browser" width="100%"></a><br>
 <b><a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SIGNAL RESTORED&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,6 +99,24 @@
 <sup>Tidal archipelago RTS</sup><br>
 <sup><a href="games/tidepunk.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="Rumble Trucks" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rumble Trucks&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
+<sup>Monster truck combat racing</sup><br>
+<sup><a href="games/rumble-trucks.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="Sloppy Rides" title="Play in browser" width="100%"></a><br>
+<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sloppy Rides&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
+<sup>Food truck demolition derby</sup><br>
+<sup><a href="games/sloppy-rides.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1010,7 +1044,7 @@
 
 ## Adventure & puzzles
 
-122 games
+123 games
 
 <table>
 <tr>
@@ -1948,7 +1982,13 @@
 <sup>Pixel-art story adventure</sup><br>
 <sup><a href="games/ember-years.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="Doodle Platoon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doodle Platoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
+<sup>One-stroke drawing challenge</sup><br>
+<sup><a href="games/doodle-platoon.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1956,7 +1996,7 @@
 
 ## Idle & incremental
 
-8 games
+9 games
 
 <table>
 <tr>
@@ -2020,7 +2060,13 @@
 <sup>Incremental cube modifier sandbox</sup><br>
 <sup><a href="games/default-cube-demo.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="Clockwork Lantern Workshop" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Clockwork Lantern Workshop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
+<sup>Mechanical workshop idle tycoon</sup><br>
+<sup><a href="games/clockwork-lantern-workshop.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3138,7 +3184,7 @@
 
 ## Racing
 
-34 games
+36 games
 
 <table>
 <tr>
@@ -3402,8 +3448,20 @@
 <sup>Snowboard racing</sup><br>
 <sup><a href="games/grand-piste-26.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="Rumble Trucks" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rumble Trucks&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
+<sup>Monster truck combat racing</sup><br>
+<sup><a href="games/rumble-trucks.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="Sloppy Rides" title="Play in browser" width="100%"></a><br>
+<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sloppy Rides&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
+<sup>Food truck demolition derby</sup><br>
+<sup><a href="games/sloppy-rides.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
