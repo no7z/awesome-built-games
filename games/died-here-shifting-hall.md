@@ -10,7 +10,7 @@ Cross a haunted hall three times while the floor moves and your ghost keeps jump
 
 Run right across a one-screen haunted hall and jump the gaps, three crossings in a row. Each time the floor rearranges, while a ghost replays your previous run and leaps exactly where the old holes were, tempting you to follow it in; each hall also hides an optional star.
 
-**Creator**: [Quang Trung Nguyen (trungpro5398)](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
+**Creator**: [Quang Trung Nguyen (@trungpro5398)](https://github.com/no7z/awesome-built-games/issues/1)
 
 **Run**: Open the web challenge in a desktop or phone browser.
 
@@ -22,7 +22,7 @@ Run right across a one-screen haunted hall and jump the gaps, three crossings in
 
 **Players**: Single-player
 
-**AI use**: The developer’s submission, written by Codex on the developer’s behalf, says Codex wrote most of the JavaScript, including the ghost replay; the art comes from the developer’s iOS game.
+**AI use**: The developer’s submission, written by Codex on the developer’s behalf, says Codex wrote most of the JavaScript, including the ghost replay; the art comes from the developer’s iOS game. [Source](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
 
 **Added**: 2026-12-14
 

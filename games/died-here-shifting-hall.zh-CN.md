@@ -10,7 +10,7 @@
 
 在一屏大小的闹鬼大厅里向右跑、跳过缺口，连续穿越三次。每次地板都会重新排列，而残影会重放你上一趟的路线，在旧缺口的位置起跳，引诱你跟着掉下去；每个大厅还藏着一颗可选的星星。
 
-**作者**: [Quang Trung Nguyen (trungpro5398)](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
+**作者**: [Quang Trung Nguyen (@trungpro5398)](https://github.com/no7z/awesome-built-games/issues/1)
 
 **启动方式**: 用电脑或手机浏览器打开网页挑战。
 
@@ -22,7 +22,7 @@
 
 **玩家**: 单人
 
-**AI 使用**: 开发者账号提交的推荐由 Codex 代笔，说 Codex 写了大部分 JavaScript，包括残影回放；美术来自开发者自己的 iOS 游戏。
+**AI 使用**: 开发者账号提交的推荐由 Codex 代笔，说 Codex 写了大部分 JavaScript，包括残影回放；美术来自开发者自己的 iOS 游戏。[出处](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
 
 **收录**: 2026-12-14
 
