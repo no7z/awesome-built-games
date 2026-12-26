@@ -12,7 +12,7 @@
 
 **作者**: [Quang Trung Nguyen (@trungpro5398)](https://github.com/no7z/awesome-built-games/issues/1)
 
-**启动方式**: 用电脑或手机浏览器打开网页挑战。
+**启动方式**: 用电脑或手机浏览器打开单人挑战。另有2–8人同机轮流模式，每人45秒，并非在线联机。
 
 **操作**: 键盘、触屏 · 手机可玩
 
@@ -20,13 +20,13 @@
 
 **费用**: 免费
 
-**玩家**: 单人
+**玩家**: 单人、本地多人
 
 **AI 使用**: 开发者账号提交的推荐由 Codex 代笔，说 Codex 写了大部分 JavaScript，包括残影回放；美术来自开发者自己的 iOS 游戏。[出处](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
 
 **收录**: 2026-12-14
 
-[开玩](https://diedhere-ak6.pages.dev/play)
+[开玩](https://diedhere-ak6.pages.dev/play) · [同机轮流（2–8人）](https://diedhere-ak6.pages.dev/party)
 
 ---
 

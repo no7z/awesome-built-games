@@ -4,116 +4,93 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>471</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>481</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 65 · <a href="#genre-adventure">冒险与解谜</a> 123 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 113 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 36 · <a href="#genre-role-playing">角色扮演游戏</a> 22 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 10 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 66 · <a href="#genre-adventure">冒险与解谜</a> 125 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 117 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 37 · <a href="#genre-role-playing">角色扮演游戏</a> 23 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 11 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-25）
+## 今日更新（2026-12-26）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://fuzzballworks.itch.io/cram-hotel"><img src="assets/thumbs/cram-hotel.jpg" alt="挤挤旅馆" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fuzzballworks.itch.io/cram-hotel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;挤挤旅馆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fuzzballworks.itch.io/cram-hotel">@fuzzballworks</a></sup><br>
-<sup>旅馆拼放合成经营</sup><br>
-<sup><a href="games/cram-hotel.zh-CN.md">详情</a></sup>
+<a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="陶泥图鉴" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;陶泥图鉴&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/slip-index">@feijiedeai</a></sup><br>
+<sup>陶器轮廓塑形</sup><br>
+<sup><a href="games/slip-index.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tausiftt5238.itch.io/shape-up-a-better-life"><img src="assets/thumbs/shape-up-a-better-life.jpg" alt="健身恋爱人生" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://tausiftt5238.itch.io/shape-up-a-better-life"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;健身恋爱人生&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://tausiftt5238.itch.io/shape-up-a-better-life">@tausiftt5238</a></sup><br>
-<sup>健身恋爱模拟</sup><br>
-<sup><a href="games/shape-up-a-better-life.zh-CN.md">详情</a></sup>
+<a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/thumbs/midnight-escape-room-cafe.jpg" alt="午夜密室咖啡馆" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;午夜密室咖啡馆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe">@milkyak90-creator</a></sup><br>
+<sup>第一人称分集密室解谜</sup><br>
+<sup><a href="games/midnight-escape-room-cafe.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://nuitra.itch.io/a-minute-to-air"><img src="assets/thumbs/a-minute-to-air.jpg" alt="23:59 · 播出前一分钟" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://nuitra.itch.io/a-minute-to-air"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;23:59 · 播出前一分钟&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://nuitra.itch.io/a-minute-to-air">@nuitra</a></sup><br>
-<sup>分支电台悬疑</sup><br>
-<sup><a href="games/a-minute-to-air.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://aleksandr-domirov.itch.io/ember-years"><img src="assets/thumbs/ember-years.jpg" alt="余烬岁月" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://aleksandr-domirov.itch.io/ember-years"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;余烬岁月&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aleksandr-domirov.itch.io/ember-years">@aleksandr-domirov</a></sup><br>
-<sup>像素叙事冒险</sup><br>
-<sup><a href="games/ember-years.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="涂鸦小队" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;涂鸦小队&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
-<sup>一笔画挑战</sup><br>
-<sup><a href="games/doodle-platoon.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="发条灯工坊" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;发条灯工坊&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
-<sup>机械工坊放置经营</sup><br>
-<sup><a href="games/clockwork-lantern-workshop.zh-CN.md">详情</a></sup>
+<a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="光迹计划" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;光迹计划&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
+<sup>斜俯视生存恐怖</sup><br>
+<sup><a href="games/project-luminalis.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/thumbs/light-sleigh.jpg" alt="星光轻雪橇" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;星光轻雪橇&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://kingvua009.itch.io/light-sleigh">@kingvua009</a></sup><br>
-<sup>单键礼物配重飞行</sup><br>
-<sup><a href="games/light-sleigh.zh-CN.md">详情</a></sup>
+<a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/thumbs/one-clean-cut.jpg" alt="一刀开石" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;一刀开石&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dysleixc.itch.io/one-clean-cut">@dysleixc</a></sup><br>
+<sup>矿石切割动作轻肉鸽</sup><br>
+<sup><a href="games/one-clean-cut.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://aibetweenjobs.itch.io/too-many-barbers"><img src="assets/thumbs/too-many-barbers.jpg" alt="理发机器人太多了" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://aibetweenjobs.itch.io/too-many-barbers"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;理发机器人太多了&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aibetweenjobs.itch.io/too-many-barbers">@aibetweenjobs</a></sup><br>
-<sup>巨人理发合作动作</sup><br>
-<sup><a href="games/too-many-barbers.zh-CN.md">详情</a></sup>
+<a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/thumbs/spirit-ninjas.jpg" alt="灵界忍者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;灵界忍者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/spirit-ninjas">@jhffmn82</a></sup><br>
+<sup>自动攻击生存动作</sup><br>
+<sup><a href="games/spirit-ninjas.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/thumbs/parallax-shape-up.jpg" alt="视差：形状升级" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;视差：形状升级&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://purple-fox-studios.itch.io/parallax-shape-up">@purple-fox-studios</a></sup><br>
-<sup>升维纵向跳跃</sup><br>
-<sup><a href="games/parallax-shape-up.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/thumbs/signal-restored.jpg" alt="信号复原" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;信号复原&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://universalgoldtlt-eng.itch.io/signal-restored">@universalgoldtlt-eng</a></sup><br>
-<sup>音乐碎片街机</sup><br>
-<sup><a href="games/signal-restored.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://arowx.itch.io/tidepunk"><img src="assets/thumbs/tidepunk.jpg" alt="潮汐朋克" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://arowx.itch.io/tidepunk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;潮汐朋克&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://arowx.itch.io/tidepunk">@arowx</a></sup><br>
-<sup>潮汐群岛即时战略</sup><br>
-<sup><a href="games/tidepunk.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="怪兽卡车大乱斗" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;怪兽卡车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
-<sup>怪兽卡车道具竞速</sup><br>
-<sup><a href="games/rumble-trucks.zh-CN.md">详情</a></sup>
+<a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/thumbs/valkyrie-overdrive.jpg" alt="女武神超载" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;女武神超载&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kibunyaa.itch.io/valkyrie-overdrive">@kibunyaa</a></sup><br>
+<sup>动漫横版清关</sup><br>
+<sup><a href="games/valkyrie-overdrive.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="餐车大乱斗" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;餐车大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
-<sup>餐车破坏竞技</sup><br>
-<sup><a href="games/sloppy-rides.zh-CN.md">详情</a></sup>
+<a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/thumbs/vibeknuckle.jpg" alt="水彩拳斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;水彩拳斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://yealeygames.itch.io/vibeknuckle">@yealeygames</a></sup><br>
+<sup>水彩方向组合格斗</sup><br>
+<sup><a href="games/vibeknuckle.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/thumbs/charles-after-dark.jpg" alt="查尔斯河夜幕" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;查尔斯河夜幕&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://parall3led.itch.io/charles-after-dark">@parall3led</a></sup><br>
+<sup>波士顿开放世界驾驶</sup><br>
+<sup><a href="games/charles-after-dark.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/thumbs/i-will-not-worship-rpg.jpg" alt="我拒绝崇拜 RPG" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;我拒绝崇拜 RPG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kozarto.itch.io/i-will-not-worship-rpg">@kozarto</a></sup><br>
+<sup>不可预知回合制幻想RPG</sup><br>
+<sup><a href="games/i-will-not-worship-rpg.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="猫猫变形大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫猫变形大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
+<sup>猫咪变形竞技</sup><br>
+<sup><a href="games/if-i-fits-i-hits.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -535,7 +512,7 @@
 
 ## 模拟游戏
 
-65 款游戏
+66 款游戏
 
 <table>
 <tr>
@@ -1036,7 +1013,13 @@
 <sup>健身恋爱模拟</sup><br>
 <sup><a href="games/shape-up-a-better-life.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="陶泥图鉴" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;陶泥图鉴&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/slip-index">@feijiedeai</a></sup><br>
+<sup>陶器轮廓塑形</sup><br>
+<sup><a href="games/slip-index.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1044,7 +1027,7 @@
 
 ## 冒险与解谜
 
-123 款游戏
+125 款游戏
 
 <table>
 <tr>
@@ -1990,6 +1973,23 @@
 <sup><a href="games/doodle-platoon.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/thumbs/midnight-escape-room-cafe.jpg" alt="午夜密室咖啡馆" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;午夜密室咖啡馆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe">@milkyak90-creator</a></sup><br>
+<sup>第一人称分集密室解谜</sup><br>
+<sup><a href="games/midnight-escape-room-cafe.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="光迹计划" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;光迹计划&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
+<sup>斜俯视生存恐怖</sup><br>
+<sup><a href="games/project-luminalis.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -2074,7 +2074,7 @@
 
 ## 动作游戏
 
-113 款游戏
+117 款游戏
 
 <table>
 <tr>
@@ -2943,7 +2943,36 @@
 <sup>音乐碎片街机</sup><br>
 <sup><a href="games/signal-restored.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/thumbs/one-clean-cut.jpg" alt="一刀开石" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;一刀开石&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dysleixc.itch.io/one-clean-cut">@dysleixc</a></sup><br>
+<sup>矿石切割动作轻肉鸽</sup><br>
+<sup><a href="games/one-clean-cut.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/thumbs/spirit-ninjas.jpg" alt="灵界忍者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;灵界忍者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/spirit-ninjas">@jhffmn82</a></sup><br>
+<sup>自动攻击生存动作</sup><br>
+<sup><a href="games/spirit-ninjas.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/thumbs/valkyrie-overdrive.jpg" alt="女武神超载" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;女武神超载&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kibunyaa.itch.io/valkyrie-overdrive">@kibunyaa</a></sup><br>
+<sup>动漫横版清关</sup><br>
+<sup><a href="games/valkyrie-overdrive.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/thumbs/vibeknuckle.jpg" alt="水彩拳斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;水彩拳斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://yealeygames.itch.io/vibeknuckle">@yealeygames</a></sup><br>
+<sup>水彩方向组合格斗</sup><br>
+<sup><a href="games/vibeknuckle.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3184,7 +3213,7 @@
 
 ## 竞速游戏
 
-36 款游戏
+37 款游戏
 
 <table>
 <tr>
@@ -3463,13 +3492,24 @@
 <sup><a href="games/sloppy-rides.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/thumbs/charles-after-dark.jpg" alt="查尔斯河夜幕" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;查尔斯河夜幕&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://parall3led.itch.io/charles-after-dark">@parall3led</a></sup><br>
+<sup>波士顿开放世界驾驶</sup><br>
+<sup><a href="games/charles-after-dark.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-role-playing"></a>
 
 ## 角色扮演游戏
 
-22 款游戏
+23 款游戏
 
 <table>
 <tr>
@@ -3641,7 +3681,13 @@
 <sup>中世纪队伍经营战术角色扮演</sup><br>
 <sup><a href="games/survival-of-the-fittest-thrones.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/thumbs/i-will-not-worship-rpg.jpg" alt="我拒绝崇拜 RPG" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;我拒绝崇拜 RPG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kozarto.itch.io/i-will-not-worship-rpg">@kozarto</a></sup><br>
+<sup>不可预知回合制幻想RPG</sup><br>
+<sup><a href="games/i-will-not-worship-rpg.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3745,7 +3791,7 @@
 
 ## 格斗游戏
 
-10 款游戏
+11 款游戏
 
 <table>
 <tr>
@@ -3825,7 +3871,13 @@
 <sup>野生动物对战沙盒</sup><br>
 <sup><a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">源码</a> · <a href="games/sundown-wildlife.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="猫猫变形大乱斗" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫猫变形大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
+<sup>猫咪变形竞技</sup><br>
+<sup><a href="games/if-i-fits-i-hits.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>

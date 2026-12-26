@@ -12,7 +12,7 @@ Run right across a one-screen haunted hall and jump the gaps, three crossings in
 
 **Creator**: [Quang Trung Nguyen (@trungpro5398)](https://github.com/no7z/awesome-built-games/issues/1)
 
-**Run**: Open the web challenge in a desktop or phone browser.
+**Run**: Open the solo challenge in a desktop or phone browser. The alternate party route supports 2–8 people taking turns on the same device, with 45 seconds per player.
 
 **Controls**: Keyboard, touch · Playable on phones
 
@@ -20,13 +20,13 @@ Run right across a one-screen haunted hall and jump the gaps, three crossings in
 
 **Price**: Free
 
-**Players**: Single-player
+**Players**: Single-player, local multiplayer
 
 **AI use**: The developer’s submission, written by Codex on the developer’s behalf, says Codex wrote most of the JavaScript, including the ghost replay; the art comes from the developer’s iOS game. [Source](https://github.com/evorjh/awesome-games-made-with-ai/issues/19)
 
 **Added**: 2026-12-14
 
-[Play](https://diedhere-ak6.pages.dev/play)
+[Play](https://diedhere-ak6.pages.dev/play) · [Pass-and-play (2–8)](https://diedhere-ak6.pages.dev/party)
 
 ---
 

@@ -4,116 +4,93 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>471</b> games · <b>11</b> genres</p>
+<p align="center"><b>481</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 65 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 123 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 113 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 36 · <a href="#genre-role-playing">Role-playing</a> 22 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 10 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 66 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 125 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 117 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 37 · <a href="#genre-role-playing">Role-playing</a> 23 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 11 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-25)
+## Today’s additions (2026-12-26)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://fuzzballworks.itch.io/cram-hotel"><img src="assets/thumbs/cram-hotel.jpg" alt="Cram Hotel" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fuzzballworks.itch.io/cram-hotel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cram Hotel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fuzzballworks.itch.io/cram-hotel">@fuzzballworks</a></sup><br>
-<sup>Hotel packing and idle merge</sup><br>
-<sup><a href="games/cram-hotel.md">Details</a></sup>
+<a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="Slip Index" title="Play in browser" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slip Index&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/slip-index">@feijiedeai</a></sup><br>
+<sup>Pottery silhouette shaping</sup><br>
+<sup><a href="games/slip-index.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tausiftt5238.itch.io/shape-up-a-better-life"><img src="assets/thumbs/shape-up-a-better-life.jpg" alt="Shape Up A Better Life" title="Play in browser" width="100%"></a><br>
-<b><a href="https://tausiftt5238.itch.io/shape-up-a-better-life"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shape Up A Better Life&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://tausiftt5238.itch.io/shape-up-a-better-life">@tausiftt5238</a></sup><br>
-<sup>Gym and dating simulation</sup><br>
-<sup><a href="games/shape-up-a-better-life.md">Details</a></sup>
+<a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/thumbs/midnight-escape-room-cafe.jpg" alt="Midnight Escape Room Café" title="Play in browser" width="100%"></a><br>
+<b><a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Escape Room Café&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe">@milkyak90-creator</a></sup><br>
+<sup>First-person episodic escape room</sup><br>
+<sup><a href="games/midnight-escape-room-cafe.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://nuitra.itch.io/a-minute-to-air"><img src="assets/thumbs/a-minute-to-air.jpg" alt="23:59 · A Minute to Air" title="Play in browser" width="100%"></a><br>
-<b><a href="https://nuitra.itch.io/a-minute-to-air"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;23:59 · A Minute to Air&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://nuitra.itch.io/a-minute-to-air">@nuitra</a></sup><br>
-<sup>Branching radio mystery</sup><br>
-<sup><a href="games/a-minute-to-air.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://aleksandr-domirov.itch.io/ember-years"><img src="assets/thumbs/ember-years.jpg" alt="Ember Years" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aleksandr-domirov.itch.io/ember-years"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ember Years&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aleksandr-domirov.itch.io/ember-years">@aleksandr-domirov</a></sup><br>
-<sup>Pixel-art story adventure</sup><br>
-<sup><a href="games/ember-years.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/thumbs/doodle-platoon.jpg" alt="Doodle Platoon" title="Play in browser" width="100%"></a><br>
-<b><a href="https://purrmafrost.itch.io/doodle-platoon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Doodle Platoon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://purrmafrost.itch.io/doodle-platoon">@purrmafrost</a></sup><br>
-<sup>One-stroke drawing challenge</sup><br>
-<sup><a href="games/doodle-platoon.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/thumbs/clockwork-lantern-workshop.jpg" alt="Clockwork Lantern Workshop" title="Play in browser" width="100%"></a><br>
-<b><a href="https://cartframe.itch.io/clockwork-lantern-workshop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Clockwork Lantern Workshop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://cartframe.itch.io/clockwork-lantern-workshop">@cartframe</a></sup><br>
-<sup>Mechanical workshop idle tycoon</sup><br>
-<sup><a href="games/clockwork-lantern-workshop.md">Details</a></sup>
+<a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="Project Luminalis" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project Luminalis&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
+<sup>Isometric survival horror</sup><br>
+<sup><a href="games/project-luminalis.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/thumbs/light-sleigh.jpg" alt="Light Sleigh" title="Play in browser" width="100%"></a><br>
-<b><a href="https://kingvua009.itch.io/light-sleigh"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Light Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://kingvua009.itch.io/light-sleigh">@kingvua009</a></sup><br>
-<sup>One-button gift-weight flight</sup><br>
-<sup><a href="games/light-sleigh.md">Details</a></sup>
+<a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/thumbs/one-clean-cut.jpg" alt="One Clean Cut" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One Clean Cut&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dysleixc.itch.io/one-clean-cut">@dysleixc</a></sup><br>
+<sup>Mineral-slicing action roguelite</sup><br>
+<sup><a href="games/one-clean-cut.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://aibetweenjobs.itch.io/too-many-barbers"><img src="assets/thumbs/too-many-barbers.jpg" alt="Too Many Barbers" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aibetweenjobs.itch.io/too-many-barbers"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Too Many Barbers&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aibetweenjobs.itch.io/too-many-barbers">@aibetweenjobs</a></sup><br>
-<sup>Giant haircut co-op</sup><br>
-<sup><a href="games/too-many-barbers.md">Details</a></sup>
+<a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/thumbs/spirit-ninjas.jpg" alt="Spirit Ninjas" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Spirit Ninjas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/spirit-ninjas">@jhffmn82</a></sup><br>
+<sup>Auto-attack survival action</sup><br>
+<sup><a href="games/spirit-ninjas.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/thumbs/parallax-shape-up.jpg" alt="Parallax: Shape Up" title="Play in browser" width="100%"></a><br>
-<b><a href="https://purple-fox-studios.itch.io/parallax-shape-up"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Parallax: Shape Up&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://purple-fox-studios.itch.io/parallax-shape-up">@purple-fox-studios</a></sup><br>
-<sup>Dimension-changing vertical platformer</sup><br>
-<sup><a href="games/parallax-shape-up.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/thumbs/signal-restored.jpg" alt="SIGNAL RESTORED" title="Play in browser" width="100%"></a><br>
-<b><a href="https://universalgoldtlt-eng.itch.io/signal-restored"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SIGNAL RESTORED&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://universalgoldtlt-eng.itch.io/signal-restored">@universalgoldtlt-eng</a></sup><br>
-<sup>Music-fragment arcade</sup><br>
-<sup><a href="games/signal-restored.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://arowx.itch.io/tidepunk"><img src="assets/thumbs/tidepunk.jpg" alt="Tidepunk" title="Play in browser" width="100%"></a><br>
-<b><a href="https://arowx.itch.io/tidepunk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tidepunk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://arowx.itch.io/tidepunk">@arowx</a></sup><br>
-<sup>Tidal archipelago RTS</sup><br>
-<sup><a href="games/tidepunk.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/thumbs/rumble-trucks.jpg" alt="Rumble Trucks" title="Play in browser" width="100%"></a><br>
-<b><a href="https://jhffmn82.itch.io/rumble-trucks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Rumble Trucks&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://jhffmn82.itch.io/rumble-trucks">@jhffmn82</a></sup><br>
-<sup>Monster truck combat racing</sup><br>
-<sup><a href="games/rumble-trucks.md">Details</a></sup>
+<a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/thumbs/valkyrie-overdrive.jpg" alt="Valkyrie Overdrive" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valkyrie Overdrive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kibunyaa.itch.io/valkyrie-overdrive">@kibunyaa</a></sup><br>
+<sup>Anime side-scrolling brawler</sup><br>
+<sup><a href="games/valkyrie-overdrive.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/thumbs/sloppy-rides.jpg" alt="Sloppy Rides" title="Play in browser" width="100%"></a><br>
-<b><a href="https://patmccue.itch.io/sloppy-rides"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sloppy Rides&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://patmccue.itch.io/sloppy-rides">@patmccue</a></sup><br>
-<sup>Food truck demolition derby</sup><br>
-<sup><a href="games/sloppy-rides.md">Details</a></sup>
+<a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/thumbs/vibeknuckle.jpg" alt="VibeKnuckle" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VibeKnuckle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://yealeygames.itch.io/vibeknuckle">@yealeygames</a></sup><br>
+<sup>Watercolour directional brawler</sup><br>
+<sup><a href="games/vibeknuckle.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/thumbs/charles-after-dark.jpg" alt="Charles After Dark" title="Play in browser" width="100%"></a><br>
+<b><a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Charles After Dark&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://parall3led.itch.io/charles-after-dark">@parall3led</a></sup><br>
+<sup>Open-world Boston driving</sup><br>
+<sup><a href="games/charles-after-dark.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/thumbs/i-will-not-worship-rpg.jpg" alt="I Will Not Worship RPG" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Will Not Worship RPG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kozarto.itch.io/i-will-not-worship-rpg">@kozarto</a></sup><br>
+<sup>Unpredictable turn-based fantasy RPG</sup><br>
+<sup><a href="games/i-will-not-worship-rpg.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="If I Fits, I Hits" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;If I Fits, I Hits&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
+<sup>Shape-shifting cat arena</sup><br>
+<sup><a href="games/if-i-fits-i-hits.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -535,7 +512,7 @@
 
 ## Simulation
 
-65 games
+66 games
 
 <table>
 <tr>
@@ -1036,7 +1013,13 @@
 <sup>Gym and dating simulation</sup><br>
 <sup><a href="games/shape-up-a-better-life.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="Slip Index" title="Play in browser" width="100%"></a><br>
+<b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slip Index&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://feijiedeai.itch.io/slip-index">@feijiedeai</a></sup><br>
+<sup>Pottery silhouette shaping</sup><br>
+<sup><a href="games/slip-index.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1044,7 +1027,7 @@
 
 ## Adventure & puzzles
 
-123 games
+125 games
 
 <table>
 <tr>
@@ -1990,6 +1973,23 @@
 <sup><a href="games/doodle-platoon.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/thumbs/midnight-escape-room-cafe.jpg" alt="Midnight Escape Room Café" title="Play in browser" width="100%"></a><br>
+<b><a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Midnight Escape Room Café&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://milkyak90-creator.itch.io/midnight-escape-room-cafe">@milkyak90-creator</a></sup><br>
+<sup>First-person episodic escape room</sup><br>
+<sup><a href="games/midnight-escape-room-cafe.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="Project Luminalis" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project Luminalis&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
+<sup>Isometric survival horror</sup><br>
+<sup><a href="games/project-luminalis.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -2074,7 +2074,7 @@
 
 ## Action
 
-113 games
+117 games
 
 <table>
 <tr>
@@ -2943,7 +2943,36 @@
 <sup>Music-fragment arcade</sup><br>
 <sup><a href="games/signal-restored.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/thumbs/one-clean-cut.jpg" alt="One Clean Cut" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dysleixc.itch.io/one-clean-cut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One Clean Cut&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dysleixc.itch.io/one-clean-cut">@dysleixc</a></sup><br>
+<sup>Mineral-slicing action roguelite</sup><br>
+<sup><a href="games/one-clean-cut.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/thumbs/spirit-ninjas.jpg" alt="Spirit Ninjas" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/spirit-ninjas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Spirit Ninjas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/spirit-ninjas">@jhffmn82</a></sup><br>
+<sup>Auto-attack survival action</sup><br>
+<sup><a href="games/spirit-ninjas.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/thumbs/valkyrie-overdrive.jpg" alt="Valkyrie Overdrive" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kibunyaa.itch.io/valkyrie-overdrive"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Valkyrie Overdrive&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kibunyaa.itch.io/valkyrie-overdrive">@kibunyaa</a></sup><br>
+<sup>Anime side-scrolling brawler</sup><br>
+<sup><a href="games/valkyrie-overdrive.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/thumbs/vibeknuckle.jpg" alt="VibeKnuckle" title="Play in browser" width="100%"></a><br>
+<b><a href="https://yealeygames.itch.io/vibeknuckle"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VibeKnuckle&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://yealeygames.itch.io/vibeknuckle">@yealeygames</a></sup><br>
+<sup>Watercolour directional brawler</sup><br>
+<sup><a href="games/vibeknuckle.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3184,7 +3213,7 @@
 
 ## Racing
 
-36 games
+37 games
 
 <table>
 <tr>
@@ -3463,13 +3492,24 @@
 <sup><a href="games/sloppy-rides.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/thumbs/charles-after-dark.jpg" alt="Charles After Dark" title="Play in browser" width="100%"></a><br>
+<b><a href="https://parall3led.itch.io/charles-after-dark"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Charles After Dark&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://parall3led.itch.io/charles-after-dark">@parall3led</a></sup><br>
+<sup>Open-world Boston driving</sup><br>
+<sup><a href="games/charles-after-dark.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-role-playing"></a>
 
 ## Role-playing
 
-22 games
+23 games
 
 <table>
 <tr>
@@ -3641,7 +3681,13 @@
 <sup>Medieval party-building tactical RPG</sup><br>
 <sup><a href="games/survival-of-the-fittest-thrones.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/thumbs/i-will-not-worship-rpg.jpg" alt="I Will Not Worship RPG" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kozarto.itch.io/i-will-not-worship-rpg"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Will Not Worship RPG&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kozarto.itch.io/i-will-not-worship-rpg">@kozarto</a></sup><br>
+<sup>Unpredictable turn-based fantasy RPG</sup><br>
+<sup><a href="games/i-will-not-worship-rpg.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3745,7 +3791,7 @@
 
 ## Fighting
 
-10 games
+11 games
 
 <table>
 <tr>
@@ -3825,7 +3871,13 @@
 <sup>Wildlife fighting sandbox</sup><br>
 <sup><a href="https://github.com/Jiawen-Zhang111/sundown-wildlife">Source</a> · <a href="games/sundown-wildlife.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="If I Fits, I Hits" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;If I Fits, I Hits&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
+<sup>Shape-shifting cat arena</sup><br>
+<sup><a href="games/if-i-fits-i-hits.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
