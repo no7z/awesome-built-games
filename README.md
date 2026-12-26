@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>481</b> games · <b>11</b> genres</p>
+<p align="center"><b>487</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 52 · <a href="#genre-simulation">Simulation</a> 66 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 125 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 117 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 37 · <a href="#genre-role-playing">Role-playing</a> 23 · <a href="#genre-sports">Sports</a> 11 · <a href="#genre-fighting">Fighting</a> 11 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 66 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 127 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 117 · <a href="#genre-strategy">Strategy</a> 29 · <a href="#genre-racing">Racing</a> 37 · <a href="#genre-role-playing">Role-playing</a> 23 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,13 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/thumbs/voxel-bug-blaster.jpg" alt="Voxel Bug Blaster" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Voxel Bug Blaster&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lunabeanie.itch.io/voxelbugblaster">@lunabeanie</a></sup><br>
+<sup>Destructible voxel-city shooter</sup><br>
+<sup><a href="games/voxel-bug-blaster.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="Slip Index" title="Play in browser" width="100%"></a><br>
 <b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slip Index&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,12 +37,28 @@
 <sup>First-person episodic escape room</sup><br>
 <sup><a href="games/midnight-escape-room-cafe.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="Project Luminalis" title="Play in browser" width="100%"></a><br>
 <b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Project Luminalis&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
 <sup>Isometric survival horror</sup><br>
 <sup><a href="games/project-luminalis.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/thumbs/merry-paraiiaxmas-2.jpg" alt="Merry ParaIIaXmas 2" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Merry ParaIIaXmas 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/merry-paraiiaxmas">@crimphardergames</a></sup><br>
+<sup>Procedural gift delivery</sup><br>
+<sup><a href="games/merry-paraiiaxmas-2.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/thumbs/pictionarybot.jpg" alt="PictionaryBot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PictionaryBot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/pictionarybot">@jhffmn82</a></sup><br>
+<sup>Cooperative drawing and guessing</sup><br>
+<sup><a href="games/pictionarybot.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -86,11 +109,34 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/thumbs/skiholiday.jpg" alt="SkiHoliday" title="Play in browser" width="100%"></a><br>
+<b><a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SkiHoliday&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://plinthcybernetics.itch.io/skiholiday">@plinthcybernetics</a></sup><br>
+<sup>Downhill ski-racing roguelite</sup><br>
+<sup><a href="games/skiholiday.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/thumbs/cattenaccio.jpg" alt="CATTENACCIO" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CATTENACCIO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/cattenaccio">@purrmafrost</a></sup><br>
+<sup>Retro cat football management</sup><br>
+<sup><a href="games/cattenaccio.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="If I Fits, I Hits" title="Play in browser" width="100%"></a><br>
 <b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;If I Fits, I Hits&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
 <sup>Shape-shifting cat arena</sup><br>
 <sup><a href="games/if-i-fits-i-hits.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ssdarn.itch.io/mechmachine"><img src="assets/thumbs/mechmachine.jpg" alt="MechMachine" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ssdarn.itch.io/mechmachine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MechMachine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ssdarn.itch.io/mechmachine">@ssdarn</a></sup><br>
+<sup>Modular-mech arcade boxing</sup><br>
+<sup><a href="games/mechmachine.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -101,7 +147,7 @@
 
 ## Shooters
 
-52 games
+53 games
 
 <table>
 <tr>
@@ -503,7 +549,13 @@
 <sup>Survivor-like auto-shooter roguelite</sup><br>
 <sup><a href="games/aether-drift-chronicles-of-obsidian.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/thumbs/voxel-bug-blaster.jpg" alt="Voxel Bug Blaster" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Voxel Bug Blaster&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lunabeanie.itch.io/voxelbugblaster">@lunabeanie</a></sup><br>
+<sup>Destructible voxel-city shooter</sup><br>
+<sup><a href="games/voxel-bug-blaster.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1027,7 +1079,7 @@
 
 ## Adventure & puzzles
 
-125 games
+127 games
 
 <table>
 <tr>
@@ -1988,6 +2040,23 @@
 <sup>Isometric survival horror</sup><br>
 <sup><a href="games/project-luminalis.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/thumbs/merry-paraiiaxmas-2.jpg" alt="Merry ParaIIaXmas 2" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Merry ParaIIaXmas 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/merry-paraiiaxmas">@crimphardergames</a></sup><br>
+<sup>Procedural gift delivery</sup><br>
+<sup><a href="games/merry-paraiiaxmas-2.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/thumbs/pictionarybot.jpg" alt="PictionaryBot" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;PictionaryBot&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/pictionarybot">@jhffmn82</a></sup><br>
+<sup>Cooperative drawing and guessing</sup><br>
+<sup><a href="games/pictionarybot.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3696,7 +3765,7 @@
 
 ## Sports
 
-11 games
+13 games
 
 <table>
 <tr>
@@ -3783,6 +3852,23 @@
 <sup>Open-world water sports</sup><br>
 <sup><a href="https://github.com/GoGoDuck912/Tideway">Source</a> · <a href="games/tideway.md">Details</a> · Astra +1</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/thumbs/skiholiday.jpg" alt="SkiHoliday" title="Play in browser" width="100%"></a><br>
+<b><a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SkiHoliday&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://plinthcybernetics.itch.io/skiholiday">@plinthcybernetics</a></sup><br>
+<sup>Downhill ski-racing roguelite</sup><br>
+<sup><a href="games/skiholiday.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/thumbs/cattenaccio.jpg" alt="CATTENACCIO" title="Play in browser" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CATTENACCIO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/cattenaccio">@purrmafrost</a></sup><br>
+<sup>Retro cat football management</sup><br>
+<sup><a href="games/cattenaccio.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3791,7 +3877,7 @@
 
 ## Fighting
 
-11 games
+12 games
 
 <table>
 <tr>
@@ -3878,7 +3964,13 @@
 <sup>Shape-shifting cat arena</sup><br>
 <sup><a href="games/if-i-fits-i-hits.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ssdarn.itch.io/mechmachine"><img src="assets/thumbs/mechmachine.jpg" alt="MechMachine" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ssdarn.itch.io/mechmachine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MechMachine&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ssdarn.itch.io/mechmachine">@ssdarn</a></sup><br>
+<sup>Modular-mech arcade boxing</sup><br>
+<sup><a href="games/mechmachine.md">Details</a></sup>
+</td>
 </tr>
 </table>
 

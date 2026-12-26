@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>481</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>487</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 52 · <a href="#genre-simulation">模拟游戏</a> 66 · <a href="#genre-adventure">冒险与解谜</a> 125 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 117 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 37 · <a href="#genre-role-playing">角色扮演游戏</a> 23 · <a href="#genre-sports">体育游戏</a> 11 · <a href="#genre-fighting">格斗游戏</a> 11 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 53 · <a href="#genre-simulation">模拟游戏</a> 66 · <a href="#genre-adventure">冒险与解谜</a> 127 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 117 · <a href="#genre-strategy">策略游戏</a> 29 · <a href="#genre-racing">竞速游戏</a> 37 · <a href="#genre-role-playing">角色扮演游戏</a> 23 · <a href="#genre-sports">体育游戏</a> 13 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,13 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/thumbs/voxel-bug-blaster.jpg" alt="体素虫群粉碎战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;体素虫群粉碎战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lunabeanie.itch.io/voxelbugblaster">@lunabeanie</a></sup><br>
+<sup>可破坏体素城射击生存</sup><br>
+<sup><a href="games/voxel-bug-blaster.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://feijiedeai.itch.io/slip-index"><img src="assets/thumbs/slip-index.jpg" alt="陶泥图鉴" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://feijiedeai.itch.io/slip-index"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;陶泥图鉴&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,12 +37,28 @@
 <sup>第一人称分集密室解谜</sup><br>
 <sup><a href="games/midnight-escape-room-cafe.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/thumbs/project-luminalis.jpg" alt="光迹计划" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://nkeijo.itch.io/project-luminalis"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;光迹计划&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://nkeijo.itch.io/project-luminalis">@nkeijo</a></sup><br>
 <sup>斜俯视生存恐怖</sup><br>
 <sup><a href="games/project-luminalis.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/thumbs/merry-paraiiaxmas-2.jpg" alt="圣诞送礼 2" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞送礼 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/merry-paraiiaxmas">@crimphardergames</a></sup><br>
+<sup>程序生成送礼冒险</sup><br>
+<sup><a href="games/merry-paraiiaxmas-2.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/thumbs/pictionarybot.jpg" alt="机器人你画我猜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机器人你画我猜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/pictionarybot">@jhffmn82</a></sup><br>
+<sup>合作画画猜词</sup><br>
+<sup><a href="games/pictionarybot.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -86,11 +109,34 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/thumbs/skiholiday.jpg" alt="雪山假日" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪山假日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://plinthcybernetics.itch.io/skiholiday">@plinthcybernetics</a></sup><br>
+<sup>滑雪竞速轻肉鸽</sup><br>
+<sup><a href="games/skiholiday.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/thumbs/cattenaccio.jpg" alt="猫咪足球经理" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫咪足球经理&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/cattenaccio">@purrmafrost</a></sup><br>
+<sup>复古猫咪足球经营</sup><br>
+<sup><a href="games/cattenaccio.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/thumbs/if-i-fits-i-hits.jpg" alt="猫猫变形大乱斗" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://purrmafrost.itch.io/if-i-fits-i-hits"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫猫变形大乱斗&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://purrmafrost.itch.io/if-i-fits-i-hits">@purrmafrost</a></sup><br>
 <sup>猫咪变形竞技</sup><br>
 <sup><a href="games/if-i-fits-i-hits.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ssdarn.itch.io/mechmachine"><img src="assets/thumbs/mechmachine.jpg" alt="机甲拳击场" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ssdarn.itch.io/mechmachine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机甲拳击场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ssdarn.itch.io/mechmachine">@ssdarn</a></sup><br>
+<sup>模块化机甲街机拳击</sup><br>
+<sup><a href="games/mechmachine.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%"></td>
 <td width="33%"></td>
@@ -101,7 +147,7 @@
 
 ## 射击游戏
 
-52 款游戏
+53 款游戏
 
 <table>
 <tr>
@@ -503,7 +549,13 @@
 <sup>自动射击生存肉鸽</sup><br>
 <sup><a href="games/aether-drift-chronicles-of-obsidian.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/thumbs/voxel-bug-blaster.jpg" alt="体素虫群粉碎战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lunabeanie.itch.io/voxelbugblaster"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;体素虫群粉碎战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lunabeanie.itch.io/voxelbugblaster">@lunabeanie</a></sup><br>
+<sup>可破坏体素城射击生存</sup><br>
+<sup><a href="games/voxel-bug-blaster.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1027,7 +1079,7 @@
 
 ## 冒险与解谜
 
-125 款游戏
+127 款游戏
 
 <table>
 <tr>
@@ -1988,6 +2040,23 @@
 <sup>斜俯视生存恐怖</sup><br>
 <sup><a href="games/project-luminalis.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/thumbs/merry-paraiiaxmas-2.jpg" alt="圣诞送礼 2" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/merry-paraiiaxmas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞送礼 2&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/merry-paraiiaxmas">@crimphardergames</a></sup><br>
+<sup>程序生成送礼冒险</sup><br>
+<sup><a href="games/merry-paraiiaxmas-2.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/thumbs/pictionarybot.jpg" alt="机器人你画我猜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jhffmn82.itch.io/pictionarybot"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机器人你画我猜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jhffmn82.itch.io/pictionarybot">@jhffmn82</a></sup><br>
+<sup>合作画画猜词</sup><br>
+<sup><a href="games/pictionarybot.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3696,7 +3765,7 @@
 
 ## 体育游戏
 
-11 款游戏
+13 款游戏
 
 <table>
 <tr>
@@ -3783,6 +3852,23 @@
 <sup>开放世界水上运动</sup><br>
 <sup><a href="https://github.com/GoGoDuck912/Tideway">源码</a> · <a href="games/tideway.zh-CN.md">详情</a> · Astra +1</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/thumbs/skiholiday.jpg" alt="雪山假日" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://plinthcybernetics.itch.io/skiholiday"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪山假日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://plinthcybernetics.itch.io/skiholiday">@plinthcybernetics</a></sup><br>
+<sup>滑雪竞速轻肉鸽</sup><br>
+<sup><a href="games/skiholiday.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/thumbs/cattenaccio.jpg" alt="猫咪足球经理" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://purrmafrost.itch.io/cattenaccio"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫咪足球经理&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://purrmafrost.itch.io/cattenaccio">@purrmafrost</a></sup><br>
+<sup>复古猫咪足球经营</sup><br>
+<sup><a href="games/cattenaccio.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3791,7 +3877,7 @@
 
 ## 格斗游戏
 
-11 款游戏
+12 款游戏
 
 <table>
 <tr>
@@ -3878,7 +3964,13 @@
 <sup>猫咪变形竞技</sup><br>
 <sup><a href="games/if-i-fits-i-hits.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ssdarn.itch.io/mechmachine"><img src="assets/thumbs/mechmachine.jpg" alt="机甲拳击场" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ssdarn.itch.io/mechmachine"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;机甲拳击场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ssdarn.itch.io/mechmachine">@ssdarn</a></sup><br>
+<sup>模块化机甲街机拳击</sup><br>
+<sup><a href="games/mechmachine.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
