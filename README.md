@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>497</b> games · <b>11</b> genres</p>
+<p align="center"><b>507</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 68 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 131 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 119 · <a href="#genre-strategy">Strategy</a> 30 · <a href="#genre-racing">Racing</a> 38 · <a href="#genre-role-playing">Role-playing</a> 23 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 68 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 133 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 124 · <a href="#genre-strategy">Strategy</a> 32 · <a href="#genre-racing">Racing</a> 38 · <a href="#genre-role-playing">Role-playing</a> 24 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -63,12 +63,28 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zwonkie.itch.io/cold-seam"><img src="assets/thumbs/cold-seam.jpg" alt="Cold Seam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zwonkie.itch.io/cold-seam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cold Seam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zwonkie.itch.io/cold-seam">@zwonkie</a></sup><br>
+<sup>Metal-casting fracture puzzles</sup><br>
+<sup><a href="games/cold-seam.md">Details</a> · Opus +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/thumbs/the-citadel.jpg" alt="The Citadel" title="Play in browser" width="100%"></a><br>
+<b><a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Citadel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://max-mustermann313.itch.io/the-citadel">@max-mustermann313</a></sup><br>
+<sup>Office task puzzle</sup><br>
+<sup><a href="games/the-citadel.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/thumbs/toss-the-umbrella.jpg" alt="Toss the Umbrella" title="Play in browser" width="100%"></a><br>
 <b><a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Toss the Umbrella&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://gioia147.itch.io/toss-the-umbrella">@gioia147</a></sup><br>
 <sup>One-button rhythm action</sup><br>
 <sup><a href="games/toss-the-umbrella.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/thumbs/it-was-already-broken.jpg" alt="It Was Already Broken" title="Play in browser" width="100%"></a><br>
 <b><a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;It Was Already Broken&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -77,11 +93,64 @@
 <sup><a href="games/it-was-already-broken.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://qingtian1.itch.io/prism-warden"><img src="assets/thumbs/prism-warden.jpg" alt="Prism Warden" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qingtian1.itch.io/prism-warden"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prism Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qingtian1.itch.io/prism-warden">@qingtian1</a></sup><br>
+<sup>Orbital shield defense</sup><br>
+<sup><a href="games/prism-warden.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://sticknorris.itch.io/lastsquare"><img src="assets/thumbs/last-square.jpg" alt="Last Square" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sticknorris.itch.io/lastsquare"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Square&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sticknorris.itch.io/lastsquare">@sticknorris</a></sup><br>
+<sup>One-button timing parry</sup><br>
+<sup><a href="games/last-square.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/thumbs/neon-hop.jpg" alt="Neon Hop" title="Play in browser" width="100%"></a><br>
+<b><a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neon Hop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://pixelhearth.itch.io/neon-hop">@pixelhearth</a></sup><br>
+<sup>One-button arcade flight</sup><br>
+<sup><a href="games/neon-hop.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/thumbs/sam-at-the-sink.jpg" alt="Sam at the Sink" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sam at the Sink&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wahsheep.itch.io/sam-at-the-sink">@wahsheep</a></sup><br>
+<sup>Arcade dishwashing</sup><br>
+<sup><a href="games/sam-at-the-sink.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/thumbs/twin-paddle-panic.jpg" alt="Twin Paddle Panic" title="Play in browser" width="100%"></a><br>
+<b><a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twin Paddle Panic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://andrean9.itch.io/twin-paddle-panic">@andrean9</a></sup><br>
+<sup>Two-paddle brick breaker</sup><br>
+<sup><a href="games/twin-paddle-panic.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/thumbs/catchment-demo.jpg" alt="Catchment (Jam Demo)" title="Play in browser" width="100%"></a><br>
 <b><a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Catchment (Jam Demo)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://highrisegaming.itch.io/catchment-demo">@highrisegaming</a></sup><br>
 <sup>River-valley colony survival</sup><br>
 <sup><a href="games/catchment-demo.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/thumbs/the-imperial-atlas.jpg" alt="The Imperial Atlas" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Imperial Atlas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wdweer123.itch.io/the-imperial-atlas">@wdweer123</a></sup><br>
+<sup>Turn-based civilization strategy</sup><br>
+<sup><a href="games/the-imperial-atlas.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/thumbs/golden-bait.jpg" alt="Golden Bait" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Golden Bait&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jinwoo1125.itch.io/golden-bait">@jinwoo1125</a></sup><br>
+<sup>Trap-based dungeon defense</sup><br>
+<sup><a href="games/golden-bait.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -92,7 +161,13 @@
 <sup>Neon bike combat racing</sup><br>
 <sup><a href="games/wrong-line.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="I Woke Up in a Strange World as the Bearer of the Apocalypse" title="Play in browser" width="100%"></a><br>
+<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Woke Up in a Strange World as the Bearer of the Apocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
+<sup>Rune-drawing first-person fantasy RPG</sup><br>
+<sup><a href="games/bearer-of-the-apocalypse.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1050,7 +1125,7 @@
 
 ## Adventure & puzzles
 
-131 games
+133 games
 
 <table>
 <tr>
@@ -2057,6 +2132,23 @@
 <sup>Rhythm memory puzzles</sup><br>
 <sup><a href="games/knock-to-open.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zwonkie.itch.io/cold-seam"><img src="assets/thumbs/cold-seam.jpg" alt="Cold Seam" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zwonkie.itch.io/cold-seam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cold Seam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zwonkie.itch.io/cold-seam">@zwonkie</a></sup><br>
+<sup>Metal-casting fracture puzzles</sup><br>
+<sup><a href="games/cold-seam.md">Details</a> · Opus +2</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/thumbs/the-citadel.jpg" alt="The Citadel" title="Play in browser" width="100%"></a><br>
+<b><a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Citadel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://max-mustermann313.itch.io/the-citadel">@max-mustermann313</a></sup><br>
+<sup>Office task puzzle</sup><br>
+<sup><a href="games/the-citadel.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2143,7 +2235,7 @@
 
 ## Action
 
-119 games
+124 games
 
 <table>
 <tr>
@@ -3058,6 +3150,46 @@
 <sup>Physics marble arcade</sup><br>
 <sup><a href="games/it-was-already-broken.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://qingtian1.itch.io/prism-warden"><img src="assets/thumbs/prism-warden.jpg" alt="Prism Warden" title="Play in browser" width="100%"></a><br>
+<b><a href="https://qingtian1.itch.io/prism-warden"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prism Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qingtian1.itch.io/prism-warden">@qingtian1</a></sup><br>
+<sup>Orbital shield defense</sup><br>
+<sup><a href="games/prism-warden.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sticknorris.itch.io/lastsquare"><img src="assets/thumbs/last-square.jpg" alt="Last Square" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sticknorris.itch.io/lastsquare"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Square&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sticknorris.itch.io/lastsquare">@sticknorris</a></sup><br>
+<sup>One-button timing parry</sup><br>
+<sup><a href="games/last-square.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/thumbs/neon-hop.jpg" alt="Neon Hop" title="Play in browser" width="100%"></a><br>
+<b><a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neon Hop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://pixelhearth.itch.io/neon-hop">@pixelhearth</a></sup><br>
+<sup>One-button arcade flight</sup><br>
+<sup><a href="games/neon-hop.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/thumbs/sam-at-the-sink.jpg" alt="Sam at the Sink" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sam at the Sink&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wahsheep.itch.io/sam-at-the-sink">@wahsheep</a></sup><br>
+<sup>Arcade dishwashing</sup><br>
+<sup><a href="games/sam-at-the-sink.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/thumbs/twin-paddle-panic.jpg" alt="Twin Paddle Panic" title="Play in browser" width="100%"></a><br>
+<b><a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twin Paddle Panic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://andrean9.itch.io/twin-paddle-panic">@andrean9</a></sup><br>
+<sup>Two-paddle brick breaker</sup><br>
+<sup><a href="games/twin-paddle-panic.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3066,7 +3198,7 @@
 
 ## Strategy
 
-30 games
+32 games
 
 <table>
 <tr>
@@ -3298,6 +3430,23 @@
 <sup>River-valley colony survival</sup><br>
 <sup><a href="games/catchment-demo.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/thumbs/the-imperial-atlas.jpg" alt="The Imperial Atlas" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Imperial Atlas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wdweer123.itch.io/the-imperial-atlas">@wdweer123</a></sup><br>
+<sup>Turn-based civilization strategy</sup><br>
+<sup><a href="games/the-imperial-atlas.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/thumbs/golden-bait.jpg" alt="Golden Bait" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Golden Bait&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jinwoo1125.itch.io/golden-bait">@jinwoo1125</a></sup><br>
+<sup>Trap-based dungeon defense</sup><br>
+<sup><a href="games/golden-bait.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -3607,7 +3756,7 @@
 
 ## Role-playing
 
-23 games
+24 games
 
 <table>
 <tr>
@@ -3786,7 +3935,13 @@
 <sup>Unpredictable turn-based fantasy RPG</sup><br>
 <sup><a href="games/i-will-not-worship-rpg.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="I Woke Up in a Strange World as the Bearer of the Apocalypse" title="Play in browser" width="100%"></a><br>
+<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Woke Up in a Strange World as the Bearer of the Apocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
+<sup>Rune-drawing first-person fantasy RPG</sup><br>
+<sup><a href="games/bearer-of-the-apocalypse.md">Details</a></sup>
+</td>
 </tr>
 </table>
 

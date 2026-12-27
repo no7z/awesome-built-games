@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>497</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>507</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 53 · <a href="#genre-simulation">模拟游戏</a> 68 · <a href="#genre-adventure">冒险与解谜</a> 131 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 119 · <a href="#genre-strategy">策略游戏</a> 30 · <a href="#genre-racing">竞速游戏</a> 38 · <a href="#genre-role-playing">角色扮演游戏</a> 23 · <a href="#genre-sports">体育游戏</a> 13 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 53 · <a href="#genre-simulation">模拟游戏</a> 68 · <a href="#genre-adventure">冒险与解谜</a> 133 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 124 · <a href="#genre-strategy">策略游戏</a> 32 · <a href="#genre-racing">竞速游戏</a> 38 · <a href="#genre-role-playing">角色扮演游戏</a> 24 · <a href="#genre-sports">体育游戏</a> 13 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -63,12 +63,28 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://zwonkie.itch.io/cold-seam"><img src="assets/thumbs/cold-seam.jpg" alt="冷接缝" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zwonkie.itch.io/cold-seam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;冷接缝&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zwonkie.itch.io/cold-seam">@zwonkie</a></sup><br>
+<sup>金属铸造断裂解谜</sup><br>
+<sup><a href="games/cold-seam.zh-CN.md">详情</a> · Opus +2</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/thumbs/the-citadel.jpg" alt="办公室堡垒" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;办公室堡垒&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://max-mustermann313.itch.io/the-citadel">@max-mustermann313</a></sup><br>
+<sup>办公室任务解谜</sup><br>
+<sup><a href="games/the-citadel.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/thumbs/toss-the-umbrella.jpg" alt="抛起雨伞" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;抛起雨伞&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://gioia147.itch.io/toss-the-umbrella">@gioia147</a></sup><br>
 <sup>单键节奏动作</sup><br>
 <sup><a href="games/toss-the-umbrella.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/thumbs/it-was-already-broken.jpg" alt="它本来就碎了" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;它本来就碎了&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -77,11 +93,64 @@
 <sup><a href="games/it-was-already-broken.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://qingtian1.itch.io/prism-warden"><img src="assets/thumbs/prism-warden.jpg" alt="棱晶守卫" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://qingtian1.itch.io/prism-warden"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;棱晶守卫&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qingtian1.itch.io/prism-warden">@qingtian1</a></sup><br>
+<sup>轨道护盾防御</sup><br>
+<sup><a href="games/prism-warden.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://sticknorris.itch.io/lastsquare"><img src="assets/thumbs/last-square.jpg" alt="最后的方块" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sticknorris.itch.io/lastsquare"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后的方块&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sticknorris.itch.io/lastsquare">@sticknorris</a></sup><br>
+<sup>单键时机格挡</sup><br>
+<sup><a href="games/last-square.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/thumbs/neon-hop.jpg" alt="霓虹跳跃" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;霓虹跳跃&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://pixelhearth.itch.io/neon-hop">@pixelhearth</a></sup><br>
+<sup>单键街机飞行</sup><br>
+<sup><a href="games/neon-hop.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/thumbs/sam-at-the-sink.jpg" alt="山姆洗碗记" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;山姆洗碗记&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wahsheep.itch.io/sam-at-the-sink">@wahsheep</a></sup><br>
+<sup>街机洗碗</sup><br>
+<sup><a href="games/sam-at-the-sink.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/thumbs/twin-paddle-panic.jpg" alt="双拍惊慌" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;双拍惊慌&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://andrean9.itch.io/twin-paddle-panic">@andrean9</a></sup><br>
+<sup>双拍打砖块</sup><br>
+<sup><a href="games/twin-paddle-panic.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/thumbs/catchment-demo.jpg" alt="流域聚落（试玩版）" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;流域聚落（试玩版）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://highrisegaming.itch.io/catchment-demo">@highrisegaming</a></sup><br>
 <sup>河谷聚落生存</sup><br>
 <sup><a href="games/catchment-demo.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/thumbs/the-imperial-atlas.jpg" alt="帝国图谱" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;帝国图谱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wdweer123.itch.io/the-imperial-atlas">@wdweer123</a></sup><br>
+<sup>回合制文明战略</sup><br>
+<sup><a href="games/the-imperial-atlas.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/thumbs/golden-bait.jpg" alt="黄金诱饵" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黄金诱饵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jinwoo1125.itch.io/golden-bait">@jinwoo1125</a></sup><br>
+<sup>陷阱式地牢防御</sup><br>
+<sup><a href="games/golden-bait.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -92,7 +161,13 @@
 <sup>霓虹摩托对抗竞速</sup><br>
 <sup><a href="games/wrong-line.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="异世界启示录使者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;异世界启示录使者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
+<sup>绘制符文的第一人称奇幻 RPG</sup><br>
+<sup><a href="games/bearer-of-the-apocalypse.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1050,7 +1125,7 @@
 
 ## 冒险与解谜
 
-131 款游戏
+133 款游戏
 
 <table>
 <tr>
@@ -2057,6 +2132,23 @@
 <sup>节奏记忆解谜</sup><br>
 <sup><a href="games/knock-to-open.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://zwonkie.itch.io/cold-seam"><img src="assets/thumbs/cold-seam.jpg" alt="冷接缝" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zwonkie.itch.io/cold-seam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;冷接缝&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zwonkie.itch.io/cold-seam">@zwonkie</a></sup><br>
+<sup>金属铸造断裂解谜</sup><br>
+<sup><a href="games/cold-seam.zh-CN.md">详情</a> · Opus +2</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/thumbs/the-citadel.jpg" alt="办公室堡垒" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;办公室堡垒&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://max-mustermann313.itch.io/the-citadel">@max-mustermann313</a></sup><br>
+<sup>办公室任务解谜</sup><br>
+<sup><a href="games/the-citadel.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2143,7 +2235,7 @@
 
 ## 动作游戏
 
-119 款游戏
+124 款游戏
 
 <table>
 <tr>
@@ -3058,6 +3150,46 @@
 <sup>物理弹珠街机</sup><br>
 <sup><a href="games/it-was-already-broken.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://qingtian1.itch.io/prism-warden"><img src="assets/thumbs/prism-warden.jpg" alt="棱晶守卫" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://qingtian1.itch.io/prism-warden"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;棱晶守卫&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://qingtian1.itch.io/prism-warden">@qingtian1</a></sup><br>
+<sup>轨道护盾防御</sup><br>
+<sup><a href="games/prism-warden.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sticknorris.itch.io/lastsquare"><img src="assets/thumbs/last-square.jpg" alt="最后的方块" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sticknorris.itch.io/lastsquare"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后的方块&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sticknorris.itch.io/lastsquare">@sticknorris</a></sup><br>
+<sup>单键时机格挡</sup><br>
+<sup><a href="games/last-square.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/thumbs/neon-hop.jpg" alt="霓虹跳跃" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;霓虹跳跃&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://pixelhearth.itch.io/neon-hop">@pixelhearth</a></sup><br>
+<sup>单键街机飞行</sup><br>
+<sup><a href="games/neon-hop.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/thumbs/sam-at-the-sink.jpg" alt="山姆洗碗记" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;山姆洗碗记&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wahsheep.itch.io/sam-at-the-sink">@wahsheep</a></sup><br>
+<sup>街机洗碗</sup><br>
+<sup><a href="games/sam-at-the-sink.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/thumbs/twin-paddle-panic.jpg" alt="双拍惊慌" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;双拍惊慌&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://andrean9.itch.io/twin-paddle-panic">@andrean9</a></sup><br>
+<sup>双拍打砖块</sup><br>
+<sup><a href="games/twin-paddle-panic.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3066,7 +3198,7 @@
 
 ## 策略游戏
 
-30 款游戏
+32 款游戏
 
 <table>
 <tr>
@@ -3298,6 +3430,23 @@
 <sup>河谷聚落生存</sup><br>
 <sup><a href="games/catchment-demo.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/thumbs/the-imperial-atlas.jpg" alt="帝国图谱" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;帝国图谱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wdweer123.itch.io/the-imperial-atlas">@wdweer123</a></sup><br>
+<sup>回合制文明战略</sup><br>
+<sup><a href="games/the-imperial-atlas.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/thumbs/golden-bait.jpg" alt="黄金诱饵" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黄金诱饵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jinwoo1125.itch.io/golden-bait">@jinwoo1125</a></sup><br>
+<sup>陷阱式地牢防御</sup><br>
+<sup><a href="games/golden-bait.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -3607,7 +3756,7 @@
 
 ## 角色扮演游戏
 
-23 款游戏
+24 款游戏
 
 <table>
 <tr>
@@ -3786,7 +3935,13 @@
 <sup>不可预知回合制幻想RPG</sup><br>
 <sup><a href="games/i-will-not-worship-rpg.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="异世界启示录使者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;异世界启示录使者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
+<sup>绘制符文的第一人称奇幻 RPG</sup><br>
+<sup><a href="games/bearer-of-the-apocalypse.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
