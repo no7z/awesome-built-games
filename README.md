@@ -4,169 +4,77 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>507</b> games · <b>11</b> genres</p>
+<p align="center"><b>515</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 68 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 133 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 124 · <a href="#genre-strategy">Strategy</a> 32 · <a href="#genre-racing">Racing</a> 38 · <a href="#genre-role-playing">Role-playing</a> 24 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 68 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 135 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 128 · <a href="#genre-strategy">Strategy</a> 33 · <a href="#genre-racing">Racing</a> 39 · <a href="#genre-role-playing">Role-playing</a> 24 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-27)
+## Today’s additions (2026-12-28)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/thumbs/eternal-summer.jpg" alt="Eternal Summer" title="Play in browser" width="100%"></a><br>
-<b><a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eternal Summer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://joehoussais.itch.io/eternal-summer">@joehoussais</a></sup><br>
-<sup>Cozy village simulation</sup><br>
-<sup><a href="games/eternal-summer.md">Details</a></sup>
+<a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/thumbs/neko-sagashi-3d.jpg" alt="Neko Sagashi 3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Sagashi 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://akazukistudio.itch.io/neko-sagashi-3d">@akazukistudio</a></sup><br>
+<sup>3D hidden-object exploration</sup><br>
+<sup><a href="games/neko-sagashi-3d.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://oskariolli.itch.io/maybe-next-weekend"><img src="assets/thumbs/maybe-next-weekend.jpg" alt="Maybe Next Weekend" title="Play in browser" width="100%"></a><br>
-<b><a href="https://oskariolli.itch.io/maybe-next-weekend"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Maybe Next Weekend&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://oskariolli.itch.io/maybe-next-weekend">@oskariolli</a></sup><br>
-<sup>Household procrastination simulator</sup><br>
-<sup><a href="games/maybe-next-weekend.md">Details</a></sup>
+<a href="https://three34.itch.io/after-hours"><img src="assets/thumbs/three34-after-hours.jpg" alt="After Hours" title="Play in browser" width="100%"></a><br>
+<b><a href="https://three34.itch.io/after-hours"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;After Hours&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://three34.itch.io/after-hours">@three34</a></sup><br>
+<sup>Liminal-space exploration puzzle</sup><br>
+<sup><a href="games/three34-after-hours.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://solardepin.itch.io/watt-a-genius"><img src="assets/thumbs/watt-a-genius.jpg" alt="Watt a Genius!" title="Play in browser" width="100%"></a><br>
-<b><a href="https://solardepin.itch.io/watt-a-genius"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Watt a Genius!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://solardepin.itch.io/watt-a-genius">@solardepin</a></sup><br>
-<sup>Light-and-shadow island puzzles</sup><br>
-<sup><a href="games/watt-a-genius.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://aarav-nagar.itch.io/good-dog-wrong-lesson"><img src="assets/thumbs/good-dog-wrong-lesson.jpg" alt="Good Dog, Wrong Lesson" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aarav-nagar.itch.io/good-dog-wrong-lesson"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Good Dog, Wrong Lesson&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aarav-nagar.itch.io/good-dog-wrong-lesson">@aarav-nagar</a></sup><br>
-<sup>Reward-learning training puzzle</sup><br>
-<sup><a href="games/good-dog-wrong-lesson.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://3035864788.itch.io/borrow-a-breeze"><img src="assets/thumbs/borrow-a-breeze.jpg" alt="Borrow a Breeze" title="Play in browser" width="100%"></a><br>
-<b><a href="https://3035864788.itch.io/borrow-a-breeze"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Borrow a Breeze&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://3035864788.itch.io/borrow-a-breeze">@3035864788</a></sup><br>
-<sup>Wind-route puzzles</sup><br>
-<sup><a href="games/borrow-a-breeze.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://kid421.itch.io/knock-to-open"><img src="assets/thumbs/knock-to-open.jpg" alt="Knock to Open" title="Play in browser" width="100%"></a><br>
-<b><a href="https://kid421.itch.io/knock-to-open"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock to Open&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://kid421.itch.io/knock-to-open">@kid421</a></sup><br>
-<sup>Rhythm memory puzzles</sup><br>
-<sup><a href="games/knock-to-open.md">Details</a></sup>
+<a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/thumbs/on-the-double.jpg" alt="On the Double" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;On the Double&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cocolitocollective.itch.io/on-the-double">@cocolitocollective</a></sup><br>
+<sup>Comic-panel platform action</sup><br>
+<sup><a href="games/on-the-double.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://zwonkie.itch.io/cold-seam"><img src="assets/thumbs/cold-seam.jpg" alt="Cold Seam" title="Play in browser" width="100%"></a><br>
-<b><a href="https://zwonkie.itch.io/cold-seam"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Cold Seam&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://zwonkie.itch.io/cold-seam">@zwonkie</a></sup><br>
-<sup>Metal-casting fracture puzzles</sup><br>
-<sup><a href="games/cold-seam.md">Details</a> · Opus +2</sup>
+<a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/thumbs/why-do-people-farm.jpg" alt="Why Do People Farm" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Why Do People Farm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kk-bond.itch.io/why-do-people-farm">@kk-bond</a></sup><br>
+<sup>Farming survival shooter</sup><br>
+<sup><a href="games/why-do-people-farm.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/thumbs/the-citadel.jpg" alt="The Citadel" title="Play in browser" width="100%"></a><br>
-<b><a href="https://max-mustermann313.itch.io/the-citadel"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Citadel&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://max-mustermann313.itch.io/the-citadel">@max-mustermann313</a></sup><br>
-<sup>Office task puzzle</sup><br>
-<sup><a href="games/the-citadel.md">Details</a></sup>
+<a href="https://wickfall-game.itch.io/wickfall"><img src="assets/thumbs/wickfall.jpg" alt="Wickfall" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wickfall-game.itch.io/wickfall"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wickfall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wickfall-game.itch.io/wickfall">@wickfall-game</a></sup><br>
+<sup>Weapon-fusion action roguelite</sup><br>
+<sup><a href="games/wickfall.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/thumbs/toss-the-umbrella.jpg" alt="Toss the Umbrella" title="Play in browser" width="100%"></a><br>
-<b><a href="https://gioia147.itch.io/toss-the-umbrella"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Toss the Umbrella&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://gioia147.itch.io/toss-the-umbrella">@gioia147</a></sup><br>
-<sup>One-button rhythm action</sup><br>
-<sup><a href="games/toss-the-umbrella.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/thumbs/it-was-already-broken.jpg" alt="It Was Already Broken" title="Play in browser" width="100%"></a><br>
-<b><a href="https://purrmafrost.itch.io/it-was-already-broken"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;It Was Already Broken&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://purrmafrost.itch.io/it-was-already-broken">@purrmafrost</a></sup><br>
-<sup>Physics marble arcade</sup><br>
-<sup><a href="games/it-was-already-broken.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://qingtian1.itch.io/prism-warden"><img src="assets/thumbs/prism-warden.jpg" alt="Prism Warden" title="Play in browser" width="100%"></a><br>
-<b><a href="https://qingtian1.itch.io/prism-warden"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prism Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://qingtian1.itch.io/prism-warden">@qingtian1</a></sup><br>
-<sup>Orbital shield defense</sup><br>
-<sup><a href="games/prism-warden.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://sticknorris.itch.io/lastsquare"><img src="assets/thumbs/last-square.jpg" alt="Last Square" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sticknorris.itch.io/lastsquare"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Square&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://sticknorris.itch.io/lastsquare">@sticknorris</a></sup><br>
-<sup>One-button timing parry</sup><br>
-<sup><a href="games/last-square.md">Details</a></sup>
+<a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/thumbs/tunnelvolt.jpg" alt="TunnelVolt" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TunnelVolt&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ravensdaledigital.itch.io/tunnelvolt">@ravensdaledigital</a></sup><br>
+<sup>First-person endless runner</sup><br>
+<sup><a href="games/tunnelvolt.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/thumbs/neon-hop.jpg" alt="Neon Hop" title="Play in browser" width="100%"></a><br>
-<b><a href="https://pixelhearth.itch.io/neon-hop"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neon Hop&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://pixelhearth.itch.io/neon-hop">@pixelhearth</a></sup><br>
-<sup>One-button arcade flight</sup><br>
-<sup><a href="games/neon-hop.md">Details</a></sup>
+<a href="https://clamora.itch.io/tombolanza"><img src="assets/thumbs/tombolanza.jpg" alt="Tombolanza" title="Play in browser" width="100%"></a><br>
+<b><a href="https://clamora.itch.io/tombolanza"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tombolanza&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://clamora.itch.io/tombolanza">@clamora</a></sup><br>
+<sup>Christmas bingo roguelite</sup><br>
+<sup><a href="games/tombolanza.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/thumbs/sam-at-the-sink.jpg" alt="Sam at the Sink" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wahsheep.itch.io/sam-at-the-sink"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sam at the Sink&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://wahsheep.itch.io/sam-at-the-sink">@wahsheep</a></sup><br>
-<sup>Arcade dishwashing</sup><br>
-<sup><a href="games/sam-at-the-sink.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/thumbs/twin-paddle-panic.jpg" alt="Twin Paddle Panic" title="Play in browser" width="100%"></a><br>
-<b><a href="https://andrean9.itch.io/twin-paddle-panic"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Twin Paddle Panic&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://andrean9.itch.io/twin-paddle-panic">@andrean9</a></sup><br>
-<sup>Two-paddle brick breaker</sup><br>
-<sup><a href="games/twin-paddle-panic.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/thumbs/catchment-demo.jpg" alt="Catchment (Jam Demo)" title="Play in browser" width="100%"></a><br>
-<b><a href="https://highrisegaming.itch.io/catchment-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Catchment (Jam Demo)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://highrisegaming.itch.io/catchment-demo">@highrisegaming</a></sup><br>
-<sup>River-valley colony survival</sup><br>
-<sup><a href="games/catchment-demo.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/thumbs/the-imperial-atlas.jpg" alt="The Imperial Atlas" title="Play in browser" width="100%"></a><br>
-<b><a href="https://wdweer123.itch.io/the-imperial-atlas"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Imperial Atlas&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://wdweer123.itch.io/the-imperial-atlas">@wdweer123</a></sup><br>
-<sup>Turn-based civilization strategy</sup><br>
-<sup><a href="games/the-imperial-atlas.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/thumbs/golden-bait.jpg" alt="Golden Bait" title="Play in browser" width="100%"></a><br>
-<b><a href="https://jinwoo1125.itch.io/golden-bait"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Golden Bait&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://jinwoo1125.itch.io/golden-bait">@jinwoo1125</a></sup><br>
-<sup>Trap-based dungeon defense</sup><br>
-<sup><a href="games/golden-bait.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://vendatta77.itch.io/wrong-line"><img src="assets/thumbs/wrong-line.jpg" alt="Wrong Line" title="Play in browser" width="100%"></a><br>
-<b><a href="https://vendatta77.itch.io/wrong-line"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wrong Line&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://vendatta77.itch.io/wrong-line">@vendatta77</a></sup><br>
-<sup>Neon bike combat racing</sup><br>
-<sup><a href="games/wrong-line.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="I Woke Up in a Strange World as the Bearer of the Apocalypse" title="Play in browser" width="100%"></a><br>
-<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Woke Up in a Strange World as the Bearer of the Apocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
-<sup>Rune-drawing first-person fantasy RPG</sup><br>
-<sup><a href="games/bearer-of-the-apocalypse.md">Details</a></sup>
+<a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition"><img src="assets/thumbs/stardust-racer-guardians-kart-jam-edition.jpg" alt="Stardust Racer: Guardians Kart Jam Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stardust Racer: Guardians Kart Jam Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition">@anson-huang-bit</a></sup><br>
+<sup>Skill-based kart racing</sup><br>
+<sup><a href="games/stardust-racer-guardians-kart-jam-edition.md">Details</a></sup>
 </td>
 <td width="33%"></td>
 </tr>
@@ -1125,7 +1033,7 @@
 
 ## Adventure & puzzles
 
-133 games
+135 games
 
 <table>
 <tr>
@@ -2148,8 +2056,20 @@
 <sup>Office task puzzle</sup><br>
 <sup><a href="games/the-citadel.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/thumbs/neko-sagashi-3d.jpg" alt="Neko Sagashi 3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Sagashi 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://akazukistudio.itch.io/neko-sagashi-3d">@akazukistudio</a></sup><br>
+<sup>3D hidden-object exploration</sup><br>
+<sup><a href="games/neko-sagashi-3d.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://three34.itch.io/after-hours"><img src="assets/thumbs/three34-after-hours.jpg" alt="After Hours" title="Play in browser" width="100%"></a><br>
+<b><a href="https://three34.itch.io/after-hours"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;After Hours&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://three34.itch.io/after-hours">@three34</a></sup><br>
+<sup>Liminal-space exploration puzzle</sup><br>
+<sup><a href="games/three34-after-hours.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2235,7 +2155,7 @@
 
 ## Action
 
-124 games
+128 games
 
 <table>
 <tr>
@@ -3189,7 +3109,36 @@
 <sup>Two-paddle brick breaker</sup><br>
 <sup><a href="games/twin-paddle-panic.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/thumbs/on-the-double.jpg" alt="On the Double" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;On the Double&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cocolitocollective.itch.io/on-the-double">@cocolitocollective</a></sup><br>
+<sup>Comic-panel platform action</sup><br>
+<sup><a href="games/on-the-double.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/thumbs/why-do-people-farm.jpg" alt="Why Do People Farm" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Why Do People Farm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kk-bond.itch.io/why-do-people-farm">@kk-bond</a></sup><br>
+<sup>Farming survival shooter</sup><br>
+<sup><a href="games/why-do-people-farm.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wickfall-game.itch.io/wickfall"><img src="assets/thumbs/wickfall.jpg" alt="Wickfall" title="Play in browser" width="100%"></a><br>
+<b><a href="https://wickfall-game.itch.io/wickfall"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Wickfall&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://wickfall-game.itch.io/wickfall">@wickfall-game</a></sup><br>
+<sup>Weapon-fusion action roguelite</sup><br>
+<sup><a href="games/wickfall.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/thumbs/tunnelvolt.jpg" alt="TunnelVolt" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TunnelVolt&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ravensdaledigital.itch.io/tunnelvolt">@ravensdaledigital</a></sup><br>
+<sup>First-person endless runner</sup><br>
+<sup><a href="games/tunnelvolt.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3198,7 +3147,7 @@
 
 ## Strategy
 
-32 games
+33 games
 
 <table>
 <tr>
@@ -3446,7 +3395,13 @@
 <sup>Trap-based dungeon defense</sup><br>
 <sup><a href="games/golden-bait.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://clamora.itch.io/tombolanza"><img src="assets/thumbs/tombolanza.jpg" alt="Tombolanza" title="Play in browser" width="100%"></a><br>
+<b><a href="https://clamora.itch.io/tombolanza"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tombolanza&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://clamora.itch.io/tombolanza">@clamora</a></sup><br>
+<sup>Christmas bingo roguelite</sup><br>
+<sup><a href="games/tombolanza.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3454,7 +3409,7 @@
 
 ## Racing
 
-38 games
+39 games
 
 <table>
 <tr>
@@ -3748,7 +3703,13 @@
 <sup>Neon bike combat racing</sup><br>
 <sup><a href="games/wrong-line.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition"><img src="assets/thumbs/stardust-racer-guardians-kart-jam-edition.jpg" alt="Stardust Racer: Guardians Kart Jam Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Stardust Racer: Guardians Kart Jam Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://anson-huang-bit.itch.io/stardust-racer-guardians-kart-jam-edition">@anson-huang-bit</a></sup><br>
+<sup>Skill-based kart racing</sup><br>
+<sup><a href="games/stardust-racer-guardians-kart-jam-edition.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
