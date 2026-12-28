@@ -18,7 +18,7 @@ Play a cat at three in the morning and knock objects off a desk without waking y
 
 **Added**: 2026-12-02
 
-[Play](https://fowllabs.com/fable-5-2/knock-it-off/)
+[Play](https://games.fowllabs.com/fable-5-2/knock-it-off/)
 
 ---
 

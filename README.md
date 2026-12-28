@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser.</p>
 
-<p align="center"><b>515</b> games · <b>11</b> genres</p>
+<p align="center"><b>526</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 53 · <a href="#genre-simulation">Simulation</a> 68 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 135 · <a href="#genre-incremental">Idle &amp; incremental</a> 9 · <a href="#genre-action">Action</a> 128 · <a href="#genre-strategy">Strategy</a> 33 · <a href="#genre-racing">Racing</a> 39 · <a href="#genre-role-playing">Role-playing</a> 24 · <a href="#genre-sports">Sports</a> 13 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 71 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 137 · <a href="#genre-incremental">Idle &amp; incremental</a> 10 · <a href="#genre-action">Action</a> 130 · <a href="#genre-strategy">Strategy</a> 33 · <a href="#genre-racing">Racing</a> 39 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 14 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,36 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/thumbs/dawn-relay.jpg" alt="Dawn Relay" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dawn Relay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/megatih/dawn-relay">@megatih</a></sup><br>
+<sup>Squad shooter and colony defense</sup><br>
+<sup><a href="https://github.com/megatih/dawn-relay">Source</a> · <a href="games/dawn-relay.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/thumbs/shovel-all-the-way.jpg" alt="Shovel All the Way" title="Play in browser" width="100%"></a><br>
+<b><a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shovel All the Way&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://alpacahacker.itch.io/shovel-all-the-way">@alpacahacker</a></sup><br>
+<sup>First-person snow-clearing simulation</sup><br>
+<sup><a href="games/shovel-all-the-way.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/thumbs/turtle-spa.jpg" alt="Turtle Spa: Barnacle Removal" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Turtle Spa: Barnacle Removal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/turtle-spa">@nervousmachine</a></sup><br>
+<sup>Tactile cleaning simulation</sup><br>
+<sup><a href="games/turtle-spa.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/thumbs/kiteport-parcel-run.jpg" alt="Kiteport — Parcel Run" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kiteport — Parcel Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/OmarElsiry/kiteport">@OmarElsiry</a></sup><br>
+<sup>Timed open-city delivery prototype</sup><br>
+<sup><a href="https://github.com/OmarElsiry/kiteport">Source</a> · <a href="games/kiteport-parcel-run.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/thumbs/neko-sagashi-3d.jpg" alt="Neko Sagashi 3D" title="Play in browser" width="100%"></a><br>
 <b><a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Sagashi 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +60,31 @@
 <sup>Liminal-space exploration puzzle</sup><br>
 <sup><a href="games/three34-after-hours.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdwrites.itch.io/plus-one"><img src="assets/thumbs/plus-one.jpg" alt="Plus One" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cdwrites.itch.io/plus-one"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Plus One&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cdwrites.itch.io/plus-one">@cdwrites</a></sup><br>
+<sup>Guest-list deduction puzzle</sup><br>
+<sup><a href="games/plus-one.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://elad-builds.itch.io/offcut"><img src="assets/thumbs/offcut.jpg" alt="Offcut" title="Play in browser" width="100%"></a><br>
+<b><a href="https://elad-builds.itch.io/offcut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Offcut&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elad-builds.itch.io/offcut">@elad-builds</a></sup><br>
+<sup>Geometric printmaking puzzle</sup><br>
+<sup><a href="games/offcut.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/thumbs/take-the-edge-off.jpg" alt="Take the Edge Off: A Short Incremental" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Take the Edge Off: A Short Incremental&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kelvarion.itch.io/take-the-edge-off">@kelvarion</a></sup><br>
+<sup>Workshop grinding incremental</sup><br>
+<sup><a href="games/take-the-edge-off.md">Details</a></sup>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/thumbs/on-the-double.jpg" alt="On the Double" title="Play in browser" width="100%"></a><br>
 <b><a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;On the Double&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -37,8 +92,6 @@
 <sup>Comic-panel platform action</sup><br>
 <sup><a href="games/on-the-double.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/thumbs/why-do-people-farm.jpg" alt="Why Do People Farm" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Why Do People Farm&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,12 +106,28 @@
 <sup>Weapon-fusion action roguelite</sup><br>
 <sup><a href="games/wickfall.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/thumbs/tunnelvolt.jpg" alt="TunnelVolt" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;TunnelVolt&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://ravensdaledigital.itch.io/tunnelvolt">@ravensdaledigital</a></sup><br>
 <sup>First-person endless runner</sup><br>
 <sup><a href="games/tunnelvolt.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/thumbs/roll-the-lights.jpg" alt="Roll the Lights!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roll the Lights!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cclia26.itch.io/roll-the-lights">@cclia26</a></sup><br>
+<sup>Indirect-scoring ice party action</sup><br>
+<sup><a href="games/roll-the-lights.md">Details</a> · GPT-6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/thumbs/chimney-roll.jpg" alt="Chimney Roll" title="Play in browser" width="100%"></a><br>
+<b><a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chimney Roll&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xmflrtm2.itch.io/chimney-roll">@xmflrtm2</a></sup><br>
+<sup>Balancing snowball delivery runner</sup><br>
+<sup><a href="games/chimney-roll.md">Details</a></sup>
 </td>
 </tr>
 <tr>
@@ -76,6 +145,23 @@
 <sup>Skill-based kart racing</sup><br>
 <sup><a href="games/stardust-racer-guardians-kart-jam-edition.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/thumbs/gloomcrawl.jpg" alt="Gloomcrawl" title="Play in browser" width="100%"></a><br>
+<b><a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gloomcrawl&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starkitegames.itch.io/gloomcrawl">@starkitegames</a></sup><br>
+<sup>Console-powered dungeon crawler</sup><br>
+<sup><a href="games/gloomcrawl.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/thumbs/north-pole-open.jpg" alt="North Pole Open" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;North Pole Open&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dreamforest.itch.io/north-pole-open">@dreamforest</a></sup><br>
+<sup>Snowball timing tennis</sup><br>
+<sup><a href="games/north-pole-open.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -84,7 +170,7 @@
 
 ## Shooters
 
-53 games
+54 games
 
 <table>
 <tr>
@@ -493,7 +579,13 @@
 <sup>Destructible voxel-city shooter</sup><br>
 <sup><a href="games/voxel-bug-blaster.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/thumbs/dawn-relay.jpg" alt="Dawn Relay" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dawn Relay&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/megatih/dawn-relay">@megatih</a></sup><br>
+<sup>Squad shooter and colony defense</sup><br>
+<sup><a href="https://github.com/megatih/dawn-relay">Source</a> · <a href="games/dawn-relay.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -501,7 +593,7 @@
 
 ## Simulation
 
-68 games
+71 games
 
 <table>
 <tr>
@@ -1025,6 +1117,29 @@
 <sup>Household procrastination simulator</sup><br>
 <sup><a href="games/maybe-next-weekend.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/thumbs/shovel-all-the-way.jpg" alt="Shovel All the Way" title="Play in browser" width="100%"></a><br>
+<b><a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shovel All the Way&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://alpacahacker.itch.io/shovel-all-the-way">@alpacahacker</a></sup><br>
+<sup>First-person snow-clearing simulation</sup><br>
+<sup><a href="games/shovel-all-the-way.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/thumbs/turtle-spa.jpg" alt="Turtle Spa: Barnacle Removal" title="Play in browser" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Turtle Spa: Barnacle Removal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/turtle-spa">@nervousmachine</a></sup><br>
+<sup>Tactile cleaning simulation</sup><br>
+<sup><a href="games/turtle-spa.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/thumbs/kiteport-parcel-run.jpg" alt="Kiteport — Parcel Run" title="Download" width="100%"></a><br>
+<b><a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Kiteport — Parcel Run&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/OmarElsiry/kiteport">@OmarElsiry</a></sup><br>
+<sup>Timed open-city delivery prototype</sup><br>
+<sup><a href="https://github.com/OmarElsiry/kiteport">Source</a> · <a href="games/kiteport-parcel-run.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1033,7 +1148,7 @@
 
 ## Adventure & puzzles
 
-135 games
+137 games
 
 <table>
 <tr>
@@ -2071,13 +2186,30 @@
 <sup><a href="games/three34-after-hours.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdwrites.itch.io/plus-one"><img src="assets/thumbs/plus-one.jpg" alt="Plus One" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cdwrites.itch.io/plus-one"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Plus One&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cdwrites.itch.io/plus-one">@cdwrites</a></sup><br>
+<sup>Guest-list deduction puzzle</sup><br>
+<sup><a href="games/plus-one.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://elad-builds.itch.io/offcut"><img src="assets/thumbs/offcut.jpg" alt="Offcut" title="Play in browser" width="100%"></a><br>
+<b><a href="https://elad-builds.itch.io/offcut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Offcut&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elad-builds.itch.io/offcut">@elad-builds</a></sup><br>
+<sup>Geometric printmaking puzzle</sup><br>
+<sup><a href="games/offcut.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
 
 ## Idle & incremental
 
-9 games
+10 games
 
 <table>
 <tr>
@@ -2149,13 +2281,24 @@
 <sup><a href="games/clockwork-lantern-workshop.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/thumbs/take-the-edge-off.jpg" alt="Take the Edge Off: A Short Incremental" title="Play in browser" width="100%"></a><br>
+<b><a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Take the Edge Off: A Short Incremental&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kelvarion.itch.io/take-the-edge-off">@kelvarion</a></sup><br>
+<sup>Workshop grinding incremental</sup><br>
+<sup><a href="games/take-the-edge-off.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-action"></a>
 
 ## Action
 
-128 games
+130 games
 
 <table>
 <tr>
@@ -2220,8 +2363,8 @@
 <sup><a href="https://github.com/loktar00/lanternfall">Source</a> · <a href="games/lanternfall.md">Details</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/thumbs/chairmageddon.jpg" alt="Chairmageddon" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chairmageddon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://games.fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/thumbs/chairmageddon.jpg" alt="Chairmageddon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://games.fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chairmageddon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2120568779537273263">@argofowl</a></sup><br>
 <sup>Destruction sandbox</sup><br>
 <sup><a href="games/chairmageddon.md">Details</a> · Fable 5.2</sup>
@@ -2282,8 +2425,8 @@
 <sup><a href="games/infall-black-hole.md">Details</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/thumbs/knock-it-off.jpg" alt="Knock It Off" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock It Off&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://games.fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/thumbs/knock-it-off.jpg" alt="Knock It Off" title="Play in browser" width="100%"></a><br>
+<b><a href="https://games.fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock It Off&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2121276206683410839">@argofowl</a></sup><br>
 <sup>Cat mischief game</sup><br>
 <sup><a href="games/knock-it-off.md">Details</a> · Fable 5.2</sup>
@@ -3139,6 +3282,23 @@
 <sup>First-person endless runner</sup><br>
 <sup><a href="games/tunnelvolt.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/thumbs/roll-the-lights.jpg" alt="Roll the Lights!" title="Play in browser" width="100%"></a><br>
+<b><a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Roll the Lights!&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cclia26.itch.io/roll-the-lights">@cclia26</a></sup><br>
+<sup>Indirect-scoring ice party action</sup><br>
+<sup><a href="games/roll-the-lights.md">Details</a> · GPT-6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/thumbs/chimney-roll.jpg" alt="Chimney Roll" title="Play in browser" width="100%"></a><br>
+<b><a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chimney Roll&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xmflrtm2.itch.io/chimney-roll">@xmflrtm2</a></sup><br>
+<sup>Balancing snowball delivery runner</sup><br>
+<sup><a href="games/chimney-roll.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3717,7 +3877,7 @@
 
 ## Role-playing
 
-24 games
+25 games
 
 <table>
 <tr>
@@ -3904,13 +4064,24 @@
 <sup><a href="games/bearer-of-the-apocalypse.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/thumbs/gloomcrawl.jpg" alt="Gloomcrawl" title="Play in browser" width="100%"></a><br>
+<b><a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Gloomcrawl&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starkitegames.itch.io/gloomcrawl">@starkitegames</a></sup><br>
+<sup>Console-powered dungeon crawler</sup><br>
+<sup><a href="games/gloomcrawl.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-sports"></a>
 
 ## Sports
 
-13 games
+14 games
 
 <table>
 <tr>
@@ -4013,7 +4184,13 @@
 <sup>Retro cat football management</sup><br>
 <sup><a href="games/cattenaccio.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/thumbs/north-pole-open.jpg" alt="North Pole Open" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;North Pole Open&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dreamforest.itch.io/north-pole-open">@dreamforest</a></sup><br>
+<sup>Snowball timing tennis</sup><br>
+<sup><a href="games/north-pole-open.md">Details</a> · Claude Opus 5.6</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>

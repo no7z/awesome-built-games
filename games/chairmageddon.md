@@ -10,7 +10,7 @@ Take a potato launcher into a town populated by chairs and send its furniture fl
 
 **Creator**: [@argofowl](https://x.com/argofowl/status/2120568779537273263)
 
-**Run**: Open the game page in a browser.
+**Run**: Open the game page in a desktop browser; the author page states keyboard and mouse are required.
 
 **AI use**: The creator's X post says the game was made with Fable 5.2 on high, and the creator's project page also names Fable 5.2.
 
@@ -18,7 +18,7 @@ Take a potato launcher into a town populated by chairs and send its furniture fl
 
 **Added**: 2026-12-02
 
-[Play](https://fowllabs.com/fable-5-2/chairmageddon/)
+[Play](https://games.fowllabs.com/fable-5-2/chairmageddon/)
 
 ---
 

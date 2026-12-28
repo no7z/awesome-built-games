@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
 
-<p align="center"><b>515</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>526</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 53 · <a href="#genre-simulation">模拟游戏</a> 68 · <a href="#genre-adventure">冒险与解谜</a> 135 · <a href="#genre-incremental">放置与增量</a> 9 · <a href="#genre-action">动作游戏</a> 128 · <a href="#genre-strategy">策略游戏</a> 33 · <a href="#genre-racing">竞速游戏</a> 39 · <a href="#genre-role-playing">角色扮演游戏</a> 24 · <a href="#genre-sports">体育游戏</a> 13 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 54 · <a href="#genre-simulation">模拟游戏</a> 71 · <a href="#genre-adventure">冒险与解谜</a> 137 · <a href="#genre-incremental">放置与增量</a> 10 · <a href="#genre-action">动作游戏</a> 130 · <a href="#genre-strategy">策略游戏</a> 33 · <a href="#genre-racing">竞速游戏</a> 39 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 14 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,36 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/thumbs/dawn-relay.jpg" alt="黎明中继站" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黎明中继站&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/megatih/dawn-relay">@megatih</a></sup><br>
+<sup>小队射击与基地防御</sup><br>
+<sup><a href="https://github.com/megatih/dawn-relay">源码</a> · <a href="games/dawn-relay.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/thumbs/shovel-all-the-way.jpg" alt="一路铲雪" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;一路铲雪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://alpacahacker.itch.io/shovel-all-the-way">@alpacahacker</a></sup><br>
+<sup>第一人称铲雪模拟</sup><br>
+<sup><a href="games/shovel-all-the-way.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/thumbs/turtle-spa.jpg" alt="海龟水疗：清除藤壶" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;海龟水疗：清除藤壶&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/turtle-spa">@nervousmachine</a></sup><br>
+<sup>触感清洁模拟</sup><br>
+<sup><a href="games/turtle-spa.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/thumbs/kiteport-parcel-run.jpg" alt="风筝港快递" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;风筝港快递&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/OmarElsiry/kiteport">@OmarElsiry</a></sup><br>
+<sup>限时城市送货原型</sup><br>
+<sup><a href="https://github.com/OmarElsiry/kiteport">源码</a> · <a href="games/kiteport-parcel-run.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/thumbs/neko-sagashi-3d.jpg" alt="小红帽寻猫 3D" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://akazukistudio.itch.io/neko-sagashi-3d"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;小红帽寻猫 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +60,31 @@
 <sup>阈限空间探索解谜</sup><br>
 <sup><a href="games/three34-after-hours.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdwrites.itch.io/plus-one"><img src="assets/thumbs/plus-one.jpg" alt="不速之客" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cdwrites.itch.io/plus-one"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;不速之客&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cdwrites.itch.io/plus-one">@cdwrites</a></sup><br>
+<sup>宾客名单推理解谜</sup><br>
+<sup><a href="games/plus-one.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://elad-builds.itch.io/offcut"><img src="assets/thumbs/offcut.jpg" alt="切版印画" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://elad-builds.itch.io/offcut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;切版印画&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elad-builds.itch.io/offcut">@elad-builds</a></sup><br>
+<sup>几何版画解谜</sup><br>
+<sup><a href="games/offcut.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/thumbs/take-the-edge-off.jpg" alt="磨去棱角" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;磨去棱角&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kelvarion.itch.io/take-the-edge-off">@kelvarion</a></sup><br>
+<sup>打磨工坊增量</sup><br>
+<sup><a href="games/take-the-edge-off.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/thumbs/on-the-double.jpg" alt="漫画小兵训练记" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://cocolitocollective.itch.io/on-the-double"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;漫画小兵训练记&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -37,8 +92,6 @@
 <sup>漫画格平台动作</sup><br>
 <sup><a href="games/on-the-double.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/thumbs/why-do-people-farm.jpg" alt="人为何耕种" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kk-bond.itch.io/why-do-people-farm"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;人为何耕种&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,12 +106,28 @@
 <sup>武器融合动作 Roguelite</sup><br>
 <sup><a href="games/wickfall.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/thumbs/tunnelvolt.jpg" alt="隧道电涌" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://ravensdaledigital.itch.io/tunnelvolt"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;隧道电涌&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://ravensdaledigital.itch.io/tunnelvolt">@ravensdaledigital</a></sup><br>
 <sup>第一人称无尽跑酷</sup><br>
 <sup><a href="games/tunnelvolt.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/thumbs/roll-the-lights.jpg" alt="滚个灯球！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;滚个灯球！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cclia26.itch.io/roll-the-lights">@cclia26</a></sup><br>
+<sup>间接得分冰上派对</sup><br>
+<sup><a href="games/roll-the-lights.zh-CN.md">详情</a> · GPT-6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/thumbs/chimney-roll.jpg" alt="烟囱滚球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;烟囱滚球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xmflrtm2.itch.io/chimney-roll">@xmflrtm2</a></sup><br>
+<sup>雪球大小平衡跑酷</sup><br>
+<sup><a href="games/chimney-roll.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
@@ -76,6 +145,23 @@
 <sup>技能卡丁车竞速</sup><br>
 <sup><a href="games/stardust-racer-guardians-kart-jam-edition.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/thumbs/gloomcrawl.jpg" alt="幽暗地城" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;幽暗地城&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starkitegames.itch.io/gloomcrawl">@starkitegames</a></sup><br>
+<sup>控制台供能地城探索</sup><br>
+<sup><a href="games/gloomcrawl.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/thumbs/north-pole-open.jpg" alt="北极网球公开赛" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;北极网球公开赛&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dreamforest.itch.io/north-pole-open">@dreamforest</a></sup><br>
+<sup>雪球节奏网球</sup><br>
+<sup><a href="games/north-pole-open.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -84,7 +170,7 @@
 
 ## 射击游戏
 
-53 款游戏
+54 款游戏
 
 <table>
 <tr>
@@ -493,7 +579,13 @@
 <sup>可破坏体素城射击生存</sup><br>
 <sup><a href="games/voxel-bug-blaster.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/thumbs/dawn-relay.jpg" alt="黎明中继站" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/megatih/dawn-relay/releases/tag/v4.3.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;黎明中继站&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/megatih/dawn-relay">@megatih</a></sup><br>
+<sup>小队射击与基地防御</sup><br>
+<sup><a href="https://github.com/megatih/dawn-relay">源码</a> · <a href="games/dawn-relay.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -501,7 +593,7 @@
 
 ## 模拟游戏
 
-68 款游戏
+71 款游戏
 
 <table>
 <tr>
@@ -1025,6 +1117,29 @@
 <sup>家务拖延模拟</sup><br>
 <sup><a href="games/maybe-next-weekend.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/thumbs/shovel-all-the-way.jpg" alt="一路铲雪" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://alpacahacker.itch.io/shovel-all-the-way"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;一路铲雪&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://alpacahacker.itch.io/shovel-all-the-way">@alpacahacker</a></sup><br>
+<sup>第一人称铲雪模拟</sup><br>
+<sup><a href="games/shovel-all-the-way.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/thumbs/turtle-spa.jpg" alt="海龟水疗：清除藤壶" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/turtle-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;海龟水疗：清除藤壶&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/turtle-spa">@nervousmachine</a></sup><br>
+<sup>触感清洁模拟</sup><br>
+<sup><a href="games/turtle-spa.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/thumbs/kiteport-parcel-run.jpg" alt="风筝港快递" title="需下载" width="100%"></a><br>
+<b><a href="https://github.com/OmarElsiry/kiteport/releases/tag/v1.0.0"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;风筝港快递&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/OmarElsiry/kiteport">@OmarElsiry</a></sup><br>
+<sup>限时城市送货原型</sup><br>
+<sup><a href="https://github.com/OmarElsiry/kiteport">源码</a> · <a href="games/kiteport-parcel-run.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1033,7 +1148,7 @@
 
 ## 冒险与解谜
 
-135 款游戏
+137 款游戏
 
 <table>
 <tr>
@@ -2071,13 +2186,30 @@
 <sup><a href="games/three34-after-hours.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdwrites.itch.io/plus-one"><img src="assets/thumbs/plus-one.jpg" alt="不速之客" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cdwrites.itch.io/plus-one"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;不速之客&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cdwrites.itch.io/plus-one">@cdwrites</a></sup><br>
+<sup>宾客名单推理解谜</sup><br>
+<sup><a href="games/plus-one.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://elad-builds.itch.io/offcut"><img src="assets/thumbs/offcut.jpg" alt="切版印画" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://elad-builds.itch.io/offcut"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;切版印画&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elad-builds.itch.io/offcut">@elad-builds</a></sup><br>
+<sup>几何版画解谜</sup><br>
+<sup><a href="games/offcut.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
 
 ## 放置与增量
 
-9 款游戏
+10 款游戏
 
 <table>
 <tr>
@@ -2149,13 +2281,24 @@
 <sup><a href="games/clockwork-lantern-workshop.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/thumbs/take-the-edge-off.jpg" alt="磨去棱角" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://kelvarion.itch.io/take-the-edge-off"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;磨去棱角&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://kelvarion.itch.io/take-the-edge-off">@kelvarion</a></sup><br>
+<sup>打磨工坊增量</sup><br>
+<sup><a href="games/take-the-edge-off.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-action"></a>
 
 ## 动作游戏
 
-128 款游戏
+130 款游戏
 
 <table>
 <tr>
@@ -2220,8 +2363,8 @@
 <sup><a href="https://github.com/loktar00/lanternfall">源码</a> · <a href="games/lanternfall.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/thumbs/chairmageddon.jpg" alt="Chairmageddon" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chairmageddon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://games.fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/thumbs/chairmageddon.jpg" alt="Chairmageddon" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.fowllabs.com/fable-5-2/chairmageddon/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Chairmageddon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2120568779537273263">@argofowl</a></sup><br>
 <sup>破坏沙盒</sup><br>
 <sup><a href="games/chairmageddon.zh-CN.md">详情</a> · Fable 5.2</sup>
@@ -2282,8 +2425,8 @@
 <sup><a href="games/infall-black-hole.zh-CN.md">详情</a> · Fable 5.2</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/thumbs/knock-it-off.jpg" alt="Knock It Off" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock It Off&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://games.fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/thumbs/knock-it-off.jpg" alt="Knock It Off" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://games.fowllabs.com/fable-5-2/knock-it-off/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Knock It Off&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/argofowl/status/2121276206683410839">@argofowl</a></sup><br>
 <sup>猫咪捣乱</sup><br>
 <sup><a href="games/knock-it-off.zh-CN.md">详情</a> · Fable 5.2</sup>
@@ -3139,6 +3282,23 @@
 <sup>第一人称无尽跑酷</sup><br>
 <sup><a href="games/tunnelvolt.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/thumbs/roll-the-lights.jpg" alt="滚个灯球！" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://cclia26.itch.io/roll-the-lights"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;滚个灯球！&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://cclia26.itch.io/roll-the-lights">@cclia26</a></sup><br>
+<sup>间接得分冰上派对</sup><br>
+<sup><a href="games/roll-the-lights.zh-CN.md">详情</a> · GPT-6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/thumbs/chimney-roll.jpg" alt="烟囱滚球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://xmflrtm2.itch.io/chimney-roll"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;烟囱滚球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://xmflrtm2.itch.io/chimney-roll">@xmflrtm2</a></sup><br>
+<sup>雪球大小平衡跑酷</sup><br>
+<sup><a href="games/chimney-roll.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3717,7 +3877,7 @@
 
 ## 角色扮演游戏
 
-24 款游戏
+25 款游戏
 
 <table>
 <tr>
@@ -3904,13 +4064,24 @@
 <sup><a href="games/bearer-of-the-apocalypse.zh-CN.md">详情</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/thumbs/gloomcrawl.jpg" alt="幽暗地城" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://starkitegames.itch.io/gloomcrawl"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;幽暗地城&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://starkitegames.itch.io/gloomcrawl">@starkitegames</a></sup><br>
+<sup>控制台供能地城探索</sup><br>
+<sup><a href="games/gloomcrawl.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-sports"></a>
 
 ## 体育游戏
 
-13 款游戏
+14 款游戏
 
 <table>
 <tr>
@@ -4013,7 +4184,13 @@
 <sup>复古猫咪足球经营</sup><br>
 <sup><a href="games/cattenaccio.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/thumbs/north-pole-open.jpg" alt="北极网球公开赛" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dreamforest.itch.io/north-pole-open"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;北极网球公开赛&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dreamforest.itch.io/north-pole-open">@dreamforest</a></sup><br>
+<sup>雪球节奏网球</sup><br>
+<sup><a href="games/north-pole-open.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>

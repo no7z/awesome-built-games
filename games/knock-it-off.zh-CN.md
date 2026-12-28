@@ -18,7 +18,7 @@
 
 **收录**: 2026-12-02
 
-[开玩](https://fowllabs.com/fable-5-2/knock-it-off/)
+[开玩](https://games.fowllabs.com/fable-5-2/knock-it-off/)
 
 ---
 

@@ -10,7 +10,7 @@
 
 **作者**: [@argofowl](https://x.com/argofowl/status/2120568779537273263)
 
-**启动方式**: 用浏览器打开游戏页面。
+**启动方式**: 在电脑浏览器打开游戏页；作者页面说明需要键盘和鼠标。
 
 **AI 使用**: 作者在 X 帖子里说游戏用高档位的 Fable 5.2 制作，项目页面也写明了 Fable 5.2。
 
@@ -18,7 +18,7 @@
 
 **收录**: 2026-12-02
 
-[开玩](https://fowllabs.com/fable-5-2/chairmageddon/)
+[开玩](https://games.fowllabs.com/fable-5-2/chairmageddon/)
 
 ---
 
