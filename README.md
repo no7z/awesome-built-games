@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>538</b> games · <b>11</b> genres</p>
+<p align="center"><b>549</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 73 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 140 · <a href="#genre-incremental">Idle &amp; incremental</a> 10 · <a href="#genre-action">Action</a> 134 · <a href="#genre-strategy">Strategy</a> 34 · <a href="#genre-racing">Racing</a> 41 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 14 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 74 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 143 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 137 · <a href="#genre-strategy">Strategy</a> 37 · <a href="#genre-racing">Racing</a> 41 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 14 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -31,14 +31,21 @@
 <sup><a href="games/roster-lock.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://smashworks.itch.io/smashworks"><img src="assets/thumbs/smashworks.jpg" alt="SMASHWORKS" title="Download" width="100%"></a><br>
+<b><a href="https://smashworks.itch.io/smashworks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SMASHWORKS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://smashworks.itch.io/smashworks">@smashworks</a></sup><br>
+<sup>Voxel demolition simulation</sup><br>
+<sup><a href="games/smashworks.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://3035864788.itch.io/snowball-choir"><img src="assets/thumbs/snowball-choir.jpg" alt="Snowball Choir" title="Play in browser" width="100%"></a><br>
 <b><a href="https://3035864788.itch.io/snowball-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball Choir&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://3035864788.itch.io/snowball-choir">@3035864788</a></sup><br>
 <sup>Billiards-like choir puzzle</sup><br>
 <sup><a href="games/snowball-choir.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mile-27-interactive.itch.io/one-more-ornament"><img src="assets/thumbs/one-more-ornament.jpg" alt="One More Ornament" title="Play in browser" width="100%"></a><br>
 <b><a href="https://mile-27-interactive.itch.io/one-more-ornament"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;One More Ornament&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,6 +60,38 @@
 <sup>Physics launch and obstacle puzzle</sup><br>
 <sup><a href="games/snowball-siege.md">Details</a> · Sonnet 5.5</sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/thumbs/windbell-harbour.jpg" alt="Sea of Memories · Windbell Harbour" title="Play in browser" width="100%"></a><br>
+<b><a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sea of Memories · Windbell Harbour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/river031167-alt/windbell-harbour">@river031167-alt</a></sup><br>
+<sup>3D rhythmic exploration</sup><br>
+<sup><a href="https://github.com/river031167-alt/windbell-harbour">Source</a> · <a href="games/windbell-harbour.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://ri-v.itch.io/humbug-square"><img src="assets/thumbs/humbug-square.jpg" alt="Humbug Square" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ri-v.itch.io/humbug-square"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Humbug Square&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ri-v.itch.io/humbug-square">@ri-v</a></sup><br>
+<sup>Chain-reaction grid puzzle</sup><br>
+<sup><a href="games/humbug-square.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomhao.itch.io/carolquake"><img src="assets/thumbs/carolquake.jpg" alt="Carolquake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomhao.itch.io/carolquake"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carolquake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://tomhao.itch.io/carolquake">@tomhao</a></sup><br>
+<sup>Bank-shot collection puzzle</sup><br>
+<sup><a href="games/carolquake.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://scrappak.itch.io/deadgate"><img src="assets/thumbs/deadgate.jpg" alt="Deadgate (Demo)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://scrappak.itch.io/deadgate"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deadgate (Demo)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://scrappak.itch.io/deadgate">@scrappak</a></sup><br>
+<sup>Incremental castle defence</sup><br>
+<sup><a href="games/deadgate.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://meho-creations.itch.io/cutout-clash-live"><img src="assets/thumbs/cutout-clash-live.jpg" alt="CUTOUT CLASH LIVE" title="Play in browser" width="100%"></a><br>
 <b><a href="https://meho-creations.itch.io/cutout-clash-live"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CUTOUT CLASH LIVE&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,8 +99,6 @@
 <sup>Pose-matching party brawler</sup><br>
 <sup><a href="games/cutout-clash-live.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://alleyesonmeryan.itch.io/avalanche-of-grudge"><img src="assets/thumbs/avalanche-of-grudge.jpg" alt="Avalanche of Grudge" title="Play in browser" width="100%"></a><br>
 <b><a href="https://alleyesonmeryan.itch.io/avalanche-of-grudge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Avalanche of Grudge&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,6 +106,8 @@
 <sup>Destructive downhill snowball arcade</sup><br>
 <sup><a href="games/avalanche-of-grudge.md">Details</a> · Opus 5.5</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ryanogames.itch.io/snowballs-way-home"><img src="assets/thumbs/snowballs-way-home.jpg" alt="Snowball&#x27;s Way Home" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ryanogames.itch.io/snowballs-way-home"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball&#x27;s Way Home&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,8 +122,29 @@
 <sup>Slash-dodging survival · AI development unverified</sup><br>
 <sup><a href="games/zangeki-tofu.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/thumbs/snowball-brawl.jpg" alt="Snowball Brawl: The Great Christmas Meltdown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball Brawl: The Great Christmas Meltdown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown">@dm9494</a></sup><br>
+<sup>Arcade snowball combat</sup><br>
+<sup><a href="games/snowball-brawl.md">Details</a></sup>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/thumbs/the-great-snowball.jpg" alt="The Great Snowball" title="Play in browser" width="100%"></a><br>
+<b><a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Great Snowball&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://deadkevin.itch.io/the-great-snowball">@deadkevin</a></sup><br>
+<sup>Size-based rolling collection</sup><br>
+<sup><a href="games/the-great-snowball.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/thumbs/my-true-love-must-be-stopped.jpg" alt="My True Love Must Be Stopped" title="Play in browser" width="100%"></a><br>
+<b><a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;My True Love Must Be Stopped&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped">@aarav-nagar</a></sup><br>
+<sup>Escalating rhythm catch game</sup><br>
+<sup><a href="games/my-true-love-must-be-stopped.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/thumbs/i-will-walk-it-tomorrow.jpg" alt="I&#x27;ll walk it tomorrow" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I&#x27;ll walk it tomorrow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -92,6 +152,31 @@
 <sup>Borrowed-path time strategy</sup><br>
 <sup><a href="games/i-will-walk-it-tomorrow.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://papergenerals.com/"><img src="assets/thumbs/paper-generals.jpg" alt="Paper Generals" title="Play in browser" width="100%"></a><br>
+<b><a href="https://papergenerals.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paper Generals&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://papergenerals.com/about#maker">York (hehehai)</a></sup><br>
+<sup>Custom-piece board strategy</sup><br>
+<sup><a href="https://github.com/hehehai/papergenerals">Source</a> · <a href="games/paper-generals.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/thumbs/maybe-outside.jpg" alt="Maybe Outside" title="Play in browser" width="100%"></a><br>
+<b><a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Maybe Outside&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://schwxitz.itch.io/maybe-outside">@schwxitz</a></sup><br>
+<sup>Turn-based tabletop flicking</sup><br>
+<sup><a href="games/maybe-outside.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://skyalonevn.itch.io/o-quan"><img src="assets/thumbs/o-quan-weather.jpg" alt="Ô_QUAN" title="Play in browser" width="100%"></a><br>
+<b><a href="https://skyalonevn.itch.io/o-quan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ô_QUAN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://skyalonevn.itch.io/o-quan">@skyalonevn</a></sup><br>
+<sup>Weather-driven sowing strategy</sup><br>
+<sup><a href="games/o-quan-weather.md">Details</a></sup>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/thumbs/strada-passo-sera.jpg" alt="STRADA · Passo Sera" title="Play in browser" width="100%"></a><br>
 <b><a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STRADA · Passo Sera&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -106,6 +191,7 @@
 <sup>Wet-forest rally time trial and race</sup><br>
 <sup><a href="https://github.com/matthewthedude/rallybench">Source</a> · <a href="games/trollvei-84.md">Details</a> · Claude Opus</sup>
 </td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -536,7 +622,7 @@
 
 ## Simulation
 
-73 games
+74 games
 
 <table>
 <tr>
@@ -1099,7 +1185,13 @@
 <sup>Esports club management simulation</sup><br>
 <sup><a href="games/roster-lock.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://smashworks.itch.io/smashworks"><img src="assets/thumbs/smashworks.jpg" alt="SMASHWORKS" title="Download" width="100%"></a><br>
+<b><a href="https://smashworks.itch.io/smashworks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SMASHWORKS&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://smashworks.itch.io/smashworks">@smashworks</a></sup><br>
+<sup>Voxel demolition simulation</sup><br>
+<sup><a href="games/smashworks.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1108,7 +1200,7 @@
 
 ## Adventure & puzzles
 
-140 games
+143 games
 
 <table>
 <tr>
@@ -2184,6 +2276,29 @@
 <sup>Physics launch and obstacle puzzle</sup><br>
 <sup><a href="games/snowball-siege.md">Details</a> · Sonnet 5.5</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/thumbs/windbell-harbour.jpg" alt="Sea of Memories · Windbell Harbour" title="Play in browser" width="100%"></a><br>
+<b><a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sea of Memories · Windbell Harbour&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/river031167-alt/windbell-harbour">@river031167-alt</a></sup><br>
+<sup>3D rhythmic exploration</sup><br>
+<sup><a href="https://github.com/river031167-alt/windbell-harbour">Source</a> · <a href="games/windbell-harbour.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ri-v.itch.io/humbug-square"><img src="assets/thumbs/humbug-square.jpg" alt="Humbug Square" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ri-v.itch.io/humbug-square"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Humbug Square&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ri-v.itch.io/humbug-square">@ri-v</a></sup><br>
+<sup>Chain-reaction grid puzzle</sup><br>
+<sup><a href="games/humbug-square.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://tomhao.itch.io/carolquake"><img src="assets/thumbs/carolquake.jpg" alt="Carolquake" title="Play in browser" width="100%"></a><br>
+<b><a href="https://tomhao.itch.io/carolquake"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carolquake&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://tomhao.itch.io/carolquake">@tomhao</a></sup><br>
+<sup>Bank-shot collection puzzle</sup><br>
+<sup><a href="games/carolquake.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2192,7 +2307,7 @@
 
 ## Idle & incremental
 
-10 games
+11 games
 
 <table>
 <tr>
@@ -2272,7 +2387,13 @@
 <sup>Workshop grinding incremental</sup><br>
 <sup><a href="games/take-the-edge-off.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://scrappak.itch.io/deadgate"><img src="assets/thumbs/deadgate.jpg" alt="Deadgate (Demo)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://scrappak.itch.io/deadgate"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deadgate (Demo)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://scrappak.itch.io/deadgate">@scrappak</a></sup><br>
+<sup>Incremental castle defence</sup><br>
+<sup><a href="games/deadgate.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2281,7 +2402,7 @@
 
 ## Action
 
-134 games
+137 games
 
 <table>
 <tr>
@@ -3311,6 +3432,29 @@
 <sup>Slash-dodging survival · AI development unverified</sup><br>
 <sup><a href="games/zangeki-tofu.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/thumbs/snowball-brawl.jpg" alt="Snowball Brawl: The Great Christmas Meltdown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball Brawl: The Great Christmas Meltdown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown">@dm9494</a></sup><br>
+<sup>Arcade snowball combat</sup><br>
+<sup><a href="games/snowball-brawl.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/thumbs/the-great-snowball.jpg" alt="The Great Snowball" title="Play in browser" width="100%"></a><br>
+<b><a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Great Snowball&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://deadkevin.itch.io/the-great-snowball">@deadkevin</a></sup><br>
+<sup>Size-based rolling collection</sup><br>
+<sup><a href="games/the-great-snowball.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/thumbs/my-true-love-must-be-stopped.jpg" alt="My True Love Must Be Stopped" title="Play in browser" width="100%"></a><br>
+<b><a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;My True Love Must Be Stopped&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped">@aarav-nagar</a></sup><br>
+<sup>Escalating rhythm catch game</sup><br>
+<sup><a href="games/my-true-love-must-be-stopped.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3319,7 +3463,7 @@
 
 ## Strategy
 
-34 games
+37 games
 
 <table>
 <tr>
@@ -3583,6 +3727,29 @@
 <sup>Borrowed-path time strategy</sup><br>
 <sup><a href="games/i-will-walk-it-tomorrow.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://papergenerals.com/"><img src="assets/thumbs/paper-generals.jpg" alt="Paper Generals" title="Play in browser" width="100%"></a><br>
+<b><a href="https://papergenerals.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paper Generals&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://papergenerals.com/about#maker">York (hehehai)</a></sup><br>
+<sup>Custom-piece board strategy</sup><br>
+<sup><a href="https://github.com/hehehai/papergenerals">Source</a> · <a href="games/paper-generals.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/thumbs/maybe-outside.jpg" alt="Maybe Outside" title="Play in browser" width="100%"></a><br>
+<b><a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Maybe Outside&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://schwxitz.itch.io/maybe-outside">@schwxitz</a></sup><br>
+<sup>Turn-based tabletop flicking</sup><br>
+<sup><a href="games/maybe-outside.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://skyalonevn.itch.io/o-quan"><img src="assets/thumbs/o-quan-weather.jpg" alt="Ô_QUAN" title="Play in browser" width="100%"></a><br>
+<b><a href="https://skyalonevn.itch.io/o-quan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ô_QUAN&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://skyalonevn.itch.io/o-quan">@skyalonevn</a></sup><br>
+<sup>Weather-driven sowing strategy</sup><br>
+<sup><a href="games/o-quan-weather.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -3666,8 +3833,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="assets/thumbs/snowdrift.jpg" alt="Snowdrift" title="Play in browser" width="100%"></a><br>
-<b><a href="https://benchmarks.zzz.link/drifting-game/2026-11-30/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowdrift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://games.zzz.link/snowdrift/"><img src="assets/thumbs/snowdrift.jpg" alt="Snowdrift" title="Play in browser" width="100%"></a><br>
+<b><a href="https://games.zzz.link/snowdrift/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowdrift&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/ExponentLabs_/status/2127326828301894088">@ExponentLabs_</a></sup><br>
 <sup>Drift time trials</sup><br>
 <sup><a href="games/snowdrift.md">Details</a> · Fable 5.2</sup>

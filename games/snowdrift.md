@@ -18,7 +18,7 @@ Drift around snowy tracks, earning points for sustained slides while trying to b
 
 **Added**: 2026-12-02
 
-[Play](https://benchmarks.zzz.link/drifting-game/2026-11-30/)
+[Play](https://games.zzz.link/snowdrift/)
 
 ---
 

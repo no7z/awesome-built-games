@@ -18,7 +18,7 @@
 
 **收录**: 2026-12-02
 
-[开玩](https://benchmarks.zzz.link/drifting-game/2026-11-30/)
+[开玩](https://games.zzz.link/snowdrift/)
 
 ---
 
