@@ -2,11 +2,11 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。</p>
+<p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>537</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>538</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 54 · <a href="#genre-simulation">模拟游戏</a> 73 · <a href="#genre-adventure">冒险与解谜</a> 140 · <a href="#genre-incremental">放置与增量</a> 10 · <a href="#genre-action">动作游戏</a> 133 · <a href="#genre-strategy">策略游戏</a> 34 · <a href="#genre-racing">竞速游戏</a> 41 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 14 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 54 · <a href="#genre-simulation">模拟游戏</a> 73 · <a href="#genre-adventure">冒险与解谜</a> 140 · <a href="#genre-incremental">放置与增量</a> 10 · <a href="#genre-action">动作游戏</a> 134 · <a href="#genre-strategy">策略游戏</a> 34 · <a href="#genre-racing">竞速游戏</a> 41 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 14 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -77,14 +77,21 @@
 <sup><a href="games/snowballs-way-home.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://zangeki-tofu.kumao.app/"><img src="assets/thumbs/zangeki-tofu.jpg" alt="斩击豆腐" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zangeki-tofu.kumao.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斩击豆腐&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Kumao_Kaihatsu/status/2134263092511183245">@Kumao_Kaihatsu</a></sup><br>
+<sup>斩击闪避生存 · AI开发未证实</sup><br>
+<sup><a href="games/zangeki-tofu.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/thumbs/i-will-walk-it-tomorrow.jpg" alt="明天再走这段路" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;明天再走这段路&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow">@kingvua009</a></sup><br>
 <sup>借用未来路线策略</sup><br>
 <sup><a href="games/i-will-walk-it-tomorrow.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/thumbs/strada-passo-sera.jpg" alt="STRADA：塞拉山口" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STRADA：塞拉山口&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,7 +106,6 @@
 <sup>湿地森林拉力计时与竞速</sup><br>
 <sup><a href="https://github.com/matthewthedude/rallybench">源码</a> · <a href="games/trollvei-84.zh-CN.md">详情</a> · Claude Opus</sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -2275,7 +2281,7 @@
 
 ## 动作游戏
 
-133 款游戏
+134 款游戏
 
 <table>
 <tr>
@@ -3298,7 +3304,13 @@
 <sup>复古3D伙伴首领战</sup><br>
 <sup><a href="games/snowballs-way-home.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://zangeki-tofu.kumao.app/"><img src="assets/thumbs/zangeki-tofu.jpg" alt="斩击豆腐" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zangeki-tofu.kumao.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斩击豆腐&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Kumao_Kaihatsu/status/2134263092511183245">@Kumao_Kaihatsu</a></sup><br>
+<sup>斩击闪避生存 · AI开发未证实</sup><br>
+<sup><a href="games/zangeki-tofu.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4346,7 +4358,7 @@
 
 ## 收录说明
 
-只收公开说明用 AI 开发的原创游戏和可玩原型，每款都核对过作者、入口和真实画面。作者说明了模型的，卡片末尾写出主要开发模型。
+只收公开说明用 AI 开发的原创游戏和可玩原型，每款都核对过作者、入口和真实画面。作者说明了模型的，卡片末尾写出主要开发模型。 唯一特例为 Kumao 的《斩击豆腐》，其 AI 开发情况尚未证实。
 
 标为“需下载”和“自行运行或构建”的游戏未经本合集检查，请只从作者的官方链接获取。
 

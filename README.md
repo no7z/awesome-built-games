@@ -2,11 +2,11 @@
 
 <p align="center"><a href="README.md">English</a> | <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center">New games made with AI, most of them playable right in your browser.</p>
+<p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>537</b> games · <b>11</b> genres</p>
+<p align="center"><b>538</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 73 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 140 · <a href="#genre-incremental">Idle &amp; incremental</a> 10 · <a href="#genre-action">Action</a> 133 · <a href="#genre-strategy">Strategy</a> 34 · <a href="#genre-racing">Racing</a> 41 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 14 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 73 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 140 · <a href="#genre-incremental">Idle &amp; incremental</a> 10 · <a href="#genre-action">Action</a> 134 · <a href="#genre-strategy">Strategy</a> 34 · <a href="#genre-racing">Racing</a> 41 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 14 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -77,14 +77,21 @@
 <sup><a href="games/snowballs-way-home.md">Details</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://zangeki-tofu.kumao.app/"><img src="assets/thumbs/zangeki-tofu.jpg" alt="Zangeki Tofu (斬撃豆腐)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zangeki-tofu.kumao.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zangeki Tofu (斬撃豆腐)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Kumao_Kaihatsu/status/2134263092511183245">@Kumao_Kaihatsu</a></sup><br>
+<sup>Slash-dodging survival · AI development unverified</sup><br>
+<sup><a href="games/zangeki-tofu.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/thumbs/i-will-walk-it-tomorrow.jpg" alt="I&#x27;ll walk it tomorrow" title="Play in browser" width="100%"></a><br>
 <b><a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I&#x27;ll walk it tomorrow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow">@kingvua009</a></sup><br>
 <sup>Borrowed-path time strategy</sup><br>
 <sup><a href="games/i-will-walk-it-tomorrow.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/thumbs/strada-passo-sera.jpg" alt="STRADA · Passo Sera" title="Play in browser" width="100%"></a><br>
 <b><a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STRADA · Passo Sera&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -99,7 +106,6 @@
 <sup>Wet-forest rally time trial and race</sup><br>
 <sup><a href="https://github.com/matthewthedude/rallybench">Source</a> · <a href="games/trollvei-84.md">Details</a> · Claude Opus</sup>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -2275,7 +2281,7 @@
 
 ## Action
 
-133 games
+134 games
 
 <table>
 <tr>
@@ -3298,7 +3304,13 @@
 <sup>Retro 3D companion boss rush</sup><br>
 <sup><a href="games/snowballs-way-home.md">Details</a> · Claude Opus 5.6</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://zangeki-tofu.kumao.app/"><img src="assets/thumbs/zangeki-tofu.jpg" alt="Zangeki Tofu (斬撃豆腐)" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zangeki-tofu.kumao.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Zangeki Tofu (斬撃豆腐)&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/Kumao_Kaihatsu/status/2134263092511183245">@Kumao_Kaihatsu</a></sup><br>
+<sup>Slash-dodging survival · AI development unverified</sup><br>
+<sup><a href="games/zangeki-tofu.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4346,7 +4358,7 @@
 
 ## About this list
 
-Original games and playable prototypes whose AI use is publicly disclosed, each checked against its creator, its link and a real image of the game. A card ends with the main AI model when the creator named one.
+Original games and playable prototypes whose AI use is publicly disclosed, each checked against its creator, its link and a real image of the game. A card ends with the main AI model when the creator named one. The sole curator-selected exception is Zangeki Tofu by Kumao; its AI development is unverified.
 
 Games marked “Download” and “Run or build yourself” haven’t been checked by this list; get them only from the creator’s official links.
 
