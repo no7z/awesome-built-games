@@ -4,193 +4,95 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>549</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>559</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 54 · <a href="#genre-simulation">模拟游戏</a> 74 · <a href="#genre-adventure">冒险与解谜</a> 143 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 137 · <a href="#genre-strategy">策略游戏</a> 37 · <a href="#genre-racing">竞速游戏</a> 41 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 14 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 54 · <a href="#genre-simulation">模拟游戏</a> 76 · <a href="#genre-adventure">冒险与解谜</a> 144 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 140 · <a href="#genre-strategy">策略游戏</a> 38 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 15 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-29）
+## 今日更新（2026-12-30）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://king-pigeon-games.itch.io/purrito"><img src="assets/thumbs/purrito.jpg" alt="猫咪救助水疗馆" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://king-pigeon-games.itch.io/purrito"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;猫咪救助水疗馆&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://king-pigeon-games.itch.io/purrito">@king-pigeon-games</a></sup><br>
-<sup>猫咪救助与护理模拟</sup><br>
-<sup><a href="games/purrito.zh-CN.md">详情</a></sup>
+<a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/thumbs/sheep-spa.jpg" alt="绵羊水疗 · 剪羊毛" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;绵羊水疗 · 剪羊毛&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/sheep-spa">@nervousmachine</a></sup><br>
+<sup>治愈清洁模拟</sup><br>
+<sup><a href="games/sheep-spa.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://sidenote-games.itch.io/roster-lock"><img src="assets/thumbs/roster-lock.jpg" alt="战队锁定" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://sidenote-games.itch.io/roster-lock"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;战队锁定&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://sidenote-games.itch.io/roster-lock">@sidenote-games</a></sup><br>
-<sup>电竞俱乐部经营模拟</sup><br>
-<sup><a href="games/roster-lock.zh-CN.md">详情</a></sup>
+<a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/thumbs/capy-snow-crew.jpg" alt="水豚雪地队" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;水豚雪地队&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://forgie11.itch.io/capy-snow-crew">@forgie11</a></sup><br>
+<sup>治愈雪地村庄建造</sup><br>
+<sup><a href="games/capy-snow-crew.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://smashworks.itch.io/smashworks"><img src="assets/thumbs/smashworks.jpg" alt="SMASHWORKS 体素拆除" title="需下载" width="100%"></a><br>
-<b><a href="https://smashworks.itch.io/smashworks"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;SMASHWORKS 体素拆除&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://smashworks.itch.io/smashworks">@smashworks</a></sup><br>
-<sup>体素拆除模拟</sup><br>
-<sup><a href="games/smashworks.zh-CN.md">详情</a></sup>
+<a href="https://crafterml.itch.io/snowball-lane"><img src="assets/thumbs/snowball-lane.jpg" alt="雪球小巷" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://crafterml.itch.io/snowball-lane"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球小巷&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crafterml.itch.io/snowball-lane">@crafterml</a></sup><br>
+<sup>窗户连锁解谜</sup><br>
+<sup><a href="games/snowball-lane.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://3035864788.itch.io/snowball-choir"><img src="assets/thumbs/snowball-choir.jpg" alt="雪球合唱团" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://3035864788.itch.io/snowball-choir"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球合唱团&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://3035864788.itch.io/snowball-choir">@3035864788</a></sup><br>
-<sup>桌球式合唱解谜</sup><br>
-<sup><a href="games/snowball-choir.zh-CN.md">详情</a></sup>
+<a href="https://itsmatedev.itch.io/daydiver"><img src="assets/thumbs/daydiver.jpg" alt="日光潜行者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://itsmatedev.itch.io/daydiver"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;日光潜行者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://itsmatedev.itch.io/daydiver">@itsmatedev</a></sup><br>
+<sup>3D摆荡英雄冒险</sup><br>
+<sup><a href="games/daydiver.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://mile-27-interactive.itch.io/one-more-ornament"><img src="assets/thumbs/one-more-ornament.jpg" alt="再挂一个装饰" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://mile-27-interactive.itch.io/one-more-ornament"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;再挂一个装饰&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://mile-27-interactive.itch.io/one-more-ornament">@mile-27-interactive</a></sup><br>
-<sup>物理平衡与风险解谜</sup><br>
-<sup><a href="games/one-more-ornament.zh-CN.md">详情</a> · GPT-6</sup>
+<a href="https://bryceao.itch.io/snow-post"><img src="assets/thumbs/snow-post.jpg" alt="雪球邮递" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://bryceao.itch.io/snow-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球邮递&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://bryceao.itch.io/snow-post">@bryceao</a></sup><br>
+<sup>下坡礼物收集</sup><br>
+<sup><a href="games/snow-post.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://nibhansu.itch.io/snowball-siege"><img src="assets/thumbs/snowball-siege.jpg" alt="雪球攻城" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://nibhansu.itch.io/snowball-siege"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球攻城&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://nibhansu.itch.io/snowball-siege">@nibhansu</a></sup><br>
-<sup>物理抛射与障碍解谜</sup><br>
-<sup><a href="games/snowball-siege.zh-CN.md">详情</a> · Sonnet 5.5</sup>
+<a href="https://enseim.itch.io/tarocalypse"><img src="assets/thumbs/tarocalypse.jpg" alt="塔罗末日" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://enseim.itch.io/tarocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塔罗末日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://enseim.itch.io/tarocalypse">@enseim</a></sup><br>
+<sup>塔罗牌生存动作</sup><br>
+<sup><a href="games/tarocalypse.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/thumbs/windbell-harbour.jpg" alt="记忆星海 · 风铃港" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://river031167-alt.github.io/windbell-harbour/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;记忆星海 · 风铃港&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/river031167-alt/windbell-harbour">@river031167-alt</a></sup><br>
-<sup>3D节奏探索</sup><br>
-<sup><a href="https://github.com/river031167-alt/windbell-harbour">源码</a> · <a href="games/windbell-harbour.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+<a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/thumbs/humbleworldtree.jpg" alt="谦卑世界树" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;谦卑世界树&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://thetra00.itch.io/humbleworldtree">@thetra00</a></sup><br>
+<sup>物理卡牌建造</sup><br>
+<sup><a href="games/humbleworldtree.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://ri-v.itch.io/humbug-square"><img src="assets/thumbs/humbug-square.jpg" alt="Humbug Square · 雪球连锁" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://ri-v.itch.io/humbug-square"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Humbug Square · 雪球连锁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ri-v.itch.io/humbug-square">@ri-v</a></sup><br>
-<sup>网格连锁解谜</sup><br>
-<sup><a href="games/humbug-square.zh-CN.md">详情</a></sup>
+<a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/thumbs/scandinavian-flick.jpg" alt="斯堪的纳维亚甩尾" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斯堪的纳维亚甩尾&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://chippingaround.itch.io/scandinavian-flick">@chippingaround</a></sup><br>
+<sup>3D拉力计时</sup><br>
+<sup><a href="games/scandinavian-flick.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tomhao.itch.io/carolquake"><img src="assets/thumbs/carolquake.jpg" alt="Carolquake · 雪球合唱" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://tomhao.itch.io/carolquake"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Carolquake · 雪球合唱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://tomhao.itch.io/carolquake">@tomhao</a></sup><br>
-<sup>反弹收集解谜</sup><br>
-<sup><a href="games/carolquake.zh-CN.md">详情</a></sup>
+<a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/thumbs/avalanche-eve.jpg" alt="雪崩前夜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪崩前夜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ccommi.itch.io/avalanche-eve">@ccommi</a></sup><br>
+<sup>单板滑雪竞速</sup><br>
+<sup><a href="games/avalanche-eve.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://scrappak.itch.io/deadgate"><img src="assets/thumbs/deadgate.jpg" alt="Deadgate（试玩版）" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://scrappak.itch.io/deadgate"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deadgate（试玩版）&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://scrappak.itch.io/deadgate">@scrappak</a></sup><br>
-<sup>增量式城堡防守</sup><br>
-<sup><a href="games/deadgate.zh-CN.md">详情</a></sup>
+<a href="https://looparcade.app/play/coaster-clash/"><img src="assets/thumbs/coaster-clash.jpg" alt="瓶盖对决" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://looparcade.app/play/coaster-clash/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;瓶盖对决&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/no7z/awesome-built-games/issues/8">@no7z</a></sup><br>
+<sup>桌面物理弹射</sup><br>
+<sup><a href="games/coaster-clash.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://meho-creations.itch.io/cutout-clash-live"><img src="assets/thumbs/cutout-clash-live.jpg" alt="纸板姿势大对决" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://meho-creations.itch.io/cutout-clash-live"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;纸板姿势大对决&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://meho-creations.itch.io/cutout-clash-live">@meho-creations</a></sup><br>
-<sup>摆姿势派对对抗</sup><br>
-<sup><a href="games/cutout-clash-live.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://alleyesonmeryan.itch.io/avalanche-of-grudge"><img src="assets/thumbs/avalanche-of-grudge.jpg" alt="怨气雪崩" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://alleyesonmeryan.itch.io/avalanche-of-grudge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;怨气雪崩&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://alleyesonmeryan.itch.io/avalanche-of-grudge">@alleyesonmeryan</a></sup><br>
-<sup>破坏型下坡雪球街机</sup><br>
-<sup><a href="games/avalanche-of-grudge.zh-CN.md">详情</a> · Opus 5.5</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://ryanogames.itch.io/snowballs-way-home"><img src="assets/thumbs/snowballs-way-home.jpg" alt="雪球的归途" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://ryanogames.itch.io/snowballs-way-home"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球的归途&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ryanogames.itch.io/snowballs-way-home">@ryanogames</a></sup><br>
-<sup>复古3D伙伴首领战</sup><br>
-<sup><a href="games/snowballs-way-home.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://zangeki-tofu.kumao.app/"><img src="assets/thumbs/zangeki-tofu.jpg" alt="斩击豆腐" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://zangeki-tofu.kumao.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斩击豆腐&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/Kumao_Kaihatsu/status/2134263092511183245">@Kumao_Kaihatsu</a></sup><br>
-<sup>斩击闪避生存 · AI开发未证实</sup><br>
-<sup><a href="games/zangeki-tofu.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/thumbs/snowball-brawl.jpg" alt="雪球乱斗：圣诞大融化" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球乱斗：圣诞大融化&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://dm9494.itch.io/snowball-brawl-the-great-christmas-meltdown">@dm9494</a></sup><br>
-<sup>雪球街机动作</sup><br>
-<sup><a href="games/snowball-brawl.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/thumbs/the-great-snowball.jpg" alt="大雪球" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://deadkevin.itch.io/the-great-snowball"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;大雪球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://deadkevin.itch.io/the-great-snowball">@deadkevin</a></sup><br>
-<sup>体积成长滚球收集</sup><br>
-<sup><a href="games/the-great-snowball.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/thumbs/my-true-love-must-be-stopped.jpg" alt="必须阻止我的真爱" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;必须阻止我的真爱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aarav-nagar.itch.io/my-true-love-must-be-stopped">@aarav-nagar</a></sup><br>
-<sup>递增节奏接物</sup><br>
-<sup><a href="games/my-true-love-must-be-stopped.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/thumbs/i-will-walk-it-tomorrow.jpg" alt="明天再走这段路" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;明天再走这段路&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://kingvua009.itch.io/i-will-walk-it-tomorrow">@kingvua009</a></sup><br>
-<sup>借用未来路线策略</sup><br>
-<sup><a href="games/i-will-walk-it-tomorrow.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://papergenerals.com/"><img src="assets/thumbs/paper-generals.jpg" alt="纸上谈兵" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://papergenerals.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;纸上谈兵&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://papergenerals.com/about#maker">York (hehehai)</a></sup><br>
-<sup>自绘棋子棋类策略</sup><br>
-<sup><a href="https://github.com/hehehai/papergenerals">源码</a> · <a href="games/paper-generals.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/thumbs/maybe-outside.jpg" alt="Maybe Outside · 夜半弹棋" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://schwxitz.itch.io/maybe-outside"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Maybe Outside · 夜半弹棋&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://schwxitz.itch.io/maybe-outside">@schwxitz</a></sup><br>
-<sup>回合制桌面弹棋</sup><br>
-<sup><a href="games/maybe-outside.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://skyalonevn.itch.io/o-quan"><img src="assets/thumbs/o-quan-weather.jpg" alt="Ô_QUAN · 天气播棋" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://skyalonevn.itch.io/o-quan"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ô_QUAN · 天气播棋&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://skyalonevn.itch.io/o-quan">@skyalonevn</a></sup><br>
-<sup>天气变化播棋策略</sup><br>
-<sup><a href="games/o-quan-weather.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/thumbs/strada-passo-sera.jpg" alt="STRADA：塞拉山口" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;STRADA：塞拉山口&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/LexnLin/status/2132279413462974506">@LexnLin</a></sup><br>
-<sup>风景公路竞速模拟</sup><br>
-<sup><a href="https://github.com/Leonxlnx/Strada">源码</a> · <a href="games/strada-passo-sera.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://rallybenchbymatthewabides.xyz/"><img src="assets/thumbs/trollvei-84.jpg" alt="Trollvei 84 拉力赛" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://rallybenchbymatthewabides.xyz/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Trollvei 84 拉力赛&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/matthewthedude/rallybench#how-it-was-made">@matthewthedude</a></sup><br>
-<sup>湿地森林拉力计时与竞速</sup><br>
-<sup><a href="https://github.com/matthewthedude/rallybench">源码</a> · <a href="games/trollvei-84.zh-CN.md">详情</a> · Claude Opus</sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -622,7 +524,7 @@
 
 ## 模拟游戏
 
-74 款游戏
+76 款游戏
 
 <table>
 <tr>
@@ -1192,6 +1094,23 @@
 <sup>体素拆除模拟</sup><br>
 <sup><a href="games/smashworks.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/thumbs/sheep-spa.jpg" alt="绵羊水疗 · 剪羊毛" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;绵羊水疗 · 剪羊毛&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://nervousmachine.itch.io/sheep-spa">@nervousmachine</a></sup><br>
+<sup>治愈清洁模拟</sup><br>
+<sup><a href="games/sheep-spa.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/thumbs/capy-snow-crew.jpg" alt="水豚雪地队" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;水豚雪地队&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://forgie11.itch.io/capy-snow-crew">@forgie11</a></sup><br>
+<sup>治愈雪地村庄建造</sup><br>
+<sup><a href="games/capy-snow-crew.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1200,7 +1119,7 @@
 
 ## 冒险与解谜
 
-143 款游戏
+144 款游戏
 
 <table>
 <tr>
@@ -2299,7 +2218,13 @@
 <sup>反弹收集解谜</sup><br>
 <sup><a href="games/carolquake.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://crafterml.itch.io/snowball-lane"><img src="assets/thumbs/snowball-lane.jpg" alt="雪球小巷" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://crafterml.itch.io/snowball-lane"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球小巷&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crafterml.itch.io/snowball-lane">@crafterml</a></sup><br>
+<sup>窗户连锁解谜</sup><br>
+<sup><a href="games/snowball-lane.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2402,7 +2327,7 @@
 
 ## 动作游戏
 
-137 款游戏
+140 款游戏
 
 <table>
 <tr>
@@ -3455,6 +3380,29 @@
 <sup>递增节奏接物</sup><br>
 <sup><a href="games/my-true-love-must-be-stopped.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://itsmatedev.itch.io/daydiver"><img src="assets/thumbs/daydiver.jpg" alt="日光潜行者" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://itsmatedev.itch.io/daydiver"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;日光潜行者&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://itsmatedev.itch.io/daydiver">@itsmatedev</a></sup><br>
+<sup>3D摆荡英雄冒险</sup><br>
+<sup><a href="games/daydiver.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bryceao.itch.io/snow-post"><img src="assets/thumbs/snow-post.jpg" alt="雪球邮递" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://bryceao.itch.io/snow-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪球邮递&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://bryceao.itch.io/snow-post">@bryceao</a></sup><br>
+<sup>下坡礼物收集</sup><br>
+<sup><a href="games/snow-post.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://enseim.itch.io/tarocalypse"><img src="assets/thumbs/tarocalypse.jpg" alt="塔罗末日" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://enseim.itch.io/tarocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;塔罗末日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://enseim.itch.io/tarocalypse">@enseim</a></sup><br>
+<sup>塔罗牌生存动作</sup><br>
+<sup><a href="games/tarocalypse.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3463,7 +3411,7 @@
 
 ## 策略游戏
 
-37 款游戏
+38 款游戏
 
 <table>
 <tr>
@@ -3750,7 +3698,13 @@
 <sup>天气变化播棋策略</sup><br>
 <sup><a href="games/o-quan-weather.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/thumbs/humbleworldtree.jpg" alt="谦卑世界树" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;谦卑世界树&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://thetra00.itch.io/humbleworldtree">@thetra00</a></sup><br>
+<sup>物理卡牌建造</sup><br>
+<sup><a href="games/humbleworldtree.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -3759,7 +3713,7 @@
 
 ## 竞速游戏
 
-41 款游戏
+43 款游戏
 
 <table>
 <tr>
@@ -4076,6 +4030,23 @@
 <sup>湿地森林拉力计时与竞速</sup><br>
 <sup><a href="https://github.com/matthewthedude/rallybench">源码</a> · <a href="games/trollvei-84.zh-CN.md">详情</a> · Claude Opus</sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/thumbs/scandinavian-flick.jpg" alt="斯堪的纳维亚甩尾" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;斯堪的纳维亚甩尾&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://chippingaround.itch.io/scandinavian-flick">@chippingaround</a></sup><br>
+<sup>3D拉力计时</sup><br>
+<sup><a href="games/scandinavian-flick.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/thumbs/avalanche-eve.jpg" alt="雪崩前夜" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;雪崩前夜&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ccommi.itch.io/avalanche-eve">@ccommi</a></sup><br>
+<sup>单板滑雪竞速</sup><br>
+<sup><a href="games/avalanche-eve.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4288,7 +4259,7 @@
 
 ## 体育游戏
 
-14 款游戏
+15 款游戏
 
 <table>
 <tr>
@@ -4398,7 +4369,13 @@
 <sup>雪球节奏网球</sup><br>
 <sup><a href="games/north-pole-open.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://looparcade.app/play/coaster-clash/"><img src="assets/thumbs/coaster-clash.jpg" alt="瓶盖对决" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://looparcade.app/play/coaster-clash/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;瓶盖对决&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/no7z/awesome-built-games/issues/8">@no7z</a></sup><br>
+<sup>桌面物理弹射</sup><br>
+<sup><a href="games/coaster-clash.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
