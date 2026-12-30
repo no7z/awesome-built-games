@@ -8,7 +8,7 @@
 
 Grow up in a frontier village where swordplay, spellcasting and gathering improve through practice.
 
-**Creator**: [Aether-bound](https://aether-bound.itch.io/aetherbound-demo)
+**Creator**: [CeramicPawn](https://ceramicpawn.itch.io/aetherbound-demo)
 
 **Run**: Open itch.io and select Run game.
 
@@ -16,7 +16,7 @@ Grow up in a frontier village where swordplay, spellcasting and gathering improv
 
 **Added**: 2026-12-08
 
-[Play](https://aether-bound.itch.io/aetherbound-demo)
+[Play](https://ceramicpawn.itch.io/aetherbound-demo)
 
 ---
 

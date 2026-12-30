@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>559</b> games · <b>11</b> genres</p>
+<p align="center"><b>570</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 54 · <a href="#genre-simulation">Simulation</a> 76 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 144 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 140 · <a href="#genre-strategy">Strategy</a> 38 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 15 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 78 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 148 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 141 · <a href="#genre-strategy">Strategy</a> 40 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,13 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://hotrocket93.itch.io/morbo"><img src="assets/thumbs/morbo.jpg" alt="MORBO" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hotrocket93.itch.io/morbo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MORBO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://hotrocket93.itch.io/morbo">@hotrocket93</a></sup><br>
+<sup>First-person survival horror</sup><br>
+<sup><a href="games/morbo.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/thumbs/sheep-spa.jpg" alt="Sheep Spa: Sheep Shearing" title="Play in browser" width="100%"></a><br>
 <b><a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sheep Spa: Sheep Shearing&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +37,22 @@
 <sup>Cozy snowy village building</sup><br>
 <sup><a href="games/capy-snow-crew.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://arzabjain.itch.io/aerofs"><img src="assets/thumbs/aero-flight-sim.jpg" alt="Aero Flight Sim" title="Play in browser" width="100%"></a><br>
+<b><a href="https://arzabjain.itch.io/aerofs"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aero Flight Sim&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://arzabjain.itch.io/aerofs">@arzabjain</a></sup><br>
+<sup>3D flight simulation</sup><br>
+<sup><a href="games/aero-flight-sim.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/thumbs/pusher-mart.jpg" alt="Pusher Mart" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pusher Mart&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zhoomgames.itch.io/pusher-mart">@zhoomgames</a></sup><br>
+<sup>Physics shop-management simulation</sup><br>
+<sup><a href="games/pusher-mart.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://crafterml.itch.io/snowball-lane"><img src="assets/thumbs/snowball-lane.jpg" alt="Snowball Lane" title="Play in browser" width="100%"></a><br>
 <b><a href="https://crafterml.itch.io/snowball-lane"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball Lane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -39,6 +62,36 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://blazet.itch.io/echo"><img src="assets/thumbs/echo-blazet.jpg" alt="Echo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://blazet.itch.io/echo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://blazet.itch.io/echo">@blazet</a></sup><br>
+<sup>Dialogue word-selection puzzle</sup><br>
+<sup><a href="games/echo-blazet.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://causal-games.itch.io/prayers-web"><img src="assets/thumbs/prayers-web.jpg" alt="Prayers — Web Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://causal-games.itch.io/prayers-web"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prayers — Web Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://causal-games.itch.io/prayers-web">@causal-games</a></sup><br>
+<sup>Element merging and narrative choices</sup><br>
+<sup><a href="games/prayers-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rileying.itch.io/neko-dango"><img src="assets/thumbs/neko-dango.jpg" alt="Neko Dango" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/neko-dango"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Dango&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/neko-dango">@rileying</a></sup><br>
+<sup>Squishy cat merging puzzle</sup><br>
+<sup><a href="games/neko-dango.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/thumbs/the-frozen-tower.jpg" alt="The Frozen Tower" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Frozen Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ppsoo.itch.io/the-frozen-tower">@ppsoo</a></sup><br>
+<sup>First-person ice platform adventure</sup><br>
+<sup><a href="games/the-frozen-tower.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://itsmatedev.itch.io/daydiver"><img src="assets/thumbs/daydiver.jpg" alt="DAYDIVER" title="Play in browser" width="100%"></a><br>
 <b><a href="https://itsmatedev.itch.io/daydiver"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DAYDIVER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -53,6 +106,8 @@
 <sup>Downhill gift collection</sup><br>
 <sup><a href="games/snow-post.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://enseim.itch.io/tarocalypse"><img src="assets/thumbs/tarocalypse.jpg" alt="Tarocalypse" title="Play in browser" width="100%"></a><br>
 <b><a href="https://enseim.itch.io/tarocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -60,14 +115,35 @@
 <sup>Tarot-driven survival action</sup><br>
 <sup><a href="games/tarocalypse.md">Details</a></sup>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://neofito-corp.itch.io/portalamity"><img src="assets/thumbs/portalamity.jpg" alt="Portalamity" title="Play in browser" width="100%"></a><br>
+<b><a href="https://neofito-corp.itch.io/portalamity"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Portalamity&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://neofito-corp.itch.io/portalamity">@neofito-corp</a></sup><br>
+<sup>Hero-switching platformer</sup><br>
+<sup><a href="games/portalamity.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/thumbs/humbleworldtree.jpg" alt="HumbleWorldTree" title="Play in browser" width="100%"></a><br>
 <b><a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HumbleWorldTree&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://thetra00.itch.io/humbleworldtree">@thetra00</a></sup><br>
 <sup>Physics deck-building construction</sup><br>
 <sup><a href="games/humbleworldtree.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/thumbs/contradiction-midnight-docket.jpg" alt="CONTRADICTION: Midnight Docket" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CONTRADICTION: Midnight Docket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder">@sentencerecord</a></sup><br>
+<sup>Interrogation deckbuilder</sup><br>
+<sup><a href="games/contradiction-midnight-docket.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://donaldfe.itch.io/lunafab"><img src="assets/thumbs/lunafab.jpg" alt="LunaFab" title="Play in browser" width="100%"></a><br>
+<b><a href="https://donaldfe.itch.io/lunafab"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LunaFab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://donaldfe.itch.io/lunafab">@donaldfe</a></sup><br>
+<sup>Lunar factory logistics strategy</sup><br>
+<sup><a href="games/lunafab.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/thumbs/scandinavian-flick.jpg" alt="Scandinavian Flick" title="Play in browser" width="100%"></a><br>
@@ -76,6 +152,8 @@
 <sup>3D rally time trial</sup><br>
 <sup><a href="games/scandinavian-flick.md">Details</a> · Claude Opus 5.6</sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/thumbs/avalanche-eve.jpg" alt="Avalanche Eve" title="Play in browser" width="100%"></a><br>
 <b><a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Avalanche Eve&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -83,8 +161,6 @@
 <sup>Snowboard race against a flood</sup><br>
 <sup><a href="games/avalanche-eve.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://looparcade.app/play/coaster-clash/"><img src="assets/thumbs/coaster-clash.jpg" alt="Coaster Clash" title="Play in browser" width="100%"></a><br>
 <b><a href="https://looparcade.app/play/coaster-clash/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coaster Clash&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -92,8 +168,13 @@
 <sup>Tabletop physics flicking</sup><br>
 <sup><a href="games/coaster-clash.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/snoe"><img src="assets/thumbs/six-elves-one-snowball.jpg" alt="Six Elves: One Snowball" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/snoe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Six Elves: One Snowball&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/snoe">@crimphardergames</a></sup><br>
+<sup>Snowball aiming challenge</sup><br>
+<sup><a href="games/six-elves-one-snowball.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -101,7 +182,7 @@
 
 ## Shooters
 
-54 games
+55 games
 
 <table>
 <tr>
@@ -518,13 +599,24 @@
 <sup><a href="https://github.com/megatih/dawn-relay">Source</a> · <a href="games/dawn-relay.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://hotrocket93.itch.io/morbo"><img src="assets/thumbs/morbo.jpg" alt="MORBO" title="Play in browser" width="100%"></a><br>
+<b><a href="https://hotrocket93.itch.io/morbo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MORBO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://hotrocket93.itch.io/morbo">@hotrocket93</a></sup><br>
+<sup>First-person survival horror</sup><br>
+<sup><a href="games/morbo.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-simulation"></a>
 
 ## Simulation
 
-76 games
+78 games
 
 <table>
 <tr>
@@ -1110,8 +1202,20 @@
 <sup>Cozy snowy village building</sup><br>
 <sup><a href="games/capy-snow-crew.md">Details</a></sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://arzabjain.itch.io/aerofs"><img src="assets/thumbs/aero-flight-sim.jpg" alt="Aero Flight Sim" title="Play in browser" width="100%"></a><br>
+<b><a href="https://arzabjain.itch.io/aerofs"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aero Flight Sim&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://arzabjain.itch.io/aerofs">@arzabjain</a></sup><br>
+<sup>3D flight simulation</sup><br>
+<sup><a href="games/aero-flight-sim.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/thumbs/pusher-mart.jpg" alt="Pusher Mart" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pusher Mart&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zhoomgames.itch.io/pusher-mart">@zhoomgames</a></sup><br>
+<sup>Physics shop-management simulation</sup><br>
+<sup><a href="games/pusher-mart.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1119,7 +1223,7 @@
 
 ## Adventure & puzzles
 
-144 games
+148 games
 
 <table>
 <tr>
@@ -2226,6 +2330,40 @@
 <sup><a href="games/snowball-lane.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://blazet.itch.io/echo"><img src="assets/thumbs/echo-blazet.jpg" alt="Echo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://blazet.itch.io/echo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://blazet.itch.io/echo">@blazet</a></sup><br>
+<sup>Dialogue word-selection puzzle</sup><br>
+<sup><a href="games/echo-blazet.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://causal-games.itch.io/prayers-web"><img src="assets/thumbs/prayers-web.jpg" alt="Prayers — Web Edition" title="Play in browser" width="100%"></a><br>
+<b><a href="https://causal-games.itch.io/prayers-web"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prayers — Web Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://causal-games.itch.io/prayers-web">@causal-games</a></sup><br>
+<sup>Element merging and narrative choices</sup><br>
+<sup><a href="games/prayers-web.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rileying.itch.io/neko-dango"><img src="assets/thumbs/neko-dango.jpg" alt="Neko Dango" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/neko-dango"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Dango&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/neko-dango">@rileying</a></sup><br>
+<sup>Squishy cat merging puzzle</sup><br>
+<sup><a href="games/neko-dango.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/thumbs/the-frozen-tower.jpg" alt="The Frozen Tower" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Frozen Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ppsoo.itch.io/the-frozen-tower">@ppsoo</a></sup><br>
+<sup>First-person ice platform adventure</sup><br>
+<sup><a href="games/the-frozen-tower.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -2327,7 +2465,7 @@
 
 ## Action
 
-140 games
+141 games
 
 <table>
 <tr>
@@ -3403,7 +3541,13 @@
 <sup>Tarot-driven survival action</sup><br>
 <sup><a href="games/tarocalypse.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://neofito-corp.itch.io/portalamity"><img src="assets/thumbs/portalamity.jpg" alt="Portalamity" title="Play in browser" width="100%"></a><br>
+<b><a href="https://neofito-corp.itch.io/portalamity"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Portalamity&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://neofito-corp.itch.io/portalamity">@neofito-corp</a></sup><br>
+<sup>Hero-switching platformer</sup><br>
+<sup><a href="games/portalamity.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3411,7 +3555,7 @@
 
 ## Strategy
 
-38 games
+40 games
 
 <table>
 <tr>
@@ -3705,6 +3849,23 @@
 <sup>Physics deck-building construction</sup><br>
 <sup><a href="games/humbleworldtree.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/thumbs/contradiction-midnight-docket.jpg" alt="CONTRADICTION: Midnight Docket" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CONTRADICTION: Midnight Docket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder">@sentencerecord</a></sup><br>
+<sup>Interrogation deckbuilder</sup><br>
+<sup><a href="games/contradiction-midnight-docket.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://donaldfe.itch.io/lunafab"><img src="assets/thumbs/lunafab.jpg" alt="LunaFab" title="Play in browser" width="100%"></a><br>
+<b><a href="https://donaldfe.itch.io/lunafab"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LunaFab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://donaldfe.itch.io/lunafab">@donaldfe</a></sup><br>
+<sup>Lunar factory logistics strategy</sup><br>
+<sup><a href="games/lunafab.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4136,9 +4297,9 @@
 <sup><a href="games/morlume.md">Details</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/thumbs/aetherbound-demo.jpg" alt="Aetherbound Demo" title="Play in browser" width="100%"></a><br>
-<b><a href="https://aether-bound.itch.io/aetherbound-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aetherbound Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://aether-bound.itch.io/aetherbound-demo">@aether-bound</a></sup><br>
+<a href="https://ceramicpawn.itch.io/aetherbound-demo"><img src="assets/thumbs/aetherbound-demo.jpg" alt="Aetherbound Demo" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ceramicpawn.itch.io/aetherbound-demo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aetherbound Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ceramicpawn.itch.io/aetherbound-demo">@ceramicpawn</a></sup><br>
 <sup>Isekai action RPG</sup><br>
 <sup><a href="games/aetherbound-demo.md">Details</a></sup>
 </td>
@@ -4259,7 +4420,7 @@
 
 ## Sports
 
-15 games
+16 games
 
 <table>
 <tr>
@@ -4376,6 +4537,17 @@
 <sup>Tabletop physics flicking</sup><br>
 <sup><a href="games/coaster-clash.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://crimphardergames.itch.io/snoe"><img src="assets/thumbs/six-elves-one-snowball.jpg" alt="Six Elves: One Snowball" title="Play in browser" width="100%"></a><br>
+<b><a href="https://crimphardergames.itch.io/snoe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Six Elves: One Snowball&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://crimphardergames.itch.io/snoe">@crimphardergames</a></sup><br>
+<sup>Snowball aiming challenge</sup><br>
+<sup><a href="games/six-elves-one-snowball.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

@@ -8,7 +8,7 @@
 
 在边境村落长大，通过实战、施法和采集提升各项技能。
 
-**作者**: [Aether-bound](https://aether-bound.itch.io/aetherbound-demo)
+**作者**: [CeramicPawn](https://ceramicpawn.itch.io/aetherbound-demo)
 
 **启动方式**: 打开 itch.io，点击 Run game。
 
@@ -16,7 +16,7 @@
 
 **收录**: 2026-12-08
 
-[开玩](https://aether-bound.itch.io/aetherbound-demo)
+[开玩](https://ceramicpawn.itch.io/aetherbound-demo)
 
 ---
 
