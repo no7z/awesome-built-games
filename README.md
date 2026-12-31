@@ -4,176 +4,38 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>570</b> games · <b>11</b> genres</p>
+<p align="center"><b>573</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 78 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 148 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 141 · <a href="#genre-strategy">Strategy</a> 40 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 80 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 148 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 141 · <a href="#genre-strategy">Strategy</a> 41 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-30)
+## Today’s additions (2026-12-31)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://hotrocket93.itch.io/morbo"><img src="assets/thumbs/morbo.jpg" alt="MORBO" title="Play in browser" width="100%"></a><br>
-<b><a href="https://hotrocket93.itch.io/morbo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;MORBO&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://hotrocket93.itch.io/morbo">@hotrocket93</a></sup><br>
-<sup>First-person survival horror</sup><br>
-<sup><a href="games/morbo.md">Details</a></sup>
+<a href="https://almaty.talentless.studio/"><img src="assets/thumbs/almaty-3d.jpg" alt="Almaty 3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://almaty.talentless.studio/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Almaty 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Talentless-Studio/almaty-3d">@Talentless-Studio</a></sup><br>
+<sup>Open-world city exploration</sup><br>
+<sup><a href="https://github.com/Talentless-Studio/almaty-3d">Source</a> · <a href="games/almaty-3d.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/thumbs/sheep-spa.jpg" alt="Sheep Spa: Sheep Shearing" title="Play in browser" width="100%"></a><br>
-<b><a href="https://nervousmachine.itch.io/sheep-spa"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sheep Spa: Sheep Shearing&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://nervousmachine.itch.io/sheep-spa">@nervousmachine</a></sup><br>
-<sup>Cozy grooming simulation</sup><br>
-<sup><a href="games/sheep-spa.md">Details</a> · Claude Opus 5.6</sup>
+<a href="https://bikearoundnyc.com/"><img src="assets/thumbs/bike-around-nyc.jpg" alt="Ride a bike through New York" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bikearoundnyc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ride a bike through New York&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
+<sup>First-person city cycling</sup><br>
+<sup><a href="games/bike-around-nyc.md">Details</a> · Claude Opus 5.6</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/thumbs/capy-snow-crew.jpg" alt="Capy Snow Crew" title="Play in browser" width="100%"></a><br>
-<b><a href="https://forgie11.itch.io/capy-snow-crew"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Capy Snow Crew&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://forgie11.itch.io/capy-snow-crew">@forgie11</a></sup><br>
-<sup>Cozy snowy village building</sup><br>
-<sup><a href="games/capy-snow-crew.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://arzabjain.itch.io/aerofs"><img src="assets/thumbs/aero-flight-sim.jpg" alt="Aero Flight Sim" title="Play in browser" width="100%"></a><br>
-<b><a href="https://arzabjain.itch.io/aerofs"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Aero Flight Sim&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://arzabjain.itch.io/aerofs">@arzabjain</a></sup><br>
-<sup>3D flight simulation</sup><br>
-<sup><a href="games/aero-flight-sim.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/thumbs/pusher-mart.jpg" alt="Pusher Mart" title="Play in browser" width="100%"></a><br>
-<b><a href="https://zhoomgames.itch.io/pusher-mart"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Pusher Mart&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://zhoomgames.itch.io/pusher-mart">@zhoomgames</a></sup><br>
-<sup>Physics shop-management simulation</sup><br>
-<sup><a href="games/pusher-mart.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://crafterml.itch.io/snowball-lane"><img src="assets/thumbs/snowball-lane.jpg" alt="Snowball Lane" title="Play in browser" width="100%"></a><br>
-<b><a href="https://crafterml.itch.io/snowball-lane"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snowball Lane&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://crafterml.itch.io/snowball-lane">@crafterml</a></sup><br>
-<sup>Window chain-reaction puzzles</sup><br>
-<sup><a href="games/snowball-lane.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://blazet.itch.io/echo"><img src="assets/thumbs/echo-blazet.jpg" alt="Echo" title="Play in browser" width="100%"></a><br>
-<b><a href="https://blazet.itch.io/echo"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://blazet.itch.io/echo">@blazet</a></sup><br>
-<sup>Dialogue word-selection puzzle</sup><br>
-<sup><a href="games/echo-blazet.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://causal-games.itch.io/prayers-web"><img src="assets/thumbs/prayers-web.jpg" alt="Prayers — Web Edition" title="Play in browser" width="100%"></a><br>
-<b><a href="https://causal-games.itch.io/prayers-web"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Prayers — Web Edition&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://causal-games.itch.io/prayers-web">@causal-games</a></sup><br>
-<sup>Element merging and narrative choices</sup><br>
-<sup><a href="games/prayers-web.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://rileying.itch.io/neko-dango"><img src="assets/thumbs/neko-dango.jpg" alt="Neko Dango" title="Play in browser" width="100%"></a><br>
-<b><a href="https://rileying.itch.io/neko-dango"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Neko Dango&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://rileying.itch.io/neko-dango">@rileying</a></sup><br>
-<sup>Squishy cat merging puzzle</sup><br>
-<sup><a href="games/neko-dango.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/thumbs/the-frozen-tower.jpg" alt="The Frozen Tower" title="Play in browser" width="100%"></a><br>
-<b><a href="https://ppsoo.itch.io/the-frozen-tower"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Frozen Tower&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ppsoo.itch.io/the-frozen-tower">@ppsoo</a></sup><br>
-<sup>First-person ice platform adventure</sup><br>
-<sup><a href="games/the-frozen-tower.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://itsmatedev.itch.io/daydiver"><img src="assets/thumbs/daydiver.jpg" alt="DAYDIVER" title="Play in browser" width="100%"></a><br>
-<b><a href="https://itsmatedev.itch.io/daydiver"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;DAYDIVER&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://itsmatedev.itch.io/daydiver">@itsmatedev</a></sup><br>
-<sup>3D swinging superhero adventure</sup><br>
-<sup><a href="games/daydiver.md">Details</a> · Claude Opus 5.6</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://bryceao.itch.io/snow-post"><img src="assets/thumbs/snow-post.jpg" alt="Snow Post" title="Play in browser" width="100%"></a><br>
-<b><a href="https://bryceao.itch.io/snow-post"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Snow Post&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://bryceao.itch.io/snow-post">@bryceao</a></sup><br>
-<sup>Downhill gift collection</sup><br>
-<sup><a href="games/snow-post.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://enseim.itch.io/tarocalypse"><img src="assets/thumbs/tarocalypse.jpg" alt="Tarocalypse" title="Play in browser" width="100%"></a><br>
-<b><a href="https://enseim.itch.io/tarocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tarocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://enseim.itch.io/tarocalypse">@enseim</a></sup><br>
-<sup>Tarot-driven survival action</sup><br>
-<sup><a href="games/tarocalypse.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://neofito-corp.itch.io/portalamity"><img src="assets/thumbs/portalamity.jpg" alt="Portalamity" title="Play in browser" width="100%"></a><br>
-<b><a href="https://neofito-corp.itch.io/portalamity"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Portalamity&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://neofito-corp.itch.io/portalamity">@neofito-corp</a></sup><br>
-<sup>Hero-switching platformer</sup><br>
-<sup><a href="games/portalamity.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/thumbs/humbleworldtree.jpg" alt="HumbleWorldTree" title="Play in browser" width="100%"></a><br>
-<b><a href="https://thetra00.itch.io/humbleworldtree"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;HumbleWorldTree&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://thetra00.itch.io/humbleworldtree">@thetra00</a></sup><br>
-<sup>Physics deck-building construction</sup><br>
-<sup><a href="games/humbleworldtree.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/thumbs/contradiction-midnight-docket.jpg" alt="CONTRADICTION: Midnight Docket" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;CONTRADICTION: Midnight Docket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder">@sentencerecord</a></sup><br>
-<sup>Interrogation deckbuilder</sup><br>
-<sup><a href="games/contradiction-midnight-docket.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://donaldfe.itch.io/lunafab"><img src="assets/thumbs/lunafab.jpg" alt="LunaFab" title="Play in browser" width="100%"></a><br>
-<b><a href="https://donaldfe.itch.io/lunafab"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;LunaFab&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://donaldfe.itch.io/lunafab">@donaldfe</a></sup><br>
-<sup>Lunar factory logistics strategy</sup><br>
-<sup><a href="games/lunafab.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/thumbs/scandinavian-flick.jpg" alt="Scandinavian Flick" title="Play in browser" width="100%"></a><br>
-<b><a href="https://chippingaround.itch.io/scandinavian-flick"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Scandinavian Flick&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://chippingaround.itch.io/scandinavian-flick">@chippingaround</a></sup><br>
-<sup>3D rally time trial</sup><br>
-<sup><a href="games/scandinavian-flick.md">Details</a> · Claude Opus 5.6</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/thumbs/avalanche-eve.jpg" alt="Avalanche Eve" title="Play in browser" width="100%"></a><br>
-<b><a href="https://ccommi.itch.io/avalanche-eve"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Avalanche Eve&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ccommi.itch.io/avalanche-eve">@ccommi</a></sup><br>
-<sup>Snowboard race against a flood</sup><br>
-<sup><a href="games/avalanche-eve.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://looparcade.app/play/coaster-clash/"><img src="assets/thumbs/coaster-clash.jpg" alt="Coaster Clash" title="Play in browser" width="100%"></a><br>
-<b><a href="https://looparcade.app/play/coaster-clash/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Coaster Clash&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/no7z/awesome-built-games/issues/8">@no7z</a></sup><br>
-<sup>Tabletop physics flicking</sup><br>
-<sup><a href="games/coaster-clash.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://crimphardergames.itch.io/snoe"><img src="assets/thumbs/six-elves-one-snowball.jpg" alt="Six Elves: One Snowball" title="Play in browser" width="100%"></a><br>
-<b><a href="https://crimphardergames.itch.io/snoe"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Six Elves: One Snowball&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://crimphardergames.itch.io/snoe">@crimphardergames</a></sup><br>
-<sup>Snowball aiming challenge</sup><br>
-<sup><a href="games/six-elves-one-snowball.md">Details</a></sup>
+<a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="Second Crown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://looparcade.app/play/second-crown/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Second Crown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/48">@evorjh</a></sup><br>
+<sup>Real-time planetary strategy</sup><br>
+<sup><a href="games/second-crown.md">Details</a></sup>
 </td>
 </tr>
 </table>
@@ -616,7 +478,7 @@
 
 ## Simulation
 
-78 games
+80 games
 
 <table>
 <tr>
@@ -1216,6 +1078,23 @@
 <sup>Physics shop-management simulation</sup><br>
 <sup><a href="games/pusher-mart.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://almaty.talentless.studio/"><img src="assets/thumbs/almaty-3d.jpg" alt="Almaty 3D" title="Play in browser" width="100%"></a><br>
+<b><a href="https://almaty.talentless.studio/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Almaty 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/Talentless-Studio/almaty-3d">@Talentless-Studio</a></sup><br>
+<sup>Open-world city exploration</sup><br>
+<sup><a href="https://github.com/Talentless-Studio/almaty-3d">Source</a> · <a href="games/almaty-3d.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://bikearoundnyc.com/"><img src="assets/thumbs/bike-around-nyc.jpg" alt="Ride a bike through New York" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bikearoundnyc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ride a bike through New York&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
+<sup>First-person city cycling</sup><br>
+<sup><a href="games/bike-around-nyc.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -3555,7 +3434,7 @@
 
 ## Strategy
 
-40 games
+41 games
 
 <table>
 <tr>
@@ -3865,7 +3744,13 @@
 <sup>Lunar factory logistics strategy</sup><br>
 <sup><a href="games/lunafab.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="Second Crown" title="Play in browser" width="100%"></a><br>
+<b><a href="https://looparcade.app/play/second-crown/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Second Crown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/48">@evorjh</a></sup><br>
+<sup>Real-time planetary strategy</sup><br>
+<sup><a href="games/second-crown.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
