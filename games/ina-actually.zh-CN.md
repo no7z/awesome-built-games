@@ -10,7 +10,7 @@
 
 **作者**: [anunrndrn](https://anunrndrn.itch.io/ina-actually)
 
-**启动方式**: 打开 itch.io，点击 Run game。
+**启动方式**: 作者的 itch.io 页面在 2026 年 12 月 30、31 日均返回 404，暂未找到可确认的替代入口。
 
 **AI 使用**: itch.io 页面披露，代码、美术和文字有 AI 协助，未提模型。
 

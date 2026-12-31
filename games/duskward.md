@@ -28,7 +28,7 @@ Face the Cinder Warden one on one in a ring of fire and stone. Mix basic slashes
 
 **Added**: 2026-12-12
 
-[Play](https://duskward-3js.vercel.app/) · [Play link post](https://x.com/MohammedAshraf/status/2131528423965327467)
+[Play](https://playduskward.com/) · [Play link post](https://x.com/MohammedAshraf/status/2131528423965327467)
 
 ---
 

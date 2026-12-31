@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>573</b> games · <b>11</b> genres</p>
+<p align="center"><b>579</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 80 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 148 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 141 · <a href="#genre-strategy">Strategy</a> 41 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 81 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 151 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 143 · <a href="#genre-strategy">Strategy</a> 41 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -29,6 +29,52 @@
 <sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
 <sup>First-person city cycling</sup><br>
 <sup><a href="games/bike-around-nyc.md">Details</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="Don&#x27;t Touch the Diorama" title="Play in browser" width="100%"></a><br>
+<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Don&#x27;t Touch the Diorama&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
+<sup>Interactive comedy</sup><br>
+<sup><a href="games/dont-touch-the-diorama.md">Details</a> · GLM 5.3 +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="Tomorrow&#x27;s Lantern" title="Play in browser" width="100%"></a><br>
+<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tomorrow&#x27;s Lantern&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
+<sup>Grid puzzle</sup><br>
+<sup><a href="games/tomorrows-lantern.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="Borrowed Noon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Borrowed Noon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
+<sup>Mirror puzzle</sup><br>
+<sup><a href="games/borrowed-noon.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="Dew Desk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Desk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
+<sup>Irrigation puzzle</sup><br>
+<sup><a href="games/dew-desk.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="Beeline Challenge" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Beeline Challenge&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
+<sup>Turn-based climbing</sup><br>
+<sup><a href="games/beeline-challenge.md">Details</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="What is in the next room?" title="Play in browser" width="100%"></a><br>
+<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;What is in the next room?&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
+<sup>Branching dungeon action</sup><br>
+<sup><a href="games/what-is-in-the-next-room.md">Details</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="Second Crown" title="Play in browser" width="100%"></a><br>
@@ -478,7 +524,7 @@
 
 ## Simulation
 
-80 games
+81 games
 
 <table>
 <tr>
@@ -773,8 +819,8 @@
 <sup><a href="games/metro-paris.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="Play in browser" width="100%"></a><br>
-<b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://www.playsummitvalley.com/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="Play in browser" width="100%"></a><br>
+<b><a href="https://www.playsummitvalley.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/nateliason/status/2131740942574973122">@nateliason</a></sup><br>
 <sup>Ski resort tycoon</sup><br>
 <sup><a href="games/summit-valley.md">Details</a> · GPT-6.3 Astra</sup>
@@ -1094,7 +1140,13 @@
 <sup>First-person city cycling</sup><br>
 <sup><a href="games/bike-around-nyc.md">Details</a> · Claude Opus 5.6</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="Don&#x27;t Touch the Diorama" title="Play in browser" width="100%"></a><br>
+<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Don&#x27;t Touch the Diorama&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
+<sup>Interactive comedy</sup><br>
+<sup><a href="games/dont-touch-the-diorama.md">Details</a> · GLM 5.3 +1</sup>
+</td>
 </tr>
 </table>
 
@@ -1102,7 +1154,7 @@
 
 ## Adventure & puzzles
 
-148 games
+151 games
 
 <table>
 <tr>
@@ -1392,7 +1444,7 @@
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5174520/"><img src="assets/thumbs/already-recorded-the-statement.jpg" alt="Already Recorded The Statement Demo" title="On Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5174520/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Already Recorded The Statement Demo&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@Blueconia-o4f">@Blueconia-o4f</a></sup><br>
+<sup>by <a href="https://x.com/Blueconia2">@Blueconia2</a></sup><br>
 <sup>Digital-evidence investigation</sup><br>
 <sup><a href="games/already-recorded-the-statement.md">Details</a></sup>
 </td>
@@ -1581,8 +1633,8 @@
 <sup><a href="games/whisker-bay.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="Play in browser" width="100%"></a><br>
-<b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://playkoharu.online/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="Play in browser" width="100%"></a><br>
+<b><a href="https://playkoharu.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
 <sup>Cozy village exploration</sup><br>
 <sup><a href="games/koharu-village.md">Details</a> · GPT-6.3 Astra</sup>
@@ -1650,8 +1702,8 @@
 <sup><a href="games/hampi-1520.md">Details</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://dannyhand.us/lettersphere/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="Play in browser" width="100%"></a><br>
-<b><a href="https://dannyhand.us/lettersphere/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://lettersphere.net/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lettersphere.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/dannyhand/Lettersphere">@dannyhand</a></sup><br>
 <sup>Word crossword puzzle</sup><br>
 <sup><a href="https://github.com/dannyhand/Lettersphere">Source</a> · <a href="games/lettersphere.md">Details</a> · Claude</sup>
@@ -2240,6 +2292,29 @@
 <sup>First-person ice platform adventure</sup><br>
 <sup><a href="games/the-frozen-tower.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="Tomorrow&#x27;s Lantern" title="Play in browser" width="100%"></a><br>
+<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tomorrow&#x27;s Lantern&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
+<sup>Grid puzzle</sup><br>
+<sup><a href="games/tomorrows-lantern.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="Borrowed Noon" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Borrowed Noon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
+<sup>Mirror puzzle</sup><br>
+<sup><a href="games/borrowed-noon.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="Dew Desk" title="Play in browser" width="100%"></a><br>
+<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Desk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
+<sup>Irrigation puzzle</sup><br>
+<sup><a href="games/dew-desk.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2344,7 +2419,7 @@
 
 ## Action
 
-141 games
+143 games
 
 <table>
 <tr>
@@ -2908,8 +2983,8 @@
 <sup><a href="games/bone-corridor.md">Details</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="Play in browser" width="100%"></a><br>
-<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://playduskward.com/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="Play in browser" width="100%"></a><br>
+<b><a href="https://playduskward.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
 <sup>3D boss fight</sup><br>
 <sup><a href="games/duskward.md">Details</a> · GPT-6.3 Astra</sup>
@@ -3427,6 +3502,23 @@
 <sup>Hero-switching platformer</sup><br>
 <sup><a href="games/portalamity.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="Beeline Challenge" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Beeline Challenge&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
+<sup>Turn-based climbing</sup><br>
+<sup><a href="games/beeline-challenge.md">Details</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="What is in the next room?" title="Play in browser" width="100%"></a><br>
+<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;What is in the next room?&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
+<sup>Branching dungeon action</sup><br>
+<sup><a href="games/what-is-in-the-next-room.md">Details</a> · Fable 5.2 +1</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 

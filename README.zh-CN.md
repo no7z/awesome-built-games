@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>573</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>579</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 80 · <a href="#genre-adventure">冒险与解谜</a> 148 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 141 · <a href="#genre-strategy">策略游戏</a> 41 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 81 · <a href="#genre-adventure">冒险与解谜</a> 151 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 143 · <a href="#genre-strategy">策略游戏</a> 41 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -29,6 +29,52 @@
 <sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
 <sup>第一人称城市骑行</sup><br>
 <sup><a href="games/bike-around-nyc.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="别碰微缩景观" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;别碰微缩景观&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
+<sup>互动喜剧</sup><br>
+<sup><a href="games/dont-touch-the-diorama.zh-CN.md">详情</a> · GLM 5.3 +1</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="明日提灯" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;明日提灯&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
+<sup>格子解谜</sup><br>
+<sup><a href="games/tomorrows-lantern.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="借来的正午" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;借来的正午&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
+<sup>镜面解谜</sup><br>
+<sup><a href="games/borrowed-noon.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="露水调度台" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露水调度台&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
+<sup>引水解谜</sup><br>
+<sup><a href="games/dew-desk.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="蜜蜂跃迁" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蜜蜂跃迁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
+<sup>回合制攀跳</sup><br>
+<sup><a href="games/beeline-challenge.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="隔壁房间有什么？" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;隔壁房间有什么？&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
+<sup>分支地牢动作</sup><br>
+<sup><a href="games/what-is-in-the-next-room.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="第二王冠" title="浏览器直接玩" width="100%"></a><br>
@@ -478,7 +524,7 @@
 
 ## 模拟游戏
 
-80 款游戏
+81 款游戏
 
 <table>
 <tr>
@@ -773,8 +819,8 @@
 <sup><a href="games/metro-paris.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://summit-valley.vercel.app/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://summit-valley.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://www.playsummitvalley.com/"><img src="assets/thumbs/summit-valley.jpg" alt="Summit Valley" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://www.playsummitvalley.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Summit Valley&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/nateliason/status/2131740942574973122">@nateliason</a></sup><br>
 <sup>滑雪场经营</sup><br>
 <sup><a href="games/summit-valley.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
@@ -1094,7 +1140,13 @@
 <sup>第一人称城市骑行</sup><br>
 <sup><a href="games/bike-around-nyc.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="别碰微缩景观" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;别碰微缩景观&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
+<sup>互动喜剧</sup><br>
+<sup><a href="games/dont-touch-the-diorama.zh-CN.md">详情</a> · GLM 5.3 +1</sup>
+</td>
 </tr>
 </table>
 
@@ -1102,7 +1154,7 @@
 
 ## 冒险与解谜
 
-148 款游戏
+151 款游戏
 
 <table>
 <tr>
@@ -1392,7 +1444,7 @@
 <td width="33%" valign="top">
 <a href="https://store.steampowered.com/app/5174520/"><img src="assets/thumbs/already-recorded-the-statement.jpg" alt="Already Recorded The Statement 试玩版" title="Steam" width="100%"></a><br>
 <b><a href="https://store.steampowered.com/app/5174520/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Already Recorded The Statement 试玩版&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://www.youtube.com/@Blueconia-o4f">@Blueconia-o4f</a></sup><br>
+<sup>by <a href="https://x.com/Blueconia2">@Blueconia2</a></sup><br>
 <sup>数字证据调查</sup><br>
 <sup><a href="games/already-recorded-the-statement.zh-CN.md">详情</a></sup>
 </td>
@@ -1581,8 +1633,8 @@
 <sup><a href="games/whisker-bay.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://koharu-village.pages.dev/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://koharu-village.pages.dev/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://playkoharu.online/"><img src="assets/thumbs/koharu-village.jpg" alt="Koharu Village" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://playkoharu.online/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Koharu Village&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/paarangatrai/status/2131496015996019057">@paarangatrai</a></sup><br>
 <sup>休闲村庄探索</sup><br>
 <sup><a href="games/koharu-village.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
@@ -1650,8 +1702,8 @@
 <sup><a href="games/hampi-1520.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://dannyhand.us/lettersphere/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://dannyhand.us/lettersphere/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://lettersphere.net/"><img src="assets/thumbs/lettersphere.jpg" alt="Lettersphere" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lettersphere.net/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lettersphere&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/dannyhand/Lettersphere">@dannyhand</a></sup><br>
 <sup>填字拼词</sup><br>
 <sup><a href="https://github.com/dannyhand/Lettersphere">源码</a> · <a href="games/lettersphere.zh-CN.md">详情</a> · Claude</sup>
@@ -2240,6 +2292,29 @@
 <sup>第一人称冰塔跳跃解谜</sup><br>
 <sup><a href="games/the-frozen-tower.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="明日提灯" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;明日提灯&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
+<sup>格子解谜</sup><br>
+<sup><a href="games/tomorrows-lantern.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="借来的正午" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;借来的正午&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
+<sup>镜面解谜</sup><br>
+<sup><a href="games/borrowed-noon.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="露水调度台" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露水调度台&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
+<sup>引水解谜</sup><br>
+<sup><a href="games/dew-desk.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -2344,7 +2419,7 @@
 
 ## 动作游戏
 
-141 款游戏
+143 款游戏
 
 <table>
 <tr>
@@ -2908,8 +2983,8 @@
 <sup><a href="games/bone-corridor.zh-CN.md">详情</a> · Opus 5.5</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://duskward-3js.vercel.app/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://duskward-3js.vercel.app/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://playduskward.com/"><img src="assets/thumbs/duskward.jpg" alt="Duskward · Cinder Warden" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://playduskward.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Duskward · Cinder Warden&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/MohammedAshraf/status/2131510340601233874">@MohammedAshraf</a></sup><br>
 <sup>3D Boss 战</sup><br>
 <sup><a href="games/duskward.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
@@ -3427,6 +3502,23 @@
 <sup>角色切换平台动作</sup><br>
 <sup><a href="games/portalamity.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="蜜蜂跃迁" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蜜蜂跃迁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
+<sup>回合制攀跳</sup><br>
+<sup><a href="games/beeline-challenge.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="隔壁房间有什么？" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;隔壁房间有什么？&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
+<sup>分支地牢动作</sup><br>
+<sup><a href="games/what-is-in-the-next-room.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 

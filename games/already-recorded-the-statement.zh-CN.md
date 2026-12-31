@@ -8,7 +8,7 @@
 
 比对消息、社交帖子与日历记录，回答调查员的问题并决定责任归属。
 
-**作者**: [Blue conia](https://www.youtube.com/@Blueconia-o4f)
+**作者**: [Blue conia](https://x.com/Blueconia2)
 
 **平台**: Windows（Steam）
 

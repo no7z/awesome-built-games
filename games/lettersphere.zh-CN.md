@@ -28,7 +28,7 @@
 
 **收录**: 2026-12-13
 
-[开玩](https://dannyhand.us/lettersphere/) · [源码](https://github.com/dannyhand/Lettersphere)
+[开玩](https://lettersphere.net/) · [源码](https://github.com/dannyhand/Lettersphere)
 
 ---
 

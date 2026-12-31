@@ -8,7 +8,7 @@
 
 Cross-reference messages, social posts and calendar entries to answer an investigator and decide who takes responsibility.
 
-**Creator**: [Blue conia](https://www.youtube.com/@Blueconia-o4f)
+**Creator**: [Blue conia](https://x.com/Blueconia2)
 
 **Platform**: Windows (Steam)
 

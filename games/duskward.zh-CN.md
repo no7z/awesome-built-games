@@ -28,7 +28,7 @@
 
 **收录**: 2026-12-12
 
-[开玩](https://duskward-3js.vercel.app/) · [试玩链接帖](https://x.com/MohammedAshraf/status/2131528423965327467)
+[开玩](https://playduskward.com/) · [试玩链接帖](https://x.com/MohammedAshraf/status/2131528423965327467)
 
 ---
 

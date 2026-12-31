@@ -26,7 +26,7 @@ Lay out ski runs and lifts across a mountain, then watch individual skiers, each
 
 **Added**: 2026-12-13
 
-[Play](https://summit-valley.vercel.app/)
+[Play](https://www.playsummitvalley.com/)
 
 ---
 

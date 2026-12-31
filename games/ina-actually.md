@@ -10,7 +10,7 @@ Spend a week with Ina in Bangalore and turn her to-do list into rhythm, escape a
 
 **Creator**: [anunrndrn](https://anunrndrn.itch.io/ina-actually)
 
-**Run**: Open itch.io and select Run game.
+**Run**: The creator’s itch.io page returned 404 on December 30 and 31, 2026. No replacement link is confirmed.
 
 **AI use**: The itch.io page discloses AI assistance with code, art and writing; no models are named.
 

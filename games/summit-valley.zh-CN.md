@@ -26,7 +26,7 @@
 
 **收录**: 2026-12-13
 
-[开玩](https://summit-valley.vercel.app/)
+[开玩](https://www.playsummitvalley.com/)
 
 ---
 

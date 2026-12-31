@@ -24,7 +24,7 @@ Wander a small riverside village and complete five gentle tasks in any order, su
 
 **Added**: 2026-12-12
 
-[Play](https://koharu-village.pages.dev/)
+[Play](https://playkoharu.online/)
 
 ---
 

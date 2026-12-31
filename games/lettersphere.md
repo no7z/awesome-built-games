@@ -28,7 +28,7 @@ Swipe across a wheel of letters to spell words, and each valid word drops into i
 
 **Added**: 2026-12-13
 
-[Play](https://dannyhand.us/lettersphere/) · [Source](https://github.com/dannyhand/Lettersphere)
+[Play](https://lettersphere.net/) · [Source](https://github.com/dannyhand/Lettersphere)
 
 ---
 

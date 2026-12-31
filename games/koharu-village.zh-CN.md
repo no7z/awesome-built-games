@@ -24,7 +24,7 @@
 
 **收录**: 2026-12-12
 
-[开玩](https://koharu-village.pages.dev/)
+[开玩](https://playkoharu.online/)
 
 ---
 
