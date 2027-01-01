@@ -30,7 +30,7 @@
 
 **收录**: 2026-12-19
 
-[开玩](https://numan-ak.github.io/paket/) · [源码](https://github.com/numan-ak/paket)
+[开玩](https://numanak.com/paket/) · [源码](https://github.com/numan-ak/paket)
 
 ---
 

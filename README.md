@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>586</b> games · <b>11</b> genres</p>
+<p align="center"><b>593</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 81 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 155 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 144 · <a href="#genre-strategy">Strategy</a> 43 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 82 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 156 · <a href="#genre-incremental">Idle &amp; incremental</a> 12 · <a href="#genre-action">Action</a> 147 · <a href="#genre-strategy">Strategy</a> 44 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -16,6 +16,13 @@
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://amaloasis.itch.io/amal"><img src="assets/thumbs/amal.jpg" alt="Amal" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amaloasis.itch.io/amal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Amal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://amaloasis.itch.io/amal">@amaloasis</a></sup><br>
+<sup>Oasis exploration</sup><br>
+<sup><a href="games/amal.md">Details</a></sup>
+</td>
 <td width="33%" valign="top">
 <a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="Sketchy Deputy" title="Play in browser" width="100%"></a><br>
 <b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sketchy Deputy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -30,6 +37,8 @@
 <sup>Time-loop puzzle</sup><br>
 <sup><a href="games/echoes-of-ten.md">Details</a></sup>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="Tenfold Glow" title="Play in browser" width="100%"></a><br>
 <b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tenfold Glow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -37,8 +46,6 @@
 <sup>Timed path puzzle</sup><br>
 <sup><a href="games/tenfold-glow.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="Tofu Escape" title="Play in browser" width="100%"></a><br>
 <b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tofu Escape&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -47,11 +54,50 @@
 <sup><a href="games/tofu-escape.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://torenzitch.itch.io/vantage"><img src="assets/thumbs/vantage.jpg" alt="Vantage" title="Play in browser" width="100%"></a><br>
+<b><a href="https://torenzitch.itch.io/vantage"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vantage&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://torenzitch.itch.io/vantage">@torenzitch</a></sup><br>
+<sup>Perspective puzzle</sup><br>
+<sup><a href="games/vantage.md">Details</a> · Claude</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/thumbs/the-last-queue.jpg" alt="The Last Queue" title="Play in browser" width="100%"></a><br>
+<b><a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Queue&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://indiebreaker.itch.io/the-last-queue">@indiebreaker</a></sup><br>
+<sup>Bureaucracy satire</sup><br>
+<sup><a href="games/the-last-queue.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
 <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="Lumi and the Pocket Planets" title="Play in browser" width="100%"></a><br>
 <b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumi and the Pocket Planets&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
 <sup>Orbital platformer</sup><br>
 <sup><a href="games/lumi-and-the-pocket-planets.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/thumbs/swingborn-arena.jpg" alt="Swingborn Arena" title="Play in browser" width="100%"></a><br>
+<b><a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Swingborn Arena&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://knutgames.itch.io/swingborn-arena">@knutgames</a></sup><br>
+<sup>Charge attacks</sup><br>
+<sup><a href="games/swingborn-arena.md">Details</a> · Claude</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/thumbs/a-million-skeletons.jpg" alt="A Million Skeletons" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Million Skeletons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://amillionskeletons.itch.io/a-million-skeletons">@amillionskeletons</a></sup><br>
+<sup>Horde clearing</sup><br>
+<sup><a href="games/a-million-skeletons.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/thumbs/deco-dialect.jpg" alt="Deco Dialect" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deco Dialect&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sh4rkdev.itch.io/deco-dialect">@sh4rkdev</a></sup><br>
+<sup>Word party game</sup><br>
+<sup><a href="games/deco-dialect.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
 <a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! Gunjin Shogi" title="Play in browser" width="100%"></a><br>
@@ -69,7 +115,13 @@
 <sup>Two-lane MOBA</sup><br>
 <sup><a href="games/splitpush-io.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/thumbs/nine-wagons.jpg" alt="Nine Wagons" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nine Wagons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ninewagons.itch.io/nine-wagons">@ninewagons</a></sup><br>
+<sup>Caravan strategy</sup><br>
+<sup><a href="games/nine-wagons.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -512,7 +564,7 @@
 
 ## Simulation
 
-81 games
+82 games
 
 <table>
 <tr>
@@ -1136,13 +1188,24 @@
 <sup><a href="games/dont-touch-the-diorama.md">Details</a> · GLM 5.3 +1</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://amaloasis.itch.io/amal"><img src="assets/thumbs/amal.jpg" alt="Amal" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amaloasis.itch.io/amal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Amal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://amaloasis.itch.io/amal">@amaloasis</a></sup><br>
+<sup>Oasis exploration</sup><br>
+<sup><a href="games/amal.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-adventure"></a>
 
 ## Adventure & puzzles
 
-155 games
+156 games
 
 <table>
 <tr>
@@ -1874,8 +1937,8 @@
 <sup><a href="https://github.com/wikimcodes/athena-ancient-athens">Source</a> · <a href="games/athena-ancient-athens.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://numan-ak.github.io/paket/"><img src="assets/thumbs/paket-firewall-escape.jpg" alt="Paket" title="Play in browser" width="100%"></a><br>
-<b><a href="https://numan-ak.github.io/paket/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://numanak.com/paket/"><img src="assets/thumbs/paket-firewall-escape.jpg" alt="Paket" title="Play in browser" width="100%"></a><br>
+<b><a href="https://numanak.com/paket/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Paket&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://github.com/numan-ak/paket">@numan-ak</a></sup><br>
 <sup>Precision dodge puzzle</sup><br>
 <sup><a href="https://github.com/numan-ak/paket">Source</a> · <a href="games/paket-firewall-escape.md">Details</a> · Opus 5.5</sup>
@@ -2333,7 +2396,13 @@
 <sup>Transformation puzzle</sup><br>
 <sup><a href="games/tofu-escape.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://torenzitch.itch.io/vantage"><img src="assets/thumbs/vantage.jpg" alt="Vantage" title="Play in browser" width="100%"></a><br>
+<b><a href="https://torenzitch.itch.io/vantage"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vantage&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://torenzitch.itch.io/vantage">@torenzitch</a></sup><br>
+<sup>Perspective puzzle</sup><br>
+<sup><a href="games/vantage.md">Details</a> · Claude</sup>
+</td>
 </tr>
 </table>
 
@@ -2341,7 +2410,7 @@
 
 ## Idle & incremental
 
-11 games
+12 games
 
 <table>
 <tr>
@@ -2428,7 +2497,13 @@
 <sup>Incremental castle defence</sup><br>
 <sup><a href="games/deadgate.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/thumbs/the-last-queue.jpg" alt="The Last Queue" title="Play in browser" width="100%"></a><br>
+<b><a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Queue&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://indiebreaker.itch.io/the-last-queue">@indiebreaker</a></sup><br>
+<sup>Bureaucracy satire</sup><br>
+<sup><a href="games/the-last-queue.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -2436,7 +2511,7 @@
 
 ## Action
 
-144 games
+147 games
 
 <table>
 <tr>
@@ -3076,8 +3151,8 @@
 <sup><a href="games/died-here-shifting-hall.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="Play in browser" width="100%"></a><br>
-<b><a href="https://tomastech.github.io/starlight-sleigh/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://starlight-sleigh.tomas.tech/"><img src="assets/thumbs/starlight-sleigh.jpg" alt="Starlight Sleigh" title="Play in browser" width="100%"></a><br>
+<b><a href="https://starlight-sleigh.tomas.tech/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Starlight Sleigh&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://x.com/tomastech_/status/2132379825801441613">@tomastech_</a></sup><br>
 <sup>Christmas flying arcade</sup><br>
 <sup><a href="https://github.com/tomastech/starlight-sleigh">Source</a> · <a href="games/starlight-sleigh.md">Details</a> · GPT-6.3 Astra</sup>
@@ -3543,13 +3618,36 @@
 <sup><a href="games/lumi-and-the-pocket-planets.md">Details</a></sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/thumbs/swingborn-arena.jpg" alt="Swingborn Arena" title="Play in browser" width="100%"></a><br>
+<b><a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Swingborn Arena&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://knutgames.itch.io/swingborn-arena">@knutgames</a></sup><br>
+<sup>Charge attacks</sup><br>
+<sup><a href="games/swingborn-arena.md">Details</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/thumbs/a-million-skeletons.jpg" alt="A Million Skeletons" title="Play in browser" width="100%"></a><br>
+<b><a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Million Skeletons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://amillionskeletons.itch.io/a-million-skeletons">@amillionskeletons</a></sup><br>
+<sup>Horde clearing</sup><br>
+<sup><a href="games/a-million-skeletons.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/thumbs/deco-dialect.jpg" alt="Deco Dialect" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deco Dialect&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sh4rkdev.itch.io/deco-dialect">@sh4rkdev</a></sup><br>
+<sup>Word party game</sup><br>
+<sup><a href="games/deco-dialect.md">Details</a></sup>
+</td>
+</tr>
 </table>
 
 <a id="genre-strategy"></a>
 
 ## Strategy
 
-43 games
+44 games
 
 <table>
 <tr>
@@ -3882,7 +3980,13 @@
 <sup>Two-lane MOBA</sup><br>
 <sup><a href="games/splitpush-io.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/thumbs/nine-wagons.jpg" alt="Nine Wagons" title="Play in browser" width="100%"></a><br>
+<b><a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nine Wagons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://ninewagons.itch.io/nine-wagons">@ninewagons</a></sup><br>
+<sup>Caravan strategy</sup><br>
+<sup><a href="games/nine-wagons.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4413,11 +4517,11 @@
 <sup><a href="games/i-will-not-worship-rpg.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="I Woke Up in a Strange World as the Bearer of the Apocalypse" title="Play in browser" width="100%"></a><br>
-<b><a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Woke Up in a Strange World as the Bearer of the Apocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://badwolf2029.itch.io/bearer-of-the-apocalypse">@badwolf2029</a></sup><br>
+<a href="https://bad-wolf-ai.itch.io/bearer-of-the-apocalypse"><img src="assets/thumbs/bearer-of-the-apocalypse.jpg" alt="I Woke Up in a Strange World as the Bearer of the Apocalypse" title="Play in browser" width="100%"></a><br>
+<b><a href="https://bad-wolf-ai.itch.io/bearer-of-the-apocalypse"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;I Woke Up in a Strange World as the Bearer of the Apocalypse&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://bad-wolf-ai.itch.io/bearer-of-the-apocalypse">@bad-wolf-ai</a></sup><br>
 <sup>Rune-drawing first-person fantasy RPG</sup><br>
-<sup><a href="games/bearer-of-the-apocalypse.md">Details</a></sup>
+<sup><a href="games/bearer-of-the-apocalypse.md">Details</a> · Opus 5.5 +1</sup>
 </td>
 </tr>
 <tr>

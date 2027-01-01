@@ -26,7 +26,7 @@ Tap to keep Santa’s sleigh aloft and thread it through gaps in candy arches, i
 
 **Added**: 2026-12-14
 
-[Play](https://tomastech.github.io/starlight-sleigh/) · [Source](https://github.com/tomastech/starlight-sleigh)
+[Play](https://starlight-sleigh.tomas.tech/) · [Source](https://github.com/tomastech/starlight-sleigh)
 
 ---
 

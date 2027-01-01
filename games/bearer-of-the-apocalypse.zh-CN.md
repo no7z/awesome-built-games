@@ -10,7 +10,7 @@
 
 一笔画出符文；作者称本地训练模型会评估图形、影响法术强度。探索村庄与巢穴，选择影响人物关系和持续的世界变化。从遗失书页学习更多法术。
 
-**作者**: [Bad Wolf AI](https://badwolf2029.itch.io/bearer-of-the-apocalypse)
+**作者**: [Bad Wolf AI](https://bad-wolf-ai.itch.io/bearer-of-the-apocalypse)
 
 **启动方式**: 点击 Run game；绘制符文施法。作者说明支持电脑、手机和平板。
 
@@ -20,11 +20,13 @@
 
 **玩家**: 单人
 
-**AI 使用**: 作者披露 Claude 编写代码、工具与文字，并描述本地训练的符文识别及敌人行为模型。
+**AI 使用**: 作者披露用 Claude Code 中的 Opus 5.5 和 5.6 设计游戏、编程、开发工具和撰写文本，用 GPT Image 2 与 Dreamora 5.0 Pro 制作美术。
+
+**开发模型**: Opus 5.5、Opus 5.6、GPT Image 2、Dreamora 5.0 Pro
 
 **收录**: 2026-12-27
 
-[开玩](https://badwolf2029.itch.io/bearer-of-the-apocalypse)
+[开玩](https://bad-wolf-ai.itch.io/bearer-of-the-apocalypse)
 
 ---
 

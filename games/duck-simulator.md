@@ -12,7 +12,7 @@ Paddle around a pond as a small white duck, searching for five golden feathers. 
 
 **Creator**: [validatedev (@validatedev)](https://x.com/validatedev/status/2131542126462751098)
 
-**Run**: Open the game in a browser.
+**Run**: This link returned 404 on December 31, 2026 and January 1, 2027. No replacement has been confirmed.
 
 **Price**: Free
 

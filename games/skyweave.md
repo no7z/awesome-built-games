@@ -12,7 +12,7 @@ Two dragons fly together and a single touch changes how they weave, so you threa
 
 **Creator**: [Chris Wormall (@ChrisWormall)](https://x.com/ChrisWormall/status/2132037393645511046)
 
-**Run**: Open the game in a browser; a single touch controls both dragons.
+**Run**: This link returned 404 on December 31, 2026 and January 1, 2027. No replacement has been confirmed.
 
 **Controls**: Touch · Playable on phones
 

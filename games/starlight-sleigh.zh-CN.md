@@ -26,7 +26,7 @@
 
 **收录**: 2026-12-14
 
-[开玩](https://tomastech.github.io/starlight-sleigh/) · [源码](https://github.com/tomastech/starlight-sleigh)
+[开玩](https://starlight-sleigh.tomas.tech/) · [源码](https://github.com/tomastech/starlight-sleigh)
 
 ---
 

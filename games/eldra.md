@@ -12,7 +12,7 @@ Hold the wall of a sacred forest as enemies push down four paths. Two modes let 
 
 **Creator**: [andrés (@wetbaes)](https://x.com/wetbaes/status/2131921273370366258)
 
-**Run**: Open the game in a desktop browser. The interface is in Spanish.
+**Run**: This link returned 404 on December 31, 2026 and January 1, 2027. No replacement has been confirmed.
 
 **Controls**: Keyboard, mouse · Desktop only
 

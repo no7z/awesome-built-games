@@ -30,7 +30,7 @@ Each level is a small maze patrolled by moving scanners, lasers and gates; you s
 
 **Added**: 2026-12-19
 
-[Play](https://numan-ak.github.io/paket/) · [Source](https://github.com/numan-ak/paket)
+[Play](https://numanak.com/paket/) · [Source](https://github.com/numan-ak/paket)
 
 ---
 
