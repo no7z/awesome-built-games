@@ -4,85 +4,73 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>579</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>586</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 81 · <a href="#genre-adventure">冒险与解谜</a> 151 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 143 · <a href="#genre-strategy">策略游戏</a> 41 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 81 · <a href="#genre-adventure">冒险与解谜</a> 155 · <a href="#genre-incremental">放置与增量</a> 11 · <a href="#genre-action">动作游戏</a> 144 · <a href="#genre-strategy">策略游戏</a> 43 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2026-12-31）
+## 今日更新（2027-01-01）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://almaty.talentless.studio/"><img src="assets/thumbs/almaty-3d.jpg" alt="阿拉木图3D" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://almaty.talentless.studio/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;阿拉木图3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Talentless-Studio/almaty-3d">@Talentless-Studio</a></sup><br>
-<sup>开放城市探索</sup><br>
-<sup><a href="https://github.com/Talentless-Studio/almaty-3d">源码</a> · <a href="games/almaty-3d.zh-CN.md">详情</a></sup>
+<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="速写警长" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;速写警长&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
+<sup>记忆绘画</sup><br>
+<sup><a href="games/sketchy-deputy.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://bikearoundnyc.com/"><img src="assets/thumbs/bike-around-nyc.jpg" alt="骑行纽约" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://bikearoundnyc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;骑行纽约&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
-<sup>第一人称城市骑行</sup><br>
-<sup><a href="games/bike-around-nyc.zh-CN.md">详情</a> · Claude Opus 5.6</sup>
+<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="十秒回声" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒回声&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
+<sup>时间循环解谜</sup><br>
+<sup><a href="games/echoes-of-ten.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="别碰微缩景观" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;别碰微缩景观&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
-<sup>互动喜剧</sup><br>
-<sup><a href="games/dont-touch-the-diorama.zh-CN.md">详情</a> · GLM 5.3 +1</sup>
+<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="十秒花火" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒花火&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
+<sup>限时路线解谜</sup><br>
+<sup><a href="games/tenfold-glow.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="明日提灯" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;明日提灯&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
-<sup>格子解谜</sup><br>
-<sup><a href="games/tomorrows-lantern.zh-CN.md">详情</a></sup>
+<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="豆腐大逃脱" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;豆腐大逃脱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
+<sup>变形解谜</sup><br>
+<sup><a href="games/tofu-escape.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="借来的正午" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;借来的正午&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
-<sup>镜面解谜</sup><br>
-<sup><a href="games/borrowed-noon.zh-CN.md">详情</a></sup>
+<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="露米与口袋星球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露米与口袋星球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
+<sup>环星平台跳跃</sup><br>
+<sup><a href="games/lumi-and-the-pocket-planets.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="露水调度台" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露水调度台&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
-<sup>引水解谜</sup><br>
-<sup><a href="games/dew-desk.zh-CN.md">详情</a></sup>
+<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! 军人将棋" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! 军人将棋&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
+<sup>暗棋策略</sup><br>
+<sup><a href="games/ei.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="蜜蜂跃迁" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蜜蜂跃迁&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
-<sup>回合制攀跳</sup><br>
-<sup><a href="games/beeline-challenge.zh-CN.md">详情</a> · Claude</sup>
+<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="双线突围" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;双线突围&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
+<sup>双线竞技</sup><br>
+<sup><a href="games/splitpush-io.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="隔壁房间有什么？" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;隔壁房间有什么？&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
-<sup>分支地牢动作</sup><br>
-<sup><a href="games/what-is-in-the-next-room.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="第二王冠" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://looparcade.app/play/second-crown/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;第二王冠&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/48">@evorjh</a></sup><br>
-<sup>实时行星策略</sup><br>
-<sup><a href="games/second-crown.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1154,7 +1142,7 @@
 
 ## 冒险与解谜
 
-151 款游戏
+155 款游戏
 
 <table>
 <tr>
@@ -2315,7 +2303,36 @@
 <sup>引水解谜</sup><br>
 <sup><a href="games/dew-desk.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="速写警长" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;速写警长&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
+<sup>记忆绘画</sup><br>
+<sup><a href="games/sketchy-deputy.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="十秒回声" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒回声&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
+<sup>时间循环解谜</sup><br>
+<sup><a href="games/echoes-of-ten.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="十秒花火" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒花火&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
+<sup>限时路线解谜</sup><br>
+<sup><a href="games/tenfold-glow.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="豆腐大逃脱" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;豆腐大逃脱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
+<sup>变形解谜</sup><br>
+<sup><a href="games/tofu-escape.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2419,7 +2436,7 @@
 
 ## 动作游戏
 
-143 款游戏
+144 款游戏
 
 <table>
 <tr>
@@ -3518,7 +3535,13 @@
 <sup>分支地牢动作</sup><br>
 <sup><a href="games/what-is-in-the-next-room.zh-CN.md">详情</a> · Fable 5.2 +1</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="露米与口袋星球" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露米与口袋星球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
+<sup>环星平台跳跃</sup><br>
+<sup><a href="games/lumi-and-the-pocket-planets.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3526,7 +3549,7 @@
 
 ## 策略游戏
 
-41 款游戏
+43 款游戏
 
 <table>
 <tr>
@@ -3843,6 +3866,23 @@
 <sup>实时行星策略</sup><br>
 <sup><a href="games/second-crown.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! 军人将棋" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! 军人将棋&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
+<sup>暗棋策略</sup><br>
+<sup><a href="games/ei.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="双线突围" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;双线突围&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
+<sup>双线竞技</sup><br>
+<sup><a href="games/splitpush-io.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>

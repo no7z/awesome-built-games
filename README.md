@@ -4,85 +4,73 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>579</b> games · <b>11</b> genres</p>
+<p align="center"><b>586</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 81 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 151 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 143 · <a href="#genre-strategy">Strategy</a> 41 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 81 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 155 · <a href="#genre-incremental">Idle &amp; incremental</a> 11 · <a href="#genre-action">Action</a> 144 · <a href="#genre-strategy">Strategy</a> 43 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2026-12-31)
+## Today’s additions (2027-01-01)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://almaty.talentless.studio/"><img src="assets/thumbs/almaty-3d.jpg" alt="Almaty 3D" title="Play in browser" width="100%"></a><br>
-<b><a href="https://almaty.talentless.studio/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Almaty 3D&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/Talentless-Studio/almaty-3d">@Talentless-Studio</a></sup><br>
-<sup>Open-world city exploration</sup><br>
-<sup><a href="https://github.com/Talentless-Studio/almaty-3d">Source</a> · <a href="games/almaty-3d.md">Details</a></sup>
+<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="Sketchy Deputy" title="Play in browser" width="100%"></a><br>
+<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sketchy Deputy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
+<sup>Drawing from memory</sup><br>
+<sup><a href="games/sketchy-deputy.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://bikearoundnyc.com/"><img src="assets/thumbs/bike-around-nyc.jpg" alt="Ride a bike through New York" title="Play in browser" width="100%"></a><br>
-<b><a href="https://bikearoundnyc.com/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ride a bike through New York&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://x.com/anmoltukrel/status/2135147978532737435">@anmoltukrel</a></sup><br>
-<sup>First-person city cycling</sup><br>
-<sup><a href="games/bike-around-nyc.md">Details</a> · Claude Opus 5.6</sup>
+<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="Echoes of Ten" title="Play in browser" width="100%"></a><br>
+<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echoes of Ten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
+<sup>Time-loop puzzle</sup><br>
+<sup><a href="games/echoes-of-ten.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/thumbs/dont-touch-the-diorama.jpg" alt="Don&#x27;t Touch the Diorama" title="Play in browser" width="100%"></a><br>
-<b><a href="https://codex-god.itch.io/dont-touch-the-diorama"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Don&#x27;t Touch the Diorama&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://codex-god.itch.io/dont-touch-the-diorama">@codex-god</a></sup><br>
-<sup>Interactive comedy</sup><br>
-<sup><a href="games/dont-touch-the-diorama.md">Details</a> · GLM 5.3 +1</sup>
+<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="Tenfold Glow" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tenfold Glow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
+<sup>Timed path puzzle</sup><br>
+<sup><a href="games/tenfold-glow.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/thumbs/tomorrows-lantern.jpg" alt="Tomorrow&#x27;s Lantern" title="Play in browser" width="100%"></a><br>
-<b><a href="https://warmartial.itch.io/tomorrows-lantern"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tomorrow&#x27;s Lantern&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://warmartial.itch.io/tomorrows-lantern">@warmartial</a></sup><br>
-<sup>Grid puzzle</sup><br>
-<sup><a href="games/tomorrows-lantern.md">Details</a></sup>
+<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="Tofu Escape" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tofu Escape&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
+<sup>Transformation puzzle</sup><br>
+<sup><a href="games/tofu-escape.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/thumbs/borrowed-noon.jpg" alt="Borrowed Noon" title="Play in browser" width="100%"></a><br>
-<b><a href="https://lyjlcbhtq.itch.io/borrowed-noon"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Borrowed Noon&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://lyjlcbhtq.itch.io/borrowed-noon">@lyjlcbhtq</a></sup><br>
-<sup>Mirror puzzle</sup><br>
-<sup><a href="games/borrowed-noon.md">Details</a></sup>
+<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="Lumi and the Pocket Planets" title="Play in browser" width="100%"></a><br>
+<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumi and the Pocket Planets&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
+<sup>Orbital platformer</sup><br>
+<sup><a href="games/lumi-and-the-pocket-planets.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/thumbs/dew-desk.jpg" alt="Dew Desk" title="Play in browser" width="100%"></a><br>
-<b><a href="https://fireheartjerry.itch.io/dew-desk"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Dew Desk&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://fireheartjerry.itch.io/dew-desk">@fireheartjerry</a></sup><br>
-<sup>Irrigation puzzle</sup><br>
-<sup><a href="games/dew-desk.md">Details</a></sup>
+<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! Gunjin Shogi" title="Play in browser" width="100%"></a><br>
+<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! Gunjin Shogi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
+<sup>Hidden-rank strategy</sup><br>
+<sup><a href="games/ei.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/thumbs/beeline-challenge.jpg" alt="Beeline Challenge" title="Play in browser" width="100%"></a><br>
-<b><a href="https://ivyjarvis.itch.io/beeline-challenge"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Beeline Challenge&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ivyjarvis.itch.io/beeline-challenge">@ivyjarvis</a></sup><br>
-<sup>Turn-based climbing</sup><br>
-<sup><a href="games/beeline-challenge.md">Details</a> · Claude</sup>
+<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="Splitpush.io" title="Play in browser" width="100%"></a><br>
+<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splitpush.io&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
+<sup>Two-lane MOBA</sup><br>
+<sup><a href="games/splitpush-io.md">Details</a></sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/thumbs/what-is-in-the-next-room.jpg" alt="What is in the next room?" title="Play in browser" width="100%"></a><br>
-<b><a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;What is in the next room?&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://satan1ch1a-415.itch.io/what-is-in-the-next-room">@satan1ch1a-415</a></sup><br>
-<sup>Branching dungeon action</sup><br>
-<sup><a href="games/what-is-in-the-next-room.md">Details</a> · Fable 5.2 +1</sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://looparcade.app/play/second-crown/"><img src="assets/thumbs/second-crown.jpg" alt="Second Crown" title="Play in browser" width="100%"></a><br>
-<b><a href="https://looparcade.app/play/second-crown/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Second Crown&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/48">@evorjh</a></sup><br>
-<sup>Real-time planetary strategy</sup><br>
-<sup><a href="games/second-crown.md">Details</a></sup>
-</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
@@ -1154,7 +1142,7 @@
 
 ## Adventure & puzzles
 
-151 games
+155 games
 
 <table>
 <tr>
@@ -2315,7 +2303,36 @@
 <sup>Irrigation puzzle</sup><br>
 <sup><a href="games/dew-desk.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="Sketchy Deputy" title="Play in browser" width="100%"></a><br>
+<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sketchy Deputy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
+<sup>Drawing from memory</sup><br>
+<sup><a href="games/sketchy-deputy.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="Echoes of Ten" title="Play in browser" width="100%"></a><br>
+<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echoes of Ten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
+<sup>Time-loop puzzle</sup><br>
+<sup><a href="games/echoes-of-ten.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="Tenfold Glow" title="Play in browser" width="100%"></a><br>
+<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tenfold Glow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
+<sup>Timed path puzzle</sup><br>
+<sup><a href="games/tenfold-glow.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="Tofu Escape" title="Play in browser" width="100%"></a><br>
+<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tofu Escape&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
+<sup>Transformation puzzle</sup><br>
+<sup><a href="games/tofu-escape.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2419,7 +2436,7 @@
 
 ## Action
 
-143 games
+144 games
 
 <table>
 <tr>
@@ -3518,7 +3535,13 @@
 <sup>Branching dungeon action</sup><br>
 <sup><a href="games/what-is-in-the-next-room.md">Details</a> · Fable 5.2 +1</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="Lumi and the Pocket Planets" title="Play in browser" width="100%"></a><br>
+<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumi and the Pocket Planets&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
+<sup>Orbital platformer</sup><br>
+<sup><a href="games/lumi-and-the-pocket-planets.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3526,7 +3549,7 @@
 
 ## Strategy
 
-41 games
+43 games
 
 <table>
 <tr>
@@ -3843,6 +3866,23 @@
 <sup>Real-time planetary strategy</sup><br>
 <sup><a href="games/second-crown.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! Gunjin Shogi" title="Play in browser" width="100%"></a><br>
+<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! Gunjin Shogi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
+<sup>Hidden-rank strategy</sup><br>
+<sup><a href="games/ei.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="Splitpush.io" title="Play in browser" width="100%"></a><br>
+<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splitpush.io&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
+<sup>Two-lane MOBA</sup><br>
+<sup><a href="games/splitpush-io.md">Details</a></sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
