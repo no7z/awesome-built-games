@@ -4,124 +4,72 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>593</b> games · <b>11</b> genres</p>
+<p align="center"><b>600</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 82 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 156 · <a href="#genre-incremental">Idle &amp; incremental</a> 12 · <a href="#genre-action">Action</a> 147 · <a href="#genre-strategy">Strategy</a> 44 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 83 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 160 · <a href="#genre-incremental">Idle &amp; incremental</a> 12 · <a href="#genre-action">Action</a> 149 · <a href="#genre-strategy">Strategy</a> 44 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="Play in browser" title="Play in browser" width="16" height="16" align="absmiddle"></a> Play in browser · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="On Steam" title="On Steam" width="16" height="16" align="absmiddle"></a> On Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="Watch in browser" title="Watch in browser" width="16" height="16" align="absmiddle"></a> Watch in browser · <a href="#access-icons"><img src="assets/icons/download.svg" alt="Download" title="Download" width="16" height="16" align="absmiddle"></a> Download · <a href="#access-icons"><img src="assets/icons/build.svg" alt="Run or build yourself" title="Run or build yourself" width="16" height="16" align="absmiddle"></a> Run or build yourself</sub></p>
 
-## Today’s additions (2027-01-01)
+## Today’s additions (2027-01-02)
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://amaloasis.itch.io/amal"><img src="assets/thumbs/amal.jpg" alt="Amal" title="Play in browser" width="100%"></a><br>
-<b><a href="https://amaloasis.itch.io/amal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Amal&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://amaloasis.itch.io/amal">@amaloasis</a></sup><br>
-<sup>Oasis exploration</sup><br>
-<sup><a href="games/amal.md">Details</a></sup>
+<a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/thumbs/grand-theft-advent.jpg" alt="Grand Theft Advent" title="Play in browser" width="100%"></a><br>
+<b><a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Advent&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://craig-nisbet.itch.io/grand-theft-advent">@craig-nisbet</a></sup><br>
+<sup>Toy sandbox</sup><br>
+<sup><a href="games/grand-theft-advent.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="Sketchy Deputy" title="Play in browser" width="100%"></a><br>
-<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Sketchy Deputy&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
-<sup>Drawing from memory</sup><br>
-<sup><a href="games/sketchy-deputy.md">Details</a></sup>
+<a href="https://zafergamingg.itch.io/natour"><img src="assets/thumbs/natour.jpg" alt="Natour: The Watchman" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zafergamingg.itch.io/natour"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Natour: The Watchman&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zafergamingg.itch.io/natour">@zafergamingg</a></sup><br>
+<sup>Stealth escape</sup><br>
+<sup><a href="games/natour.md">Details</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="Echoes of Ten" title="Play in browser" width="100%"></a><br>
-<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Echoes of Ten&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
-<sup>Time-loop puzzle</sup><br>
-<sup><a href="games/echoes-of-ten.md">Details</a></sup>
+<a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/thumbs/their-whole-world.jpg" alt="Their whole world" title="Play in browser" width="100%"></a><br>
+<b><a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Their whole world&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://azzaisme.itch.io/their-whole-world">@azzaisme</a></sup><br>
+<sup>Interactive family story</sup><br>
+<sup><a href="games/their-whole-world.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="Tenfold Glow" title="Play in browser" width="100%"></a><br>
-<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tenfold Glow&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
-<sup>Timed path puzzle</sup><br>
-<sup><a href="games/tenfold-glow.md">Details</a></sup>
+<a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/thumbs/floresta-dos-sonhos.jpg" alt="Raposa da Floresta dos Sonhos" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Raposa da Floresta dos Sonhos&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos">@lucasdssoaresrs</a></sup><br>
+<sup>3D platform adventure</sup><br>
+<sup><a href="games/floresta-dos-sonhos.md">Details</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="Tofu Escape" title="Play in browser" width="100%"></a><br>
-<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Tofu Escape&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
-<sup>Transformation puzzle</sup><br>
-<sup><a href="games/tofu-escape.md">Details</a></sup>
+<a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/thumbs/shutter-down.jpg" alt="Shutter Down" title="Play in browser" width="100%"></a><br>
+<b><a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shutter Down&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://just-developer-1.itch.io/shutter-down">@just-developer-1</a></sup><br>
+<sup>Mall escape</sup><br>
+<sup><a href="games/shutter-down.md">Details</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://torenzitch.itch.io/vantage"><img src="assets/thumbs/vantage.jpg" alt="Vantage" title="Play in browser" width="100%"></a><br>
-<b><a href="https://torenzitch.itch.io/vantage"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Vantage&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://torenzitch.itch.io/vantage">@torenzitch</a></sup><br>
-<sup>Perspective puzzle</sup><br>
-<sup><a href="games/vantage.md">Details</a> · Claude</sup>
+<a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="OUTGUESS: The Oracle Learns You" title="Play in browser" width="100%"></a><br>
+<b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OUTGUESS: The Oracle Learns You&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
+<sup>Predictive rhythm dodge</sup><br>
+<sup><a href="games/outguess-the-oracle-learns-you.md">Details</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/thumbs/the-last-queue.jpg" alt="The Last Queue" title="Play in browser" width="100%"></a><br>
-<b><a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;The Last Queue&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://indiebreaker.itch.io/the-last-queue">@indiebreaker</a></sup><br>
-<sup>Bureaucracy satire</sup><br>
-<sup><a href="games/the-last-queue.md">Details</a></sup>
+<a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="GLUTTONY" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GLUTTONY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jacquesluna.itch.io/gluttony">@jacquesluna</a></sup><br>
+<sup>One-hit action</sup><br>
+<sup><a href="games/gluttony.md">Details</a> · Claude</sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="Lumi and the Pocket Planets" title="Play in browser" width="100%"></a><br>
-<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Lumi and the Pocket Planets&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
-<sup>Orbital platformer</sup><br>
-<sup><a href="games/lumi-and-the-pocket-planets.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/thumbs/swingborn-arena.jpg" alt="Swingborn Arena" title="Play in browser" width="100%"></a><br>
-<b><a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Swingborn Arena&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://knutgames.itch.io/swingborn-arena">@knutgames</a></sup><br>
-<sup>Charge attacks</sup><br>
-<sup><a href="games/swingborn-arena.md">Details</a> · Claude</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/thumbs/a-million-skeletons.jpg" alt="A Million Skeletons" title="Play in browser" width="100%"></a><br>
-<b><a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;A Million Skeletons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://amillionskeletons.itch.io/a-million-skeletons">@amillionskeletons</a></sup><br>
-<sup>Horde clearing</sup><br>
-<sup><a href="games/a-million-skeletons.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/thumbs/deco-dialect.jpg" alt="Deco Dialect" title="Play in browser" width="100%"></a><br>
-<b><a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Deco Dialect&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://sh4rkdev.itch.io/deco-dialect">@sh4rkdev</a></sup><br>
-<sup>Word party game</sup><br>
-<sup><a href="games/deco-dialect.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! Gunjin Shogi" title="Play in browser" width="100%"></a><br>
-<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! Gunjin Shogi&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
-<sup>Hidden-rank strategy</sup><br>
-<sup><a href="games/ei.md">Details</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="Splitpush.io" title="Play in browser" width="100%"></a><br>
-<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Splitpush.io&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
-<sup>Two-lane MOBA</sup><br>
-<sup><a href="games/splitpush-io.md">Details</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/thumbs/nine-wagons.jpg" alt="Nine Wagons" title="Play in browser" width="100%"></a><br>
-<b><a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Nine Wagons&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ninewagons.itch.io/nine-wagons">@ninewagons</a></sup><br>
-<sup>Caravan strategy</sup><br>
-<sup><a href="games/nine-wagons.md">Details</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -564,7 +512,7 @@
 
 ## Simulation
 
-82 games
+83 games
 
 <table>
 <tr>
@@ -1196,7 +1144,13 @@
 <sup>Oasis exploration</sup><br>
 <sup><a href="games/amal.md">Details</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/thumbs/grand-theft-advent.jpg" alt="Grand Theft Advent" title="Play in browser" width="100%"></a><br>
+<b><a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Grand Theft Advent&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://craig-nisbet.itch.io/grand-theft-advent">@craig-nisbet</a></sup><br>
+<sup>Toy sandbox</sup><br>
+<sup><a href="games/grand-theft-advent.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1205,7 +1159,7 @@
 
 ## Adventure & puzzles
 
-156 games
+160 games
 
 <table>
 <tr>
@@ -2404,6 +2358,40 @@
 <sup><a href="games/vantage.md">Details</a> · Claude</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://zafergamingg.itch.io/natour"><img src="assets/thumbs/natour.jpg" alt="Natour: The Watchman" title="Play in browser" width="100%"></a><br>
+<b><a href="https://zafergamingg.itch.io/natour"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Natour: The Watchman&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zafergamingg.itch.io/natour">@zafergamingg</a></sup><br>
+<sup>Stealth escape</sup><br>
+<sup><a href="games/natour.md">Details</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/thumbs/their-whole-world.jpg" alt="Their whole world" title="Play in browser" width="100%"></a><br>
+<b><a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Their whole world&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://azzaisme.itch.io/their-whole-world">@azzaisme</a></sup><br>
+<sup>Interactive family story</sup><br>
+<sup><a href="games/their-whole-world.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/thumbs/floresta-dos-sonhos.jpg" alt="Raposa da Floresta dos Sonhos" title="Play in browser" width="100%"></a><br>
+<b><a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Raposa da Floresta dos Sonhos&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos">@lucasdssoaresrs</a></sup><br>
+<sup>3D platform adventure</sup><br>
+<sup><a href="games/floresta-dos-sonhos.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/thumbs/shutter-down.jpg" alt="Shutter Down" title="Play in browser" width="100%"></a><br>
+<b><a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Shutter Down&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://just-developer-1.itch.io/shutter-down">@just-developer-1</a></sup><br>
+<sup>Mall escape</sup><br>
+<sup><a href="games/shutter-down.md">Details</a> · Claude</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -2511,7 +2499,7 @@
 
 ## Action
 
-147 games
+149 games
 
 <table>
 <tr>
@@ -3640,6 +3628,23 @@
 <sup>Word party game</sup><br>
 <sup><a href="games/deco-dialect.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="OUTGUESS: The Oracle Learns You" title="Play in browser" width="100%"></a><br>
+<b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OUTGUESS: The Oracle Learns You&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
+<sup>Predictive rhythm dodge</sup><br>
+<sup><a href="games/outguess-the-oracle-learns-you.md">Details</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="GLUTTONY" title="Play in browser" width="100%"></a><br>
+<b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GLUTTONY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jacquesluna.itch.io/gluttony">@jacquesluna</a></sup><br>
+<sup>One-hit action</sup><br>
+<sup><a href="games/gluttony.md">Details</a> · Claude</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 

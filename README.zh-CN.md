@@ -4,124 +4,72 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>593</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>600</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 82 · <a href="#genre-adventure">冒险与解谜</a> 156 · <a href="#genre-incremental">放置与增量</a> 12 · <a href="#genre-action">动作游戏</a> 147 · <a href="#genre-strategy">策略游戏</a> 44 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 83 · <a href="#genre-adventure">冒险与解谜</a> 160 · <a href="#genre-incremental">放置与增量</a> 12 · <a href="#genre-action">动作游戏</a> 149 · <a href="#genre-strategy">策略游戏</a> 44 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
 <p align="center"><sub><a href="#access-icons"><img src="assets/icons/browser.svg" alt="浏览器直接玩" title="浏览器直接玩" width="16" height="16" align="absmiddle"></a> 浏览器直接玩 · <a href="#access-icons"><img src="assets/icons/steam.svg" alt="Steam" title="Steam" width="16" height="16" align="absmiddle"></a> Steam · <a href="#access-icons"><img src="assets/icons/watch.svg" alt="浏览器观战" title="浏览器观战" width="16" height="16" align="absmiddle"></a> 浏览器观战 · <a href="#access-icons"><img src="assets/icons/download.svg" alt="需下载" title="需下载" width="16" height="16" align="absmiddle"></a> 需下载 · <a href="#access-icons"><img src="assets/icons/build.svg" alt="自行运行或构建" title="自行运行或构建" width="16" height="16" align="absmiddle"></a> 自行运行或构建</sub></p>
 
-## 今日更新（2027-01-01）
+## 今日更新（2027-01-02）
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://amaloasis.itch.io/amal"><img src="assets/thumbs/amal.jpg" alt="阿玛尔" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://amaloasis.itch.io/amal"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;阿玛尔&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://amaloasis.itch.io/amal">@amaloasis</a></sup><br>
-<sup>绿洲探索</sup><br>
-<sup><a href="games/amal.zh-CN.md">详情</a></sup>
+<a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/thumbs/grand-theft-advent.jpg" alt="圣诞玩具村大冒险" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞玩具村大冒险&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://craig-nisbet.itch.io/grand-theft-advent">@craig-nisbet</a></sup><br>
+<sup>玩具沙盒</sup><br>
+<sup><a href="games/grand-theft-advent.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/thumbs/sketchy-deputy.jpg" alt="速写警长" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://a3221174866-sudo.itch.io/sketchy-deputy"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;速写警长&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://a3221174866-sudo.itch.io/sketchy-deputy">@a3221174866-sudo</a></sup><br>
-<sup>记忆绘画</sup><br>
-<sup><a href="games/sketchy-deputy.zh-CN.md">详情</a></sup>
+<a href="https://zafergamingg.itch.io/natour"><img src="assets/thumbs/natour.jpg" alt="守夜人" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zafergamingg.itch.io/natour"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;守夜人&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zafergamingg.itch.io/natour">@zafergamingg</a></sup><br>
+<sup>潜行逃脱</sup><br>
+<sup><a href="games/natour.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/thumbs/echoes-of-ten.jpg" alt="十秒回声" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://asterai.itch.io/echoes-of-ten"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒回声&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://asterai.itch.io/echoes-of-ten">@asterai</a></sup><br>
-<sup>时间循环解谜</sup><br>
-<sup><a href="games/echoes-of-ten.zh-CN.md">详情</a></sup>
+<a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/thumbs/their-whole-world.jpg" alt="他们的整个世界" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;他们的整个世界&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://azzaisme.itch.io/their-whole-world">@azzaisme</a></sup><br>
+<sup>家庭互动叙事</sup><br>
+<sup><a href="games/their-whole-world.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/thumbs/tenfold-glow.jpg" alt="十秒花火" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://dewforestgames.itch.io/tenfold-glow"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;十秒花火&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://dewforestgames.itch.io/tenfold-glow">@dewforestgames</a></sup><br>
-<sup>限时路线解谜</sup><br>
-<sup><a href="games/tenfold-glow.zh-CN.md">详情</a></sup>
+<a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/thumbs/floresta-dos-sonhos.jpg" alt="梦境森林的小狐狸" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;梦境森林的小狐狸&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos">@lucasdssoaresrs</a></sup><br>
+<sup>3D 平台冒险</sup><br>
+<sup><a href="games/floresta-dos-sonhos.zh-CN.md">详情</a></sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://rileying.itch.io/tofu-escape"><img src="assets/thumbs/tofu-escape.jpg" alt="豆腐大逃脱" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://rileying.itch.io/tofu-escape"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;豆腐大逃脱&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://rileying.itch.io/tofu-escape">@rileying</a></sup><br>
-<sup>变形解谜</sup><br>
-<sup><a href="games/tofu-escape.zh-CN.md">详情</a></sup>
+<a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/thumbs/shutter-down.jpg" alt="卷帘门落下之后" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;卷帘门落下之后&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://just-developer-1.itch.io/shutter-down">@just-developer-1</a></sup><br>
+<sup>商场逃脱</sup><br>
+<sup><a href="games/shutter-down.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
-<a href="https://torenzitch.itch.io/vantage"><img src="assets/thumbs/vantage.jpg" alt="视角迷局" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://torenzitch.itch.io/vantage"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;视角迷局&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://torenzitch.itch.io/vantage">@torenzitch</a></sup><br>
-<sup>视角解谜</sup><br>
-<sup><a href="games/vantage.zh-CN.md">详情</a> · Claude</sup>
+<a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="预判：学会你习惯的神谕" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;预判：学会你习惯的神谕&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
+<sup>节拍闪避</sup><br>
+<sup><a href="games/outguess-the-oracle-learns-you.zh-CN.md">详情</a></sup>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/thumbs/the-last-queue.jpg" alt="最后的队伍" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://indiebreaker.itch.io/the-last-queue"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后的队伍&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://indiebreaker.itch.io/the-last-queue">@indiebreaker</a></sup><br>
-<sup>办事大厅放置模拟</sup><br>
-<sup><a href="games/the-last-queue.zh-CN.md">详情</a></sup>
+<a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="暴食" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;暴食&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jacquesluna.itch.io/gluttony">@jacquesluna</a></sup><br>
+<sup>一击制动作</sup><br>
+<sup><a href="games/gluttony.zh-CN.md">详情</a> · Claude</sup>
 </td>
-<td width="33%" valign="top">
-<a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/thumbs/lumi-and-the-pocket-planets.jpg" alt="露米与口袋星球" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;露米与口袋星球&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://oishii-kato.itch.io/lumi-and-the-pocket-planets">@oishii-kato</a></sup><br>
-<sup>环星平台跳跃</sup><br>
-<sup><a href="games/lumi-and-the-pocket-planets.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/thumbs/swingborn-arena.jpg" alt="蓄力斗场" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://knutgames.itch.io/swingborn-arena"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蓄力斗场&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://knutgames.itch.io/swingborn-arena">@knutgames</a></sup><br>
-<sup>蓄力战斗</sup><br>
-<sup><a href="games/swingborn-arena.zh-CN.md">详情</a> · Claude</sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/thumbs/a-million-skeletons.jpg" alt="百万骷髅" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://amillionskeletons.itch.io/a-million-skeletons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;百万骷髅&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://amillionskeletons.itch.io/a-million-skeletons">@amillionskeletons</a></sup><br>
-<sup>清场动作</sup><br>
-<sup><a href="games/a-million-skeletons.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/thumbs/deco-dialect.jpg" alt="字母抢答台" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://sh4rkdev.itch.io/deco-dialect"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;字母抢答台&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://sh4rkdev.itch.io/deco-dialect">@sh4rkdev</a></sup><br>
-<sup>单词派对</sup><br>
-<sup><a href="games/deco-dialect.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://natsureva.itch.io/ei"><img src="assets/thumbs/ei.jpg" alt="Ei! 军人将棋" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://natsureva.itch.io/ei"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Ei! 军人将棋&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://natsureva.itch.io/ei">@natsureva</a></sup><br>
-<sup>暗棋策略</sup><br>
-<sup><a href="games/ei.zh-CN.md">详情</a></sup>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://splitpush.io/"><img src="assets/thumbs/splitpush-io.jpg" alt="双线突围" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://splitpush.io/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;双线突围&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://github.com/evorjh/awesome-games-made-with-ai/issues/52">@splitpushio</a></sup><br>
-<sup>双线竞技</sup><br>
-<sup><a href="games/splitpush-io.zh-CN.md">详情</a></sup>
-</td>
-<td width="33%" valign="top">
-<a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/thumbs/nine-wagons.jpg" alt="九辆篷车" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://ninewagons.itch.io/nine-wagons"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;九辆篷车&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
-<sup>by <a href="https://ninewagons.itch.io/nine-wagons">@ninewagons</a></sup><br>
-<sup>车队策略</sup><br>
-<sup><a href="games/nine-wagons.zh-CN.md">详情</a></sup>
-</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -564,7 +512,7 @@
 
 ## 模拟游戏
 
-82 款游戏
+83 款游戏
 
 <table>
 <tr>
@@ -1196,7 +1144,13 @@
 <sup>绿洲探索</sup><br>
 <sup><a href="games/amal.zh-CN.md">详情</a></sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/thumbs/grand-theft-advent.jpg" alt="圣诞玩具村大冒险" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://craig-nisbet.itch.io/grand-theft-advent"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;圣诞玩具村大冒险&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://craig-nisbet.itch.io/grand-theft-advent">@craig-nisbet</a></sup><br>
+<sup>玩具沙盒</sup><br>
+<sup><a href="games/grand-theft-advent.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -1205,7 +1159,7 @@
 
 ## 冒险与解谜
 
-156 款游戏
+160 款游戏
 
 <table>
 <tr>
@@ -2404,6 +2358,40 @@
 <sup><a href="games/vantage.zh-CN.md">详情</a> · Claude</sup>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://zafergamingg.itch.io/natour"><img src="assets/thumbs/natour.jpg" alt="守夜人" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://zafergamingg.itch.io/natour"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;守夜人&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://zafergamingg.itch.io/natour">@zafergamingg</a></sup><br>
+<sup>潜行逃脱</sup><br>
+<sup><a href="games/natour.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/thumbs/their-whole-world.jpg" alt="他们的整个世界" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://azzaisme.itch.io/their-whole-world"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;他们的整个世界&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://azzaisme.itch.io/their-whole-world">@azzaisme</a></sup><br>
+<sup>家庭互动叙事</sup><br>
+<sup><a href="games/their-whole-world.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/thumbs/floresta-dos-sonhos.jpg" alt="梦境森林的小狐狸" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;梦境森林的小狐狸&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://lucasdssoaresrs.itch.io/floresta-dos-sonhos">@lucasdssoaresrs</a></sup><br>
+<sup>3D 平台冒险</sup><br>
+<sup><a href="games/floresta-dos-sonhos.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/thumbs/shutter-down.jpg" alt="卷帘门落下之后" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://just-developer-1.itch.io/shutter-down"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;卷帘门落下之后&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://just-developer-1.itch.io/shutter-down">@just-developer-1</a></sup><br>
+<sup>商场逃脱</sup><br>
+<sup><a href="games/shutter-down.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 <a id="genre-incremental"></a>
@@ -2511,7 +2499,7 @@
 
 ## 动作游戏
 
-147 款游戏
+149 款游戏
 
 <table>
 <tr>
@@ -3640,6 +3628,23 @@
 <sup>单词派对</sup><br>
 <sup><a href="games/deco-dialect.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="预判：学会你习惯的神谕" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;预判：学会你习惯的神谕&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
+<sup>节拍闪避</sup><br>
+<sup><a href="games/outguess-the-oracle-learns-you.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="暴食" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;暴食&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://jacquesluna.itch.io/gluttony">@jacquesluna</a></sup><br>
+<sup>一击制动作</sup><br>
+<sup><a href="games/gluttony.zh-CN.md">详情</a> · Claude</sup>
+</td>
+<td width="33%"></td>
 </tr>
 </table>
 
