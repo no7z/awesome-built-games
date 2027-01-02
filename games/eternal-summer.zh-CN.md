@@ -26,7 +26,7 @@
 
 **收录**: 2026-12-27
 
-[开玩](https://joehoussais.itch.io/eternal-summer)
+[开玩](https://diamondfay.itch.io/eternal-summer)
 
 ---
 

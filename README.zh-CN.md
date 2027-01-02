@@ -4,9 +4,9 @@
 
 <p align="center">用 AI 做的新游戏，大多点开就能在浏览器里玩。 另有一款特别标注的原创例外，AI开发尚未证实。</p>
 
-<p align="center"><b>600</b> 款游戏 · <b>11</b> 个类型</p>
+<p align="center"><b>605</b> 款游戏 · <b>11</b> 个类型</p>
 
-<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 83 · <a href="#genre-adventure">冒险与解谜</a> 160 · <a href="#genre-incremental">放置与增量</a> 12 · <a href="#genre-action">动作游戏</a> 149 · <a href="#genre-strategy">策略游戏</a> 44 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 12 · <a href="#genre-collections">游戏合集</a> 1</p>
+<p align="center"><a href="#genre-shooting">射击游戏</a> 55 · <a href="#genre-simulation">模拟游戏</a> 83 · <a href="#genre-adventure">冒险与解谜</a> 161 · <a href="#genre-incremental">放置与增量</a> 12 · <a href="#genre-action">动作游戏</a> 150 · <a href="#genre-strategy">策略游戏</a> 46 · <a href="#genre-racing">竞速游戏</a> 43 · <a href="#genre-role-playing">角色扮演游戏</a> 25 · <a href="#genre-sports">体育游戏</a> 16 · <a href="#genre-fighting">格斗游戏</a> 13 · <a href="#genre-collections">游戏合集</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -54,14 +54,21 @@
 <sup><a href="games/shutter-down.zh-CN.md">详情</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/thumbs/never-hide-twice.jpg" alt="别躲同一个地方" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;别躲同一个地方&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://darktimegames.itch.io/never-hide-twice">@darktimegames</a></sup><br>
+<sup>潜行恐怖</sup><br>
+<sup><a href="games/never-hide-twice.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="预判：学会你习惯的神谕" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;预判：学会你习惯的神谕&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
 <sup>节拍闪避</sup><br>
 <sup><a href="games/outguess-the-oracle-learns-you.zh-CN.md">详情</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="暴食" title="浏览器直接玩" width="100%"></a><br>
 <b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;暴食&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,8 +76,36 @@
 <sup>一击制动作</sup><br>
 <sup><a href="games/gluttony.zh-CN.md">详情</a> · Claude</sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/thumbs/scrapbound.jpg" alt="废料战车" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;废料战车&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elvenslayer.itch.io/scrapbound">@elvenslayer</a></sup><br>
+<sup>载具战斗</sup><br>
+<sup><a href="games/scrapbound.zh-CN.md">详情</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sapphiire.itch.io/slugz"><img src="assets/thumbs/slugz.jpg" alt="蛞蝓炮战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sapphiire.itch.io/slugz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蛞蝓炮战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sapphiire.itch.io/slugz">@sapphiire</a></sup><br>
+<sup>回合制炮战</sup><br>
+<sup><a href="games/slugz.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/thumbs/vesper-ozveny-prachu.jpg" alt="VESPER：尘埃回声" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VESPER：尘埃回声&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AdaptToAIera/Vesper#readme">@AdaptToAIera</a></sup><br>
+<sup>沙漠即时战略</sup><br>
+<sup><a href="https://github.com/AdaptToAIera/Vesper">源码</a> · <a href="games/vesper-ozveny-prachu.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/thumbs/last-stroke.jpg" alt="最后一笔" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后一笔&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://puffyneroun.itch.io/last-stroke">@puffyneroun</a></sup><br>
+<sup>水墨对决</sup><br>
+<sup><a href="games/last-stroke.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1023,8 +1058,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/thumbs/eternal-summer.jpg" alt="永恒夏日" title="浏览器直接玩" width="100%"></a><br>
-<b><a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;永恒夏日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://diamondfay.itch.io/eternal-summer"><img src="assets/thumbs/eternal-summer.jpg" alt="永恒夏日" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://diamondfay.itch.io/eternal-summer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;永恒夏日&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://joehoussais.itch.io/eternal-summer">@joehoussais</a></sup><br>
 <sup>海边村庄生活模拟</sup><br>
 <sup><a href="games/eternal-summer.zh-CN.md">详情</a></sup>
@@ -1159,7 +1194,7 @@
 
 ## 冒险与解谜
 
-160 款游戏
+161 款游戏
 
 <table>
 <tr>
@@ -2389,7 +2424,13 @@
 <sup>商场逃脱</sup><br>
 <sup><a href="games/shutter-down.zh-CN.md">详情</a> · Claude</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/thumbs/never-hide-twice.jpg" alt="别躲同一个地方" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;别躲同一个地方&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://darktimegames.itch.io/never-hide-twice">@darktimegames</a></sup><br>
+<sup>潜行恐怖</sup><br>
+<sup><a href="games/never-hide-twice.zh-CN.md">详情</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2499,7 +2540,7 @@
 
 ## 动作游戏
 
-149 款游戏
+150 款游戏
 
 <table>
 <tr>
@@ -3644,7 +3685,13 @@
 <sup>一击制动作</sup><br>
 <sup><a href="games/gluttony.zh-CN.md">详情</a> · Claude</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/thumbs/scrapbound.jpg" alt="废料战车" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;废料战车&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elvenslayer.itch.io/scrapbound">@elvenslayer</a></sup><br>
+<sup>载具战斗</sup><br>
+<sup><a href="games/scrapbound.zh-CN.md">详情</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3652,7 +3699,7 @@
 
 ## 策略游戏
 
-44 款游戏
+46 款游戏
 
 <table>
 <tr>
@@ -3992,6 +4039,23 @@
 <sup>车队策略</sup><br>
 <sup><a href="games/nine-wagons.zh-CN.md">详情</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://sapphiire.itch.io/slugz"><img src="assets/thumbs/slugz.jpg" alt="蛞蝓炮战" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://sapphiire.itch.io/slugz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;蛞蝓炮战&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sapphiire.itch.io/slugz">@sapphiire</a></sup><br>
+<sup>回合制炮战</sup><br>
+<sup><a href="games/slugz.zh-CN.md">详情</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/thumbs/vesper-ozveny-prachu.jpg" alt="VESPER：尘埃回声" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VESPER：尘埃回声&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AdaptToAIera/Vesper#readme">@AdaptToAIera</a></sup><br>
+<sup>沙漠即时战略</sup><br>
+<sup><a href="https://github.com/AdaptToAIera/Vesper">源码</a> · <a href="games/vesper-ozveny-prachu.zh-CN.md">详情</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4681,7 +4745,7 @@
 
 ## 格斗游戏
 
-12 款游戏
+13 款游戏
 
 <table>
 <tr>
@@ -4775,6 +4839,17 @@
 <sup>模块化机甲街机拳击</sup><br>
 <sup><a href="games/mechmachine.zh-CN.md">详情</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/thumbs/last-stroke.jpg" alt="最后一笔" title="浏览器直接玩" width="100%"></a><br>
+<b><a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;最后一笔&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://puffyneroun.itch.io/last-stroke">@puffyneroun</a></sup><br>
+<sup>水墨对决</sup><br>
+<sup><a href="games/last-stroke.zh-CN.md">详情</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 

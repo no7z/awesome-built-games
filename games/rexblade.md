@@ -12,7 +12,7 @@ Face a towering neon T. rex in an arena with only a sword and a shield. You move
 
 **Creator**: [gadi_neelesh](https://x.com/gadi_neelesh/status/2132376770200645834)
 
-**Run**: Open the link in a desktop browser.
+**Run**: This address returned 404 on January 1 and 2, 2027. No replacement has been verified.
 
 **Controls**: Keyboard · Desktop only
 

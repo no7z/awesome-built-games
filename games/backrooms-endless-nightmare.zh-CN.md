@@ -12,7 +12,7 @@
 
 **作者**: [mikropsoft](https://github.com/mikropsoft/BackroomsEndlessNightmare)
 
-**启动方式**: 用浏览器打开。
+**启动方式**: 该入口在 2027 年 1 月 1 日、2 日均返回 404，暂未找到可确认的替代地址。
 
 **操作**: 手机可玩
 

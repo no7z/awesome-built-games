@@ -12,7 +12,7 @@ You slip out of an ordinary hallway into endless fluorescent-lit rooms and must 
 
 **Creator**: [mikropsoft](https://github.com/mikropsoft/BackroomsEndlessNightmare)
 
-**Run**: Open the link in a browser.
+**Run**: This address returned 404 on January 1 and 2, 2027. No replacement has been verified.
 
 **Controls**: Playable on phones
 

@@ -26,7 +26,7 @@ Visit by bike, explore the mountains and village, or interact with residents. Vi
 
 **Added**: 2026-12-27
 
-[Play](https://joehoussais.itch.io/eternal-summer)
+[Play](https://diamondfay.itch.io/eternal-summer)
 
 ---
 

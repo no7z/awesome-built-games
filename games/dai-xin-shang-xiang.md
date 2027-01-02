@@ -12,7 +12,7 @@ Walk up stone stairs past the gate, spirit pond and bell towers to three halls f
 
 **Creator**: [ConsulJT](https://github.com/ConsulJT/AI-game)
 
-**Run**: Open the link in a desktop or phone browser and press “入山” after loading; needs a network connection for Three.js and fonts.
+**Run**: This address returned 404 on January 1 and 2, 2027. No replacement has been verified.
 
 **Controls**: Keyboard, mouse, touch · Playable on phones
 

@@ -4,9 +4,9 @@
 
 <p align="center">New games made with AI, most of them playable right in your browser. One marked original-game exception has unverified AI use.</p>
 
-<p align="center"><b>600</b> games · <b>11</b> genres</p>
+<p align="center"><b>605</b> games · <b>11</b> genres</p>
 
-<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 83 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 160 · <a href="#genre-incremental">Idle &amp; incremental</a> 12 · <a href="#genre-action">Action</a> 149 · <a href="#genre-strategy">Strategy</a> 44 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 12 · <a href="#genre-collections">Game Collections</a> 1</p>
+<p align="center"><a href="#genre-shooting">Shooters</a> 55 · <a href="#genre-simulation">Simulation</a> 83 · <a href="#genre-adventure">Adventure &amp; puzzles</a> 161 · <a href="#genre-incremental">Idle &amp; incremental</a> 12 · <a href="#genre-action">Action</a> 150 · <a href="#genre-strategy">Strategy</a> 46 · <a href="#genre-racing">Racing</a> 43 · <a href="#genre-role-playing">Role-playing</a> 25 · <a href="#genre-sports">Sports</a> 16 · <a href="#genre-fighting">Fighting</a> 13 · <a href="#genre-collections">Game Collections</a> 1</p>
 
 <a id="access-icons"></a>
 
@@ -54,14 +54,21 @@
 <sup><a href="games/shutter-down.md">Details</a> · Claude</sup>
 </td>
 <td width="33%" valign="top">
+<a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/thumbs/never-hide-twice.jpg" alt="Never Hide Twice" title="Play in browser" width="100%"></a><br>
+<b><a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Never Hide Twice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://darktimegames.itch.io/never-hide-twice">@darktimegames</a></sup><br>
+<sup>Stealth horror</sup><br>
+<sup><a href="games/never-hide-twice.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/thumbs/outguess-the-oracle-learns-you.jpg" alt="OUTGUESS: The Oracle Learns You" title="Play in browser" width="100%"></a><br>
 <b><a href="https://razawecan.itch.io/outguess-the-oracle-learns-you"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;OUTGUESS: The Oracle Learns You&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://razawecan.itch.io/outguess-the-oracle-learns-you">@razawecan</a></sup><br>
 <sup>Predictive rhythm dodge</sup><br>
 <sup><a href="games/outguess-the-oracle-learns-you.md">Details</a></sup>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jacquesluna.itch.io/gluttony"><img src="assets/thumbs/gluttony.jpg" alt="GLUTTONY" title="Play in browser" width="100%"></a><br>
 <b><a href="https://jacquesluna.itch.io/gluttony"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;GLUTTONY&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
@@ -69,8 +76,36 @@
 <sup>One-hit action</sup><br>
 <sup><a href="games/gluttony.md">Details</a> · Claude</sup>
 </td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/thumbs/scrapbound.jpg" alt="ScrapBound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ScrapBound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elvenslayer.itch.io/scrapbound">@elvenslayer</a></sup><br>
+<sup>Vehicle combat</sup><br>
+<sup><a href="games/scrapbound.md">Details</a></sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://sapphiire.itch.io/slugz"><img src="assets/thumbs/slugz.jpg" alt="Slugz" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sapphiire.itch.io/slugz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slugz&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sapphiire.itch.io/slugz">@sapphiire</a></sup><br>
+<sup>Turn-based artillery</sup><br>
+<sup><a href="games/slugz.md">Details</a> · Opus 5.5</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/thumbs/vesper-ozveny-prachu.jpg" alt="VESPER — Ozveny prachu" title="Play in browser" width="100%"></a><br>
+<b><a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VESPER — Ozveny prachu&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AdaptToAIera/Vesper#readme">@AdaptToAIera</a></sup><br>
+<sup>Desert RTS</sup><br>
+<sup><a href="https://github.com/AdaptToAIera/Vesper">Source</a> · <a href="games/vesper-ozveny-prachu.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%" valign="top">
+<a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/thumbs/last-stroke.jpg" alt="Last Stroke" title="Play in browser" width="100%"></a><br>
+<b><a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stroke&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://puffyneroun.itch.io/last-stroke">@puffyneroun</a></sup><br>
+<sup>Ink duels</sup><br>
+<sup><a href="games/last-stroke.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -1023,8 +1058,8 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/thumbs/eternal-summer.jpg" alt="Eternal Summer" title="Play in browser" width="100%"></a><br>
-<b><a href="https://joehoussais.itch.io/eternal-summer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eternal Summer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<a href="https://diamondfay.itch.io/eternal-summer"><img src="assets/thumbs/eternal-summer.jpg" alt="Eternal Summer" title="Play in browser" width="100%"></a><br>
+<b><a href="https://diamondfay.itch.io/eternal-summer"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Eternal Summer&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
 <sup>by <a href="https://joehoussais.itch.io/eternal-summer">@joehoussais</a></sup><br>
 <sup>Cozy village simulation</sup><br>
 <sup><a href="games/eternal-summer.md">Details</a></sup>
@@ -1159,7 +1194,7 @@
 
 ## Adventure & puzzles
 
-160 games
+161 games
 
 <table>
 <tr>
@@ -2389,7 +2424,13 @@
 <sup>Mall escape</sup><br>
 <sup><a href="games/shutter-down.md">Details</a> · Claude</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/thumbs/never-hide-twice.jpg" alt="Never Hide Twice" title="Play in browser" width="100%"></a><br>
+<b><a href="https://darktimegames.itch.io/never-hide-twice"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Never Hide Twice&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://darktimegames.itch.io/never-hide-twice">@darktimegames</a></sup><br>
+<sup>Stealth horror</sup><br>
+<sup><a href="games/never-hide-twice.md">Details</a></sup>
+</td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -2499,7 +2540,7 @@
 
 ## Action
 
-149 games
+150 games
 
 <table>
 <tr>
@@ -3644,7 +3685,13 @@
 <sup>One-hit action</sup><br>
 <sup><a href="games/gluttony.md">Details</a> · Claude</sup>
 </td>
-<td width="33%"></td>
+<td width="33%" valign="top">
+<a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/thumbs/scrapbound.jpg" alt="ScrapBound" title="Play in browser" width="100%"></a><br>
+<b><a href="https://elvenslayer.itch.io/scrapbound"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;ScrapBound&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://elvenslayer.itch.io/scrapbound">@elvenslayer</a></sup><br>
+<sup>Vehicle combat</sup><br>
+<sup><a href="games/scrapbound.md">Details</a></sup>
+</td>
 </tr>
 </table>
 
@@ -3652,7 +3699,7 @@
 
 ## Strategy
 
-44 games
+46 games
 
 <table>
 <tr>
@@ -3992,6 +4039,23 @@
 <sup>Caravan strategy</sup><br>
 <sup><a href="games/nine-wagons.md">Details</a></sup>
 </td>
+<td width="33%" valign="top">
+<a href="https://sapphiire.itch.io/slugz"><img src="assets/thumbs/slugz.jpg" alt="Slugz" title="Play in browser" width="100%"></a><br>
+<b><a href="https://sapphiire.itch.io/slugz"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Slugz&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://sapphiire.itch.io/slugz">@sapphiire</a></sup><br>
+<sup>Turn-based artillery</sup><br>
+<sup><a href="games/slugz.md">Details</a> · Opus 5.5</sup>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/thumbs/vesper-ozveny-prachu.jpg" alt="VESPER — Ozveny prachu" title="Play in browser" width="100%"></a><br>
+<b><a href="https://adapttoaiera.github.io/Vesper/"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;VESPER — Ozveny prachu&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://github.com/AdaptToAIera/Vesper#readme">@AdaptToAIera</a></sup><br>
+<sup>Desert RTS</sup><br>
+<sup><a href="https://github.com/AdaptToAIera/Vesper">Source</a> · <a href="games/vesper-ozveny-prachu.md">Details</a> · GPT-6.3 Astra</sup>
+</td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -4681,7 +4745,7 @@
 
 ## Fighting
 
-12 games
+13 games
 
 <table>
 <tr>
@@ -4775,6 +4839,17 @@
 <sup>Modular-mech arcade boxing</sup><br>
 <sup><a href="games/mechmachine.md">Details</a></sup>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/thumbs/last-stroke.jpg" alt="Last Stroke" title="Play in browser" width="100%"></a><br>
+<b><a href="https://puffyneroun.itch.io/last-stroke"><img src="assets/icons/gap-above.svg" alt="" width="1" height="23">&#8288;Last Stroke&#8288;<img src="assets/icons/gap-below.svg" alt="" width="1" height="38" align="top"></a></b><br>
+<sup>by <a href="https://puffyneroun.itch.io/last-stroke">@puffyneroun</a></sup><br>
+<sup>Ink duels</sup><br>
+<sup><a href="games/last-stroke.md">Details</a></sup>
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
